@@ -34,11 +34,17 @@
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;color:var(--ink);font:18px/1.6 var(--sans);overflow-x:clip;background-color:var(--bg);
-  background-image:var(--doodles),
+  background-image:
     radial-gradient(circle at 8% 12%,var(--blob1) 0,transparent 28%),radial-gradient(circle at 92% 22%,var(--blob2) 0,transparent 30%),
     radial-gradient(circle at 15% 62%,var(--blob3) 0,transparent 26%),radial-gradient(circle at 88% 78%,var(--blob4) 0,transparent 30%),
     radial-gradient(circle at 50% 100%,var(--blob5) 0,transparent 35%);
-  background-attachment:fixed;background-size:220px 220px,100% 100%,100% 100%,100% 100%,100% 100%,100% 100%}
+  background-attachment:fixed;background-size:100% 100%}
+/* Doodle pattern on its own fixed layer (28 Nov 2026: it made text hard to read). Full strength in the side margins,
+   faded to a faint texture behind the content column, so the colourful blobs stay and text stays clear. */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--doodles) 0 0/220px 220px;
+  -webkit-mask-image:linear-gradient(90deg,#000 calc(50% - 640px),rgba(0,0,0,.12) calc(50% - 530px),rgba(0,0,0,.12) calc(50% + 530px),#000 calc(50% + 640px));
+  mask-image:linear-gradient(90deg,#000 calc(50% - 640px),rgba(0,0,0,.12) calc(50% - 530px),rgba(0,0,0,.12) calc(50% + 530px),#000 calc(50% + 640px))}
+@media print{body::before{display:none}}
 a{color:var(--fun)} a:hover{color:var(--gold)}
 img,svg{max-width:100%;height:auto}
 h1,h2,h3{font-family:var(--serif);font-weight:700;color:var(--navy);line-height:1.15;text-wrap:balance;margin:0 0 .5em}

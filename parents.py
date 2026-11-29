@@ -1,5 +1,5 @@
 """Pages for parents: /parents/ (hub), one help-at-home guide per entry in parents/guides.json, and
-/parents/curriculum/ (what children learn in Years 5 to 9, from parents/curriculum.json). Written for parents."""
+/parents/curriculum/ (what children learn in Years 4 to 9, from parents/curriculum.json). Written for parents."""
 import html
 import json
 from pathlib import Path
@@ -67,19 +67,20 @@ def curriculum_page(c):
   <div class="wrap narrow">
     <p class="crumbs"><a href="/">Home</a> › <a href="/parents/">For parents</a> › What they learn</p>
     <p class="eyebrow">For parents</p>
-    <h1>What your child learns in Maths and Science, Years 5 to 9</h1>
-    <p class="lede">A plain-English map of the National Curriculum for England from Year 5 to Year 9, with links to free practice for each part.</p>
+    <h1>What your child learns in Maths and Science, Years 4 to 9</h1>
+    <p class="lede">A plain-English map of the National Curriculum for England from Year 4 to Year 9, with links to free practice for each part.</p>
     <p>Jump to: {jump}</p>
+    <p>Or open a page for one year: <a href="/year-4/">Year 4</a> · <a href="/year-5/">Year 5</a> · <a href="/year-6/">Year 6</a> · <a href="/year-7/">Year 7</a> · <a href="/year-8/">Year 8</a> · <a href="/year-9/">Year 9</a></p>
   </div>
 </section>
 <section class="section tight">
   <div class="wrap">{"".join(blocks)}
     <div class="card parents-note"><h3>IB PYP families</h3><p>{e(c['pyp'])}</p></div>
-    <p class="small">Years 5 and 6 follow the year-by-year programme of study. Key Stage 3 is a single programme for Years 7 to 9, and each school chooses the order, so your child's school may teach these topics in a different year. Topics without a link are not on this site yet.</p>
+    <p class="small">Years 4, 5 and 6 follow the year-by-year programme of study. Key Stage 3 is a single programme for Years 7 to 9, and each school chooses the order, so your child's school may teach these topics in a different year. Topics without a link are not on this site yet.</p>
   </div>
 </section>"""
-    return ("/parents/curriculum/", {"title": "What children learn in Maths and Science, Years 5 to 9 (KS2 and KS3)",
-                                     "description": "A plain-English guide for parents to the Maths and Science National Curriculum in Years 5, 6 and KS3 (Years 7 to 9), with free practice for each topic.",
+    return ("/parents/curriculum/", {"title": "What children learn in Maths and Science, Years 4 to 9 (KS2 and KS3)",
+                                     "description": "A plain-English guide for parents to the Maths and Science National Curriculum in Years 4, 5, 6 and KS3 (Years 7 to 9), with free practice for each topic.",
                                      "body_class": "parents"}, body, "parents/curriculum.json")
 
 
@@ -98,7 +99,7 @@ def hub(guides):
 <section class="section tight">
   <div class="wrap">
     <div class="cards three">
-      <a class="card topic ks2-banner" href="/parents/curriculum/"><span class="ks2-ic" aria-hidden="true">🗺️</span><h3>What they learn, Years 5 to 9</h3>
+      <a class="card topic ks2-banner" href="/parents/curriculum/"><span class="ks2-ic" aria-hidden="true">🗺️</span><h3>What they learn, Years 4 to 9</h3>
         <p>The Maths and Science curriculum in plain English, year by year, with practice links.</p><span class="go">See the map →</span></a>
       <a class="card topic ks2-banner" href="/ready-for-year-7/"><span class="ks2-ic" aria-hidden="true">🧭</span><h3>Ready for Year 7?</h3>
         <p>A friendly 24-question check for Year 6 that shows what your child is ready for.</p><span class="go">Start the check →</span></a>
@@ -111,7 +112,7 @@ def hub(guides):
   </div>
 </section>"""
     return ("/parents/", {"title": "For parents: helping your child with Maths and Science at home (ages 9 to 14)",
-                          "description": "Practical guides for parents of 9 to 14 year olds: times tables, fractions, place value, telling the time, money, shapes and Science at home, plus a Year 5 to 9 curriculum map."
+                          "description": "Practical guides for parents of 9 to 14 year olds: times tables, fractions, place value, telling the time, money, shapes and Science at home, plus a Year 4 to 9 curriculum map."
                           , "body_class": "parents"}, body, "parents/guides.json")
 
 

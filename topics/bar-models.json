@@ -1,0 +1,720 @@
+{
+ "slug": "bar-models",
+ "subject": "maths",
+ "stage": "ks2",
+ "icon": "📊",
+ "title": "Word problems and bar models",
+ "level": "KS2 · Years 4 to 6",
+ "seo_title": "Bar model word problems for KS2: part-whole, comparison, fractions and ratio",
+ "card": "Draw the problem as bars, and tricky word problems become easy: part-whole, comparison, fractions and ratio.",
+ "description": "Free KS2 word problems with the bar model (Singapore maths) for ages 8 to 11: part-whole, comparison, fractions, ratio and multi-step problems, with pictures, hints and worked answers.",
+ "intro": "A bar model turns a word problem into a picture. Once you can see the problem, you can see what to do. Great practice for SATs reasoning and the 11+.",
+ "units": [
+  {
+   "slug": "part-whole",
+   "title": "Part and whole",
+   "blurb": "Find the whole, or a missing part.",
+   "learn": [
+    {
+     "h": "The whole and its parts",
+     "p": "Draw one long bar for the **whole** and split it into **parts**. To find the whole, **add** the parts. To find a missing part, **subtract** the part you know from the whole.",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "28",
+          4
+         ],
+         [
+          "?",
+          3
+         ]
+        ]
+       }
+      ],
+      "total": "45"
+     }
+    },
+    {
+     "h": "Read, draw, solve",
+     "p": "1. Read the problem and find the numbers. 2. Draw the bar and mark what you know. 3. Put a **?** on what you want. 4. Calculate, then check your answer makes sense."
+    },
+    {
+     "h": "Three or more parts",
+     "p": "A bar can have many parts. 500 tickets were sold over three days: 180, 145 and some more. The missing part is 500 − 180 − 145 = 175.",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "180",
+          3.6
+         ],
+         [
+          "145",
+          2.9
+         ],
+         [
+          "?",
+          3.5
+         ]
+        ]
+       }
+      ],
+      "total": "500"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "type": "num",
+     "q": "Sam had 45 stickers. He gave some away and now has 28. How many did he give away?",
+     "answer": "17",
+     "hint": "The whole is 45 and one part is 28.",
+     "explain": "45 − 28 = 17 stickers.",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "28",
+          4
+         ],
+         [
+          "?",
+          3
+         ]
+        ]
+       }
+      ],
+      "total": "45"
+     }
+    },
+    {
+     "type": "num",
+     "q": "A class has 32 children. 17 are girls. How many are boys?",
+     "answer": "15",
+     "hint": "Whole: 32. One part: 17.",
+     "explain": "32 − 17 = 15 boys.",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "17",
+          5
+         ],
+         [
+          "?",
+          4.5
+         ]
+        ]
+       }
+      ],
+      "total": "32"
+     }
+    },
+    {
+     "type": "num",
+     "q": "Ella read 128 pages on Saturday and 96 pages on Sunday. How many pages did she read altogether?",
+     "answer": "224",
+     "hint": "You know both parts. Add them.",
+     "explain": "128 + 96 = 224 pages.",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "128",
+          5
+         ],
+         [
+          "96",
+          4
+         ]
+        ]
+       }
+      ],
+      "total": "?"
+     }
+    },
+    {
+     "type": "num",
+     "q": "A rope 3 m long is cut into two pieces. One piece is 1.25 m. How long is the other piece?",
+     "answer": "1.75",
+     "hint": "Whole: 3 m. Subtract the part you know.",
+     "explain": "3 − 1.25 = 1.75 m.",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "1.25 m",
+          4
+         ],
+         [
+          "?",
+          5.5
+         ]
+        ]
+       }
+      ],
+      "total": "3 m"
+     },
+     "unit": "m"
+    },
+    {
+     "type": "num",
+     "q": "500 tickets were sold over three days: 180 on Friday, 145 on Saturday and the rest on Sunday. How many were sold on Sunday?",
+     "answer": "175",
+     "hint": "Take both known parts from the whole.",
+     "explain": "500 − 180 − 145 = 175 tickets.",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "180",
+          3.6
+         ],
+         [
+          "145",
+          2.9
+         ],
+         [
+          "?",
+          3.5
+         ]
+        ]
+       }
+      ],
+      "total": "500"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "comparison",
+   "title": "Comparing",
+   "blurb": "More than, less than, and the difference.",
+   "learn": [
+    {
+     "h": "Two bars",
+     "p": "To compare, draw **one bar for each** person, lined up on the left. The extra piece on the longer bar is the **difference**.",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "63",
+          6
+         ]
+        ],
+        "label": "Ben"
+       },
+       {
+        "parts": [
+         [
+          "63",
+          6
+         ],
+         [
+          "18",
+          2
+         ]
+        ],
+        "label": "Ali"
+       }
+      ]
+     }
+    },
+    {
+     "h": "Sum and difference",
+     "p": "Amy and Jo have 50 sweets together, and Amy has 10 more. Take away the extra 10: 40 is left, shared into **two equal bars**, so Jo has 20 and Amy has 30.",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "?",
+          4
+         ]
+        ],
+        "label": "Jo"
+       },
+       {
+        "parts": [
+         [
+          "?",
+          4
+         ],
+         [
+          "10",
+          1.5
+         ]
+        ],
+        "label": "Amy"
+       }
+      ]
+     }
+    },
+    {
+     "h": "Times as many",
+     "p": "'Tom is 3 times as old as his sister' means Tom's bar is made of **3 bars the size of hers**. Add up all the equal bars to find one."
+    }
+   ],
+   "questions": [
+    {
+     "type": "num",
+     "q": "Ben has 63 marbles. Ali has 18 more than Ben. How many marbles does Ali have?",
+     "answer": "81",
+     "hint": "Ali's bar is Ben's bar plus an extra 18.",
+     "explain": "63 + 18 = 81 marbles.",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "63",
+          6
+         ]
+        ],
+        "label": "Ben"
+       },
+       {
+        "parts": [
+         [
+          "63",
+          6
+         ],
+         [
+          "18",
+          2
+         ]
+        ],
+        "label": "Ali"
+       }
+      ]
+     }
+    },
+    {
+     "type": "num",
+     "q": "Ali has 81 marbles and Ben has 63. How many more does Ali have?",
+     "answer": "18",
+     "hint": "The difference is the extra piece on the longer bar.",
+     "explain": "81 − 63 = 18 more.",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "63",
+          6
+         ]
+        ],
+        "label": "Ben"
+       },
+       {
+        "parts": [
+         [
+          "63",
+          6
+         ],
+         [
+          "?",
+          2
+         ]
+        ],
+        "label": "Ali"
+       }
+      ]
+     }
+    },
+    {
+     "type": "num",
+     "q": "Amy and Jo have 50 sweets altogether. Amy has 10 more than Jo. How many sweets does Jo have?",
+     "answer": "20",
+     "hint": "Take away Amy's extra 10 first, then share what is left into 2 equal bars.",
+     "explain": "50 − 10 = 40. 40 ÷ 2 = 20, so Jo has 20 (and Amy has 30).",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "?",
+          4
+         ]
+        ],
+        "label": "Jo"
+       },
+       {
+        "parts": [
+         [
+          "?",
+          4
+         ],
+         [
+          "10",
+          1.5
+         ]
+        ],
+        "label": "Amy"
+       }
+      ]
+     }
+    },
+    {
+     "type": "num",
+     "q": "A pen costs £1.20 more than a pencil. Together they cost £2.00. How much does the pencil cost, in pounds?",
+     "answer": "0.40",
+     "hint": "Take the extra £1.20 away from £2.00, then halve.",
+     "explain": "£2.00 − £1.20 = £0.80. £0.80 ÷ 2 = £0.40. (The pen is £1.60.)",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "?",
+          2
+         ]
+        ],
+        "label": "pencil"
+       },
+       {
+        "parts": [
+         [
+          "?",
+          2
+         ],
+         [
+          "£1.20",
+          5
+         ]
+        ],
+        "label": "pen"
+       }
+      ]
+     },
+     "unit": "pounds"
+    },
+    {
+     "type": "num",
+     "q": "Tom is 3 times as old as his sister. Their ages add up to 24. How old is his sister?",
+     "answer": "6",
+     "hint": "Tom has 3 equal bars and his sister has 1: 4 equal bars make 24.",
+     "explain": "4 bars = 24, so 1 bar = 6. His sister is 6 (and Tom is 18).",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "?",
+          2
+         ]
+        ],
+        "label": "sister"
+       },
+       {
+        "parts": [
+         [
+          "",
+          2
+         ],
+         [
+          "",
+          2
+         ],
+         [
+          "",
+          2
+         ]
+        ],
+        "label": "Tom"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "fractions-and-ratio",
+   "title": "Fractions and ratio",
+   "blurb": "Equal parts make hard problems easy.",
+   "learn": [
+    {
+     "h": "Fractions as equal parts",
+     "p": "For {3/5} of a number, split the bar into **5 equal parts** and shade 3. If the 3 parts are worth 36, one part is 12, and the whole is 5 × 12 = 60.",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "12",
+          2
+         ],
+         [
+          "12",
+          2
+         ],
+         [
+          "12",
+          2
+         ],
+         [
+          "?",
+          2
+         ],
+         [
+          "?",
+          2
+         ]
+        ]
+       }
+      ],
+      "total": "?"
+     }
+    },
+    {
+     "h": "Ratio as equal parts",
+     "p": "Red to blue in the ratio 2 : 3 means 2 equal parts of red for every 3 equal parts of blue. If you know what one part is worth, you can find everything.",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "",
+          2
+         ],
+         [
+          "",
+          2
+         ]
+        ],
+        "label": "red"
+       },
+       {
+        "parts": [
+         [
+          "",
+          2
+         ],
+         [
+          "",
+          2
+         ],
+         [
+          "",
+          2
+         ]
+        ],
+        "label": "blue"
+       }
+      ]
+     }
+    },
+    {
+     "h": "The rest",
+     "p": "When a problem says 'of the rest' or 'of what was left', draw a new bar for what is left, and split that one."
+    }
+   ],
+   "questions": [
+    {
+     "type": "num",
+     "q": "{3/5} of a number is 36. What is the number?",
+     "answer": "60",
+     "hint": "Split the bar into 5 equal parts. 3 of them make 36.",
+     "explain": "1 part = 36 ÷ 3 = 12. The whole = 5 × 12 = 60.",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "36",
+          6
+         ],
+         [
+          "?",
+          4
+         ]
+        ]
+       }
+      ],
+      "total": "?"
+     }
+    },
+    {
+     "type": "num",
+     "q": "Mia has £20. She spends {1/4} of it on a book, then half of what is left on lunch. How much money does she have left, in pounds?",
+     "answer": "7.50",
+     "hint": "First find what is left after the book, then halve it.",
+     "explain": "{1/4} of £20 = £5, leaving £15. Half of £15 is £7.50 on lunch, leaving £7.50.",
+     "unit": "pounds"
+    },
+    {
+     "type": "num",
+     "q": "Red and blue beads are in the ratio 2 : 3. There are 30 more blue beads than red beads. How many beads are there altogether?",
+     "answer": "150",
+     "hint": "Blue has 1 more part than red. That one part is 30.",
+     "explain": "1 part = 30. Altogether there are 2 + 3 = 5 parts: 5 × 30 = 150 beads.",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "",
+          2
+         ],
+         [
+          "",
+          2
+         ]
+        ],
+        "label": "red"
+       },
+       {
+        "parts": [
+         [
+          "",
+          2
+         ],
+         [
+          "",
+          2
+         ],
+         [
+          "30",
+          2
+         ]
+        ],
+        "label": "blue"
+       }
+      ]
+     }
+    },
+    {
+     "type": "num",
+     "q": "A cake is shared between Ann and Bob in the ratio 3 : 1. Ann gets 240 g more than Bob. How much does Bob get?",
+     "answer": "120",
+     "hint": "Ann has 2 more parts than Bob, and those 2 parts are 240 g.",
+     "explain": "2 parts = 240 g, so 1 part = 120 g. Bob gets 120 g (and Ann 360 g).",
+     "fig": {
+      "type": "barmodel",
+      "rows": [
+       {
+        "parts": [
+         [
+          "?",
+          2
+         ]
+        ],
+        "label": "Bob"
+       },
+       {
+        "parts": [
+         [
+          "",
+          2
+         ],
+         [
+          "",
+          2
+         ],
+         [
+          "",
+          2
+         ]
+        ],
+        "label": "Ann"
+       }
+      ]
+     },
+     "unit": "g"
+    },
+    {
+     "type": "num",
+     "q": "{2/7} of the children in a club are boys. There are 35 girls. How many children are in the club?",
+     "answer": "49",
+     "hint": "The girls are the other {5/7}.",
+     "explain": "5 parts = 35, so 1 part = 7. 7 parts = 49 children."
+    }
+   ]
+  },
+  {
+   "slug": "multi-step",
+   "title": "Multi-step problems",
+   "blurb": "Two or three steps, one at a time.",
+   "learn": [
+    {
+     "h": "One step at a time",
+     "p": "Long problems are just short problems in a row. Underline each fact, work out one thing at a time, and write down each answer before you go on."
+    },
+    {
+     "h": "What is the question?",
+     "p": "Read the last sentence again before you answer. Does it ask for money left, boxes needed, or a total? Remainders often matter: 140 eggs in boxes of 6 needs 24 boxes, not 23."
+    },
+    {
+     "h": "Check it",
+     "p": "Put your answer back into the story. Does it make sense? Is it about the right size?"
+    }
+   ],
+   "questions": [
+    {
+     "type": "num",
+     "q": "Josh buys 3 notebooks at £2.45 each and a ruler for 85p. How much change does he get from £10, in pounds?",
+     "answer": "1.80",
+     "hint": "Find the total cost first.",
+     "explain": "3 × £2.45 = £7.35. £7.35 + £0.85 = £8.20. £10 − £8.20 = £1.80.",
+     "unit": "pounds"
+    },
+    {
+     "type": "num",
+     "q": "A farmer packs 156 eggs into boxes of 12 and sells each box for £2.50. How much money does she get, in pounds?",
+     "answer": "32.50",
+     "hint": "How many boxes? Then the money.",
+     "explain": "156 ÷ 12 = 13 boxes. 13 × £2.50 = £32.50.",
+     "unit": "pounds"
+    },
+    {
+     "type": "num",
+     "q": "A bus has 48 seats and is {3/4} full. At the next stop 9 people get off and 15 get on. How many people are on the bus now?",
+     "answer": "42",
+     "hint": "First find {3/4} of 48.",
+     "explain": "{3/4} of 48 = 36. 36 − 9 + 15 = 42 people."
+    },
+    {
+     "type": "num",
+     "q": "3 teams each have 24 children. All the children are put into groups of 8. How many groups are there?",
+     "answer": "9",
+     "hint": "How many children altogether?",
+     "explain": "3 × 24 = 72 children. 72 ÷ 8 = 9 groups."
+    },
+    {
+     "type": "num",
+     "q": "Lily is 4 years older than Sam. In 3 years' time, their ages will add up to 30. How old is Sam now?",
+     "answer": "10",
+     "hint": "In 3 years each of them is 3 years older, so take 6 off the total first.",
+     "explain": "Now their ages add up to 30 − 6 = 24. Take away Lily's extra 4: 20. Halve it: Sam is 10 (and Lily is 14). Check: in 3 years 13 + 17 = 30."
+    }
+   ]
+  }
+ ]
+}

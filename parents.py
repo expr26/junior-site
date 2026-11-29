@@ -105,6 +105,8 @@ def hub(guides):
         <p>A friendly 24-question check for Year 6 that shows what your child is ready for.</p><span class="go">Start the check →</span></a>
       <a class="card topic ks2-banner" href="/parent-report/"><span class="ks2-ic" aria-hidden="true">📄</span><h3>Progress report</h3>
         <p>A printable summary of your child's practice on this device.</p><span class="go">Open the report →</span></a>
+      <a class="card topic ks2-banner" href="/parents/maths-methods/"><span class="ks2-ic" aria-hidden="true">✏️</span><h3>School maths methods explained</h3>
+        <p>Column methods, exchanging, the grid method, chunking, the bus stop and long division, with worked examples.</p><span class="go">See the methods →</span></a>
     </div>
     <h2>Help-at-home guides</h2>
     <div class="cards three">{cards}</div>

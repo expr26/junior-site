@@ -16,7 +16,7 @@ def pages():
     topics.sort(key=lambda t: order.index(t["slug"]) if t["slug"] in order else 99)
     games = {g["slug"]: g for g in json.loads((HERE / "games" / "games.json").read_text(encoding="utf-8"))["games"]}
     sci_order = ["plants", "rocks-and-soils", "light-and-shadows", "sound-and-hearing", "electric-circuits", "solids-liquids-and-gases",
-                 "living-things", "human-body", "materials", "earth-and-space", "evolution-and-inheritance"]
+                 "living-things", "human-body", "materials", "earth-and-space", "evolution-and-inheritance", "working-scientifically"]
     science = [t for t in topics if t["subject"] == "science"]
     science.sort(key=lambda t: sci_order.index(t["slug"]) if t["slug"] in sci_order else 99)
     topics = [t for t in topics if t["subject"] != "science"]

@@ -1,0 +1,310 @@
+{
+ "slug": "working-scientifically",
+ "subject": "science",
+ "stage": "ks2",
+ "icon": "🔬",
+ "card": "Questions, predictions, fair tests, variables, results tables and graphs.",
+ "title": "Working scientifically",
+ "level": "KS2 and KS3 · Years 3 to 9",
+ "description": "Free working scientifically practice for ages 8 to 14: types of enquiry, predictions, fair tests and variables, repeat readings, the mean, anomalous results, tables, bar charts and line graphs. Pictures, hints and worked answers.",
+ "seo_title": "Working scientifically: fair tests, variables, predictions and graphs (KS2 and KS3)",
+ "intro": "Scientists don't just know facts: they ask questions and test their ideas. Learn how to plan a fair test, choose your variables, and make sense of your results.",
+ "units": [
+  {
+   "slug": "questions-and-predictions",
+   "title": "Questions and predictions",
+   "blurb": "Ways to find out, and making a good prediction.",
+   "learn": [
+    {
+     "h": "Five ways to find out",
+     "p": "Scientists answer questions in different ways: **observing over time** (watching a bean grow), **pattern seeking** (do taller people have bigger feet?), **identifying and classifying** (sorting leaves with a key), **fair testing** (changing one thing to see what happens) and **research** (using books and reliable websites).",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "👀",
+        "observe"
+       ],
+       [
+        "📈",
+        "patterns"
+       ],
+       [
+        "🍂",
+        "classify"
+       ],
+       [
+        "⚖️",
+        "fair test"
+       ],
+       [
+        "📚",
+        "research"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "A good prediction",
+     "p": "A prediction says what you think will happen **and why**: 'I think the ball will bounce higher when it is dropped from higher up, **because** it will be going faster when it hits the ground.' It's fine if your prediction turns out wrong: that's how scientists learn."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What is a **prediction**?",
+     "options": [
+      "What you think will happen, and why",
+      "The result you measured",
+      "A list of the equipment",
+      "A graph of your results"
+     ],
+     "answer": 0,
+     "hint": "You make it before you do the test.",
+     "explain": "A prediction is what you think will happen, with a reason, made before the investigation."
+    },
+    {
+     "type": "mc",
+     "q": "Which question could you answer with a **fair test**?",
+     "options": [
+      "Does the height of a ramp change how far a toy car rolls?",
+      "What is the biggest animal on Earth?",
+      "Which flower do you like best?",
+      "What did the first dinosaur eat?"
+     ],
+     "answer": 0,
+     "hint": "In a fair test you change one thing and measure what happens.",
+     "explain": "You can change the ramp height and measure the distance, keeping everything else the same. The others need research or are opinions."
+    },
+    {
+     "type": "mc",
+     "q": "Measuring a bean plant every day for three weeks is an example of...",
+     "options": [
+      "Observing over time",
+      "A fair test",
+      "Identifying and classifying",
+      "Research"
+     ],
+     "answer": 0,
+     "hint": "You are watching the same thing change.",
+     "explain": "Watching and measuring the same plant as it changes is observing over time."
+    },
+    {
+     "type": "mc",
+     "q": "Using a key to sort leaves into groups by their shape is...",
+     "options": [
+      "Identifying and classifying",
+      "Observing over time",
+      "Pattern seeking",
+      "A fair test"
+     ],
+     "answer": 0,
+     "hint": "You are naming and grouping things.",
+     "explain": "Sorting and naming living things with a key is identifying and classifying."
+    },
+    {
+     "type": "mc",
+     "q": "Which is the **best** prediction?",
+     "options": [
+      "I think the ball will bounce higher from a greater height, because it will be moving faster when it lands",
+      "The ball will bounce",
+      "I like bouncy balls",
+      "Balls are round"
+     ],
+     "answer": 0,
+     "hint": "A good prediction says what will happen and why.",
+     "explain": "The best prediction says what you think will happen and gives a scientific reason."
+    }
+   ]
+  },
+  {
+   "slug": "fair-tests",
+   "title": "Fair tests and variables",
+   "blurb": "Change one thing, measure one thing, keep the rest the same.",
+   "learn": [
+    {
+     "h": "Change one thing",
+     "p": "In a **fair test** you change only **one** thing and keep everything else the same. Then you know that anything that happens was caused by the one thing you changed."
+    },
+    {
+     "h": "Three kinds of variable",
+     "p": "The thing you **change** is the **independent variable**. The thing you **measure** is the **dependent variable**. Everything you **keep the same** are the **control variables**. Example: you change the ramp height (independent), measure how far the car rolls (dependent), and keep the same car and the same floor (control).",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🔧",
+        "change"
+       ],
+       [
+        "📏",
+        "measure"
+       ],
+       [
+        "🔒",
+        "keep the same"
+       ]
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "In a fair test, how many things should you change on purpose?",
+     "options": [
+      "Just one",
+      "Two",
+      "All of them",
+      "None"
+     ],
+     "answer": 0,
+     "hint": "If you change two things, how would you know which one made the difference?",
+     "explain": "Change just one variable, so you know it caused any difference you see."
+    },
+    {
+     "type": "mc",
+     "q": "You test which paper towel soaks up the most water. What should you keep the same?",
+     "options": [
+      "The amount of water and the size of each towel",
+      "The type of paper towel",
+      "Nothing at all",
+      "The result"
+     ],
+     "answer": 0,
+     "hint": "The type of towel is what you are testing.",
+     "explain": "The type of towel is changed. Everything else, like the amount of water and the size of the towels, must stay the same to keep it fair."
+    },
+    {
+     "type": "mc",
+     "q": "You give plants different amounts of light to see how it affects their growth. What do you **measure**?",
+     "options": [
+      "How tall the plants grow",
+      "The amount of light",
+      "The type of plant",
+      "The size of the pots"
+     ],
+     "answer": 0,
+     "hint": "What is the result you are interested in?",
+     "explain": "You measure the height of the plants: this is the dependent variable. The amount of light is what you change."
+    },
+    {
+     "type": "mc",
+     "q": "What is the **independent variable**?",
+     "options": [
+      "The thing you change on purpose",
+      "The thing you measure",
+      "The things you keep the same",
+      "The equipment you use"
+     ],
+     "answer": 0,
+     "hint": "In-dependent: you decide it.",
+     "explain": "The independent variable is the one you choose to change. The dependent variable is what you measure."
+    },
+    {
+     "type": "mc",
+     "q": "In a ramp test, why should you use the same toy car every time?",
+     "options": [
+      "So the ramp height is the only thing changing, making the test fair",
+      "Because cars are expensive",
+      "To make the car go faster",
+      "So you can skip measuring"
+     ],
+     "answer": 0,
+     "hint": "A different car might be heavier or have stiffer wheels.",
+     "explain": "Using the same car keeps it a control variable, so any change in distance comes from the ramp height."
+    }
+   ]
+  },
+  {
+   "slug": "results",
+   "title": "Results, tables and graphs",
+   "blurb": "Repeat readings, the mean, odd results and choosing a graph.",
+   "learn": [
+    {
+     "h": "Repeat and find the mean",
+     "p": "Doing each measurement **three times** helps you spot mistakes. To find the **mean**, add the readings and divide by how many there are: for 12 cm, 14 cm and 13 cm, the mean is 39 ÷ 3 = 13 cm. A reading that doesn't fit the pattern is an **anomalous result**: check it, and repeat it if you can."
+    },
+    {
+     "h": "Bar chart or line graph?",
+     "p": "Use a **bar chart** when the thing you changed is in groups or names (types of paper towel, favourite fruits). Use a **line graph** when it is a number that can take any value (time, temperature, height of a ramp). Put the thing you changed along the bottom.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "📊",
+        "groups: bar chart"
+       ],
+       [
+        "📈",
+        "numbers: line graph"
+       ]
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Why do scientists repeat their measurements?",
+     "options": [
+      "To check them and spot mistakes, so the results are more reliable",
+      "To make the test take longer",
+      "Because the first one is always wrong",
+      "To change the independent variable"
+     ],
+     "answer": 0,
+     "hint": "What if one reading was a mistake?",
+     "explain": "Repeating measurements helps you spot mistakes and makes your results more reliable."
+    },
+    {
+     "type": "num",
+     "q": "A car rolled 12 cm, 14 cm and 13 cm in three tries. What is the mean distance?",
+     "answer": "13",
+     "unit": "cm",
+     "hint": "Add the three distances, then divide by 3.",
+     "explain": "12 + 14 + 13 = 39, and 39 ÷ 3 = 13 cm."
+    },
+    {
+     "type": "mc",
+     "q": "Your results are 20 s, 21 s, 45 s and 19 s. What is 45 s?",
+     "options": [
+      "An anomalous result to check",
+      "The mean",
+      "A prediction",
+      "The independent variable"
+     ],
+     "answer": 0,
+     "hint": "Which one doesn't fit the pattern?",
+     "explain": "45 s is far from the others, so it is anomalous. Check it and repeat that test if you can."
+    },
+    {
+     "type": "mc",
+     "q": "You measure the temperature of cooling water every minute. Which graph should you draw?",
+     "options": [
+      "A line graph",
+      "A bar chart",
+      "A pictogram",
+      "A pie chart"
+     ],
+     "answer": 0,
+     "hint": "Time is a number that can take any value.",
+     "explain": "Time and temperature are both numbers that change smoothly, so a line graph shows the pattern best."
+    },
+    {
+     "type": "mc",
+     "q": "You find out the favourite fruit of everyone in your class. Which graph should you draw?",
+     "options": [
+      "A bar chart",
+      "A line graph",
+      "A scatter graph",
+      "No graph is possible"
+     ],
+     "answer": 0,
+     "hint": "Fruits are names, not numbers.",
+     "explain": "Fruit types are separate groups, so a bar chart is best."
+    }
+   ]
+  }
+ ]
+}

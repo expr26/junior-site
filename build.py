@@ -172,6 +172,7 @@ def main():
     import exams        # exam-prep hubs: /sats/, /11-plus/, /checkpoint/...
     import years        # /year-4/ to /year-9/
     import mtc          # /times-tables-check/, Year 4 multiplication tables check practice
+    import methods      # /parents/maths-methods/, school written methods for parents
     import mathtools    # /tools/, free maths tools (protractor, fraction wall...)
     import potw         # /problem-of-the-week/, from potw/problems.json
     import sheets       # hand-written printable sheets from sheets/ (seasonal maths, SATs-style papers...)
@@ -192,6 +193,7 @@ def main():
         jobs += sheets.pages()
         jobs += potw.pages()
         jobs += mathtools.pages()
+        jobs += methods.pages()
         jobs += mtc.pages()
         jobs += years.pages()
         jobs += exams.pages()

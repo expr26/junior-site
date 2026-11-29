@@ -1238,3 +1238,7 @@ html[data-proj="on"] .proj-btn{position:fixed;top:12px;right:12px;z-index:50;dis
 .tl-convrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .form .tl-convrow input{max-width:140px}.form .tl-convrow select{flex:1 1 160px;width:auto}
 .tl-to{font-weight:700}
+
+/* school maths methods for parents */
+.mth{margin:18px 0}.mth h2 small{vertical-align:middle;margin-left:6px}
+.mth-ex{font:600 18px/1.45 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;background:var(--bg-alt);border-radius:12px;padding:14px 16px;overflow-x:auto;color:var(--ink)}

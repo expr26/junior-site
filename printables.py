@@ -15,6 +15,7 @@ import json
 import random
 import re
 
+import sheets as sheetmod
 import topics
 
 E = html.escape
@@ -314,6 +315,10 @@ def pages():
   <p class="lede">Times tables charts and practice sheets, and ready-made worksheets with answers for KS2 topics. No sign-up: open, print or save as a PDF.</p>
 </div></section>
 <section class="section tight"><div class="wrap">
+  <h2>Christmas maths 🎄</h2>
+  <p>Festive word problems for every age, and an advent calendar with a puzzle for each day of December.</p>
+  <div class="cards three">{sheetmod.cards("Christmas")}</div>
+  <h2>Charts</h2>
   <a class="card ks2-banner" href="/printables/times-tables-chart/"><span class="ks2-ic" aria-hidden="true">🔢</span><span class="tag">1 × 1 to 12 × 12</span>
     <h3>Times tables chart</h3><p>A colourful multiplication chart and a blank grid to fill in.</p><span class="go">Open and print →</span></a>
   <a class="card ks2-banner" href="/printables/roman-numerals-chart/"><span class="ks2-ic" aria-hidden="true">🏛️</span><span class="tag">I to C</span>
@@ -327,5 +332,5 @@ def pages():
   <p>For KS3 Maths, Physics, Chemistry and Biology, choose the topics and levels in the <a href="/worksheets/">worksheet maker</a>. Teachers will also find a teaching pack for every topic on the <a href="/teachers/">For teachers</a> page.</p>
 </div></section>"""
     meta = {"title": "Free printable Maths worksheets with answers for KS2",
-            "description": "Free printable times tables charts, times tables worksheets from 2 to 12 and KS2 Maths worksheets with answers: place value, mental maths, decimals, percentages, measurement, time, money, shapes and fractions."}
+            "description": "Free printable Christmas maths worksheets, times tables charts, times tables worksheets from 2 to 12 and KS2 Maths worksheets with answers: place value, mental maths, decimals, percentages, measurement, time, money, shapes and fractions."}
     return [("/printables/", meta, body, "printables.py")] + out

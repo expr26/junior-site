@@ -1,0 +1,26 @@
+{
+  "slug": "christmas-maths-worksheet-year-5-6",
+  "title": "Christmas maths worksheet: Year 5 and 6",
+  "seo_title": "Christmas maths worksheet for Year 5 and 6 with answers (free printable)",
+  "description": "A free Christmas maths worksheet for Year 5 and Year 6 (ages 9 to 11): 12 festive problems on multiplying, decimals, percentages, fractions, negative numbers, ratio and area, with an answer page.",
+  "level": "Years 5 and 6 · ages 9 to 11",
+  "group": "Christmas",
+  "icon": "🎁",
+  "intro": "12 festive problems for Upper KS2: Santa's deliveries, a sale on jumpers, a chilly Christmas morning and a sleigh going very fast. Every answer is explained on the last page.",
+  "links": [["Christmas maths: Year 3 and 4", "/printables/christmas-maths-worksheet-year-3-4/"], ["Christmas maths: KS3", "/printables/christmas-maths-worksheet-ks3/"], ["Advent maths calendar", "/printables/advent-maths-calendar/"], ["Decimals and percentages topic", "/maths/decimals-and-percentages/"]],
+  "faq": [["Is this worksheet free?", "Yes. Print it or save it as a PDF as often as you like. There is no sign-up."], ["Does it match the Year 6 curriculum?", "Yes. It uses Year 5 and Year 6 skills from the National Curriculum for England: multiplying large numbers, decimals, percentages, fractions of amounts, negative numbers, ratio and area. It is also good warm-up practice for the KS2 SATs."]],
+  "questions": [
+    {"q": "Santa visits 1,250 houses every hour. How many houses does he visit in 8 hours?", "a": "10,000 houses", "explain": "1,250 × 8: 1,000 × 8 = 8,000 and 250 × 8 = 2,000, so 8,000 + 2,000 = 10,000."},
+    {"q": "Ella's recipe says: cook the turkey for 40 minutes for every kilogram, then 20 minutes more. How long does a 5 kg turkey take? Give your answer in hours and minutes.", "a": "3 hours 40 minutes", "explain": "5 × 40 = 200 minutes, and 200 + 20 = 220 minutes. 220 minutes = 180 + 40 = 3 hours 40 minutes."},
+    {"q": "A roll of wrapping paper is 4.5 m long. Ella uses 1.75 m. How much paper is left?", "a": "2.75 m", "explain": "4.50 − 1.75 = 2.75. Line up the decimal points: 4.50 − 1.75."},
+    {"q": "A Christmas jumper costs £24. In the sale it is 25% off. What is the sale price?", "a": "£18", "explain": "25% is a quarter. A quarter of £24 is £6. £24 − £6 = £18."},
+    {"q": "A box has 36 chocolates. {2/3} of them are milk chocolate. How many milk chocolates are there?", "a": "24 chocolates", "explain": "{1/3} of 36 is 36 ÷ 3 = 12, so {2/3} is 2 × 12 = 24."},
+    {"q": "On Christmas morning it is −3 °C. By lunchtime it is 5 °C. By how many degrees has the temperature gone up?", "a": "8 degrees", "explain": "From −3 up to 0 is 3 degrees, then from 0 up to 5 is 5 degrees. 3 + 5 = 8."},
+    {"q": "7 elves share 100 sweets equally. How many sweets does each elf get, and how many are left over?", "options": ["14 each, 2 left over", "14 each, none left over", "15 each, 5 left over", "13 each, 9 left over"], "a": "14 each, 2 left over", "explain": "7 × 14 = 98, and 100 − 98 = 2. So 14 each with 2 left over."},
+    {"q": "A pack of 6 crackers costs £7.20. How much does one cracker cost?", "a": "£1.20", "explain": "£7.20 ÷ 6: £6 ÷ 6 = £1 and £1.20 ÷ 6 = 20p, so £1.20."},
+    {"q": "Santa's sleigh travels 2,400 km in 3 hours at a steady speed. How far does it go in 1 hour?", "a": "800 km", "explain": "2,400 ÷ 3 = 800. So the sleigh goes 800 km every hour."},
+    {"q": "On the tree, for every 2 red baubles there are 3 gold baubles. There are 15 gold baubles. How many red baubles are there?", "a": "10 red baubles", "explain": "15 gold is 5 groups of 3. Each group has 2 red, so 5 × 2 = 10 red."},
+    {"q": "A rectangular gift tag is 8 cm long and 5 cm wide. What is its area?", "a": "40 cm²", "explain": "Area of a rectangle = length × width = 8 × 5 = 40 square centimetres."},
+    {"q": "How many days are there from 1 December to 25 December, counting both of those days?", "a": "25 days", "explain": "Count 1, 2, 3 ... 25: that is 25 days. (25 − 1 = 24 would miss one of the end days.)"}
+  ]
+}

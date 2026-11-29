@@ -1,0 +1,27 @@
+{
+  "slug": "christmas-maths-worksheet-ks3",
+  "title": "Christmas maths worksheet: KS3",
+  "seo_title": "Christmas maths worksheet for KS3 (Year 7 to 9) with answers",
+  "description": "A free Christmas maths worksheet for KS3 (Year 7 to 9, ages 11 to 14): 12 festive questions on ratio, percentages, equations, sequences, probability, circles, the mean and angles, with worked answers.",
+  "level": "KS3 · Years 7 to 9",
+  "group": "Christmas",
+  "icon": "⭐",
+  "intro": "12 festive questions for Years 7 to 9: an elf factory, a growing tree, a bag of baubles and a five-pointed star. Ratio, percentages, equations, sequences, probability, circles and angles, with worked answers.",
+  "note": "Show your working. Use π = 3.14. A calculator is allowed for question 7.",
+  "links": [["Christmas maths: Year 5 and 6", "/printables/christmas-maths-worksheet-year-5-6/"], ["Advent maths calendar", "/printables/advent-maths-calendar/"], ["KS3 Maths question bank", "/question-bank/maths/"], ["Worksheet maker", "/worksheets/"]],
+  "faq": [["Is this worksheet free?", "Yes. Print it or save it as a PDF as often as you like. There is no sign-up."], ["Is it good for an end-of-term lesson?", "Yes. It mixes most KS3 strands (number, algebra, ratio, geometry, probability and statistics), so it works as a festive revision lesson in Year 7, 8 or 9."]],
+  "questions": [
+    {"q": "An elf factory makes cars, dolls and games in the ratio 3 : 2 : 5. It makes 600 toys. How many are games?", "a": "300 games", "explain": "3 + 2 + 5 = 10 parts. 600 ÷ 10 = 60 toys per part. Games are 5 parts: 5 × 60 = 300."},
+    {"q": "A Christmas tree cost £45 last year. This year the price has gone up by 20%. What is the new price?", "a": "£54", "explain": "10% of £45 is £4.50, so 20% is £9. £45 + £9 = £54. (Or £45 × 1.2 = £54.)"},
+    {"q": "The big sleigh holds 5 more than twice as many presents as the small sleigh. The big sleigh holds 85 presents. How many does the small sleigh hold?", "a": "40 presents", "explain": "Let the small sleigh hold x. Then 2x + 5 = 85, so 2x = 80 and x = 40."},
+    {"q": "The rows of baubles on a tree go 3, 7, 11, 15, ... Which expression gives the number in row n?", "options": ["4n − 1", "4n + 3", "n + 4", "3n + 4"], "a": "4n − 1", "explain": "The numbers go up by 4 each time, so start with 4n. For n = 1, 4n = 4, and the first term is 3, so subtract 1: 4n − 1."},
+    {"q": "Using the same pattern (3, 7, 11, 15, ...), how many baubles are in row 20?", "a": "79 baubles", "explain": "4 × 20 − 1 = 80 − 1 = 79."},
+    {"q": "A bag has 4 red, 6 gold and 10 silver baubles. One is taken out without looking. What is the probability that it is gold? Give your answer as a fraction in its simplest form.", "a": "{3/10}", "explain": "There are 4 + 6 + 10 = 20 baubles and 6 are gold. {6/20} = {3/10}."},
+    {"q": "A round wreath has a radius of 21 cm. What is its circumference? Use π = 3.14.", "a": "131.88 cm", "explain": "Circumference = 2 × π × r = 2 × 3.14 × 21 = 131.88 cm."},
+    {"q": "Five friends got 3, 5, 6, 8 and 8 presents. What is the mean number of presents?", "a": "6 presents", "explain": "Total: 3 + 5 + 6 + 8 + 8 = 30. Mean = 30 ÷ 5 = 6."},
+    {"q": "Santa flies 1,800 km in 45 minutes at a steady speed. What is his speed in km per hour?", "a": "2,400 km/h", "explain": "45 minutes is {3/4} of an hour. 1,800 ÷ 3 = 600 km every 15 minutes, so 4 × 600 = 2,400 km in 60 minutes."},
+    {"q": "Expand 3(2x + 4).", "options": ["6x + 12", "6x + 4", "5x + 7", "2x + 12"], "a": "6x + 12", "explain": "Multiply everything inside the bracket by 3: 3 × 2x = 6x and 3 × 4 = 12."},
+    {"q": "The middle of a five-pointed star is a regular pentagon. What is the size of each interior angle of a regular pentagon?", "a": "108°", "explain": "The interior angles of a pentagon add up to (5 − 2) × 180° = 540°. 540 ÷ 5 = 108°."},
+    {"q": "A box of chocolates cost £12 before Christmas. After Christmas it costs £9. What is the percentage decrease?", "a": "25%", "explain": "The price went down by £3. {3/12} = {1/4} = 25% of the old price."}
+  ]
+}

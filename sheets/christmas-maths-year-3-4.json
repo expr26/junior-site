@@ -1,0 +1,26 @@
+{
+  "slug": "christmas-maths-worksheet-year-3-4",
+  "title": "Christmas maths worksheet: Year 3 and 4",
+  "seo_title": "Christmas maths worksheet for Year 3 and 4 with answers (free printable)",
+  "description": "A free Christmas maths worksheet for Year 3 and Year 4 (ages 7 to 9): 12 festive word problems on times tables, adding, money, time and fractions, with an answer page.",
+  "level": "Years 3 and 4 · ages 7 to 9",
+  "group": "Christmas",
+  "icon": "🎄",
+  "intro": "12 festive word problems: presents, crackers, mince pies and a very busy elf. Times tables, adding and taking away, money, time and fractions, with an answer page that explains each one.",
+  "links": [["Christmas maths: Year 5 and 6", "/printables/christmas-maths-worksheet-year-5-6/"], ["Advent maths calendar", "/printables/advent-maths-calendar/"], ["Times tables chart", "/printables/times-tables-chart/"], ["Times Table Trainer game", "/games/times-table-trainer/"]],
+  "faq": [["Is this worksheet free?", "Yes. Print it or save it as a PDF as often as you like. There is no sign-up."], ["Which year groups is it for?", "It is written for Year 3 and Year 4 (ages 7 to 9) and uses the times tables up to 10 × 10, money in pence and pounds, and simple fractions from the National Curriculum for England."]],
+  "questions": [
+    {"q": "Santa has 8 sacks. Each sack holds 6 presents. How many presents is that altogether?", "a": "48 presents", "explain": "8 lots of 6: 8 × 6 = 48."},
+    {"q": "Mia's advent calendar has 24 doors. She has opened 9 of them. How many doors are left to open?", "a": "15 doors", "explain": "24 − 9 = 15. Check: 15 + 9 = 24."},
+    {"q": "A box holds 12 crackers. How many crackers are there in 3 boxes?", "a": "36 crackers", "explain": "3 × 12 = 36. You can also add: 12 + 12 + 12 = 36."},
+    {"q": "One mince pie costs 35p. How much do 2 mince pies cost?", "a": "70p", "explain": "Double 35p: 30 + 30 = 60 and 5 + 5 = 10, so 70p."},
+    {"q": "The tree is 2 metres tall. The star on top adds 20 cm. How tall are the tree and the star together, in centimetres?", "a": "220 cm", "explain": "1 metre = 100 cm, so 2 metres = 200 cm. 200 + 20 = 220 cm."},
+    {"q": "30 baubles are shared equally between 5 branches. How many baubles go on each branch?", "a": "6 baubles", "explain": "30 ÷ 5 = 6, because 6 × 5 = 30."},
+    {"q": "The school Christmas play starts at 2:15 pm and lasts 45 minutes. What time does it finish?", "a": "3:00 pm", "explain": "From 2:15, 45 minutes takes you to 3:00. (15 minutes to 2:30, then 30 more minutes to 3:00.)"},
+    {"q": "An elf makes 7 toys every hour. How many toys does the elf make in 8 hours?", "a": "56 toys", "explain": "8 × 7 = 56. Tip: 5 × 7 = 35 and 3 × 7 = 21, and 35 + 21 = 56."},
+    {"q": "Each gingerbread person has 3 buttons. Ben used 27 buttons. How many gingerbread people did he decorate?", "a": "9 gingerbread people", "explain": "27 ÷ 3 = 9, because 9 × 3 = 27."},
+    {"q": "There are 20 candy canes. {1/4} of them are green. How many are green?", "a": "5 candy canes", "explain": "To find a quarter, divide by 4: 20 ÷ 4 = 5."},
+    {"q": "How many legs do 4 reindeer have altogether?", "a": "16 legs", "explain": "Each reindeer has 4 legs: 4 × 4 = 16."},
+    {"q": "The elves wrapped 287 presents. Round 287 to the nearest 10.", "a": "290", "explain": "287 is between 280 and 290. The ones digit is 7, which is 5 or more, so round up to 290."}
+  ]
+}

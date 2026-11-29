@@ -15,8 +15,11 @@ HERE = Path(__file__).resolve().parent
 
 
 def page(path):
-    d = json.loads(path.read_text(encoding="utf-8"))
-    where = path.relative_to(HERE)
+    return render(json.loads(path.read_text(encoding="utf-8")), path.relative_to(HERE))
+
+
+def render(d, where):
+    """One test page from a test dict (a diag/ file, or a test made from the question bank by exams.py)."""
     qs = []
     for k, q in enumerate(d["questions"], 1):
         w = f"{where} question {k}"

@@ -53,7 +53,7 @@
     if (q.t === 'mc') {
       var order = q.options.map(function (_, k) { return k; });
       if (!q.keep) for (var k = order.length - 1; k > 0; k--) { var j = Math.floor(Math.random() * (k + 1)), t = order[k]; order[k] = order[j]; order[j] = t; }
-      var list = h('div', 'q-options');
+      var list = h('div', 'q-options' + (q.keep ? ' opts-row' : ''));
       order.forEach(function (idx) {
         var b = h('button', 'opt', q.options[idx]); b.type = 'button'; b.setAttribute('data-i', idx);
         b.addEventListener('click', function () { b.classList.add(idx === q.answer ? 'right' : 'wrong'); done(idx === q.answer ? 'good' : 'missed'); });

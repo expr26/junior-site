@@ -1,0 +1,280 @@
+{
+ "slug": "respiration",
+ "title": "Respiration",
+ "ks3": "Cellular processes: aerobic and anaerobic respiration",
+ "art": "respiration",
+ "intro": "Every living cell needs energy. Learn how cells release it from glucose, with and without oxygen, and how respiration is different from breathing.",
+ "description": "Free KS3 Biology questions with answers on respiration: aerobic and anaerobic respiration, word equations, mitochondria, lactic acid, fermentation by yeast, and respiration vs breathing. Marked instantly, for Year 7, 8 and 9.",
+ "subtopics": [
+  {
+   "slug": "aerobic",
+   "title": "Aerobic respiration"
+  },
+  {
+   "slug": "anaerobic",
+   "title": "Anaerobic respiration"
+  },
+  {
+   "slug": "compare",
+   "title": "Respiration, breathing and photosynthesis"
+  }
+ ],
+ "questions": [
+  {
+   "id": "rsp-01",
+   "sub": "aerobic",
+   "level": 1,
+   "type": "mc",
+   "q": "What is **respiration**?",
+   "options": [
+    "A chemical reaction in cells that releases energy from glucose",
+    "Breathing in and out",
+    "Making glucose using light",
+    "Breaking down food in the stomach"
+   ],
+   "answer": 0,
+   "hint": "It happens inside every living cell, not just in the lungs.",
+   "explain": "Respiration is a chemical reaction in cells that releases energy from glucose. Breathing is something different: it moves air in and out of the lungs."
+  },
+  {
+   "id": "rsp-02",
+   "sub": "aerobic",
+   "level": 1,
+   "type": "mc",
+   "q": "In which part of a cell does most aerobic respiration happen?",
+   "options": [
+    "Mitochondria",
+    "Nucleus",
+    "Cell membrane",
+    "Vacuole"
+   ],
+   "answer": 0,
+   "hint": "They are sometimes called the cell's 'power stations'.",
+   "explain": "Aerobic respiration happens mostly in the mitochondria."
+  },
+  {
+   "id": "rsp-03",
+   "sub": "aerobic",
+   "level": 1,
+   "type": "mc",
+   "q": "Complete the word equation for aerobic respiration: glucose + oxygen → ?",
+   "options": [
+    "carbon dioxide + water",
+    "oxygen + water",
+    "glucose + carbon dioxide",
+    "lactic acid"
+   ],
+   "answer": 0,
+   "hint": "Think about what you breathe out, and what makes a mirror misty when you breathe on it.",
+   "explain": "glucose + oxygen → carbon dioxide + water, and energy is released (transferred) for the cell to use."
+  },
+  {
+   "id": "rsp-04",
+   "sub": "aerobic",
+   "level": 2,
+   "type": "mc",
+   "q": "Which living things respire?",
+   "options": [
+    "All living things, including plants",
+    "Only animals",
+    "Only animals with lungs",
+    "Plants only at night"
+   ],
+   "answer": 0,
+   "hint": "Every living cell needs energy, all the time.",
+   "explain": "All living things respire, all the time. Plants respire day and night, as well as photosynthesising in the light."
+  },
+  {
+   "id": "rsp-05",
+   "sub": "aerobic",
+   "level": 2,
+   "type": "mc",
+   "q": "How does glucose get to your muscle cells?",
+   "options": [
+    "It is dissolved in the blood plasma",
+    "It travels in the air through the lungs",
+    "It is carried by haemoglobin in red blood cells",
+    "It travels along the nerves"
+   ],
+   "answer": 0,
+   "hint": "Haemoglobin carries a gas, not a sugar.",
+   "explain": "Glucose from digested food is dissolved in the plasma (the liquid part of blood). Red blood cells carry oxygen, using haemoglobin."
+  },
+  {
+   "id": "rsp-06",
+   "sub": "aerobic",
+   "level": 3,
+   "type": "mc",
+   "q": "Why do muscle cells have lots of mitochondria?",
+   "options": [
+    "Muscles need lots of energy, released by respiration in mitochondria",
+    "Mitochondria store protein to make muscles stronger",
+    "Mitochondria store oxygen for later",
+    "Mitochondria make glucose for the muscle"
+   ],
+   "answer": 0,
+   "hint": "What happens in mitochondria, and what do muscles need for moving?",
+   "explain": "Muscle cells need a lot of energy to contract. More mitochondria means more aerobic respiration, so more energy is released."
+  },
+  {
+   "id": "rsp-07",
+   "sub": "anaerobic",
+   "level": 1,
+   "type": "mc",
+   "q": "When do cells respire **anaerobically**?",
+   "options": [
+    "When there is not enough oxygen",
+    "When there is too much oxygen",
+    "When there is no glucose",
+    "Only when it is dark"
+   ],
+   "answer": 0,
+   "hint": "'An-' means 'without' and 'aerobic' is about air (oxygen).",
+   "explain": "Anaerobic respiration happens without enough oxygen, for example in muscles during a sprint."
+  },
+  {
+   "id": "rsp-08",
+   "sub": "anaerobic",
+   "level": 2,
+   "type": "mc",
+   "q": "What is the word equation for anaerobic respiration in human muscles?",
+   "options": [
+    "glucose → lactic acid",
+    "glucose + oxygen → carbon dioxide + water",
+    "glucose → ethanol + carbon dioxide",
+    "glucose → oxygen"
+   ],
+   "answer": 0,
+   "hint": "In humans it makes just one product, which builds up in tired muscles.",
+   "explain": "In human muscles: glucose → lactic acid. The ethanol equation is for yeast."
+  },
+  {
+   "id": "rsp-09",
+   "sub": "anaerobic",
+   "level": 2,
+   "type": "mc",
+   "q": "Yeast respires anaerobically (fermentation). What does it make?",
+   "options": [
+    "Ethanol and carbon dioxide",
+    "Only lactic acid",
+    "Oxygen and water",
+    "Glucose and oxygen"
+   ],
+   "answer": 0,
+   "hint": "One product is a gas, the other is the alcohol in drinks.",
+   "explain": "In yeast: glucose → ethanol + carbon dioxide. This is used in baking and brewing."
+  },
+  {
+   "id": "rsp-10",
+   "sub": "anaerobic",
+   "level": 2,
+   "type": "mc",
+   "q": "Why does bread dough rise when yeast is added?",
+   "options": [
+    "The yeast makes carbon dioxide gas, which is trapped in the dough",
+    "The yeast makes oxygen gas",
+    "The flour melts and expands",
+    "The water in the dough boils"
+   ],
+   "answer": 0,
+   "hint": "Which gas does yeast make when it respires?",
+   "explain": "Yeast respires and makes carbon dioxide. Bubbles of the gas get trapped in the dough, so it rises."
+  },
+  {
+   "id": "rsp-11",
+   "sub": "anaerobic",
+   "level": 3,
+   "type": "mc",
+   "q": "How does anaerobic respiration compare with aerobic respiration?",
+   "options": [
+    "It releases much less energy from each glucose molecule",
+    "It releases much more energy from each glucose molecule",
+    "It needs more oxygen",
+    "It makes more water"
+   ],
+   "answer": 0,
+   "hint": "Why can't you sprint for an hour?",
+   "explain": "Anaerobic respiration releases much less energy from the same amount of glucose, so it can only be used for short bursts."
+  },
+  {
+   "id": "rsp-12",
+   "sub": "anaerobic",
+   "level": 3,
+   "type": "mc",
+   "q": "After a sprint you keep breathing hard for a while. Why?",
+   "options": [
+    "To take in extra oxygen to break down the lactic acid that built up",
+    "To cool down your lungs",
+    "To breathe out the lactic acid",
+    "Because your heart has stopped beating fast"
+   ],
+   "answer": 0,
+   "hint": "This extra oxygen is sometimes called an 'oxygen debt'.",
+   "explain": "During the sprint, lactic acid builds up. Afterwards you need extra oxygen to break it down: this is the oxygen debt."
+  },
+  {
+   "id": "rsp-13",
+   "sub": "compare",
+   "level": 1,
+   "type": "mc",
+   "q": "Which sentence is correct?",
+   "options": [
+    "Breathing moves air in and out of the lungs; respiration releases energy in cells",
+    "Breathing and respiration are the same thing",
+    "Respiration only happens in the lungs",
+    "Breathing happens inside the mitochondria"
+   ],
+   "answer": 0,
+   "hint": "One is a movement of air, the other is a chemical reaction.",
+   "explain": "Breathing (ventilation) moves air in and out of the lungs. Respiration is a chemical reaction in every cell."
+  },
+  {
+   "id": "rsp-14",
+   "sub": "compare",
+   "level": 2,
+   "type": "mc",
+   "q": "You breathe out through limewater and it turns milky (cloudy). This shows that breathed-out air contains more...",
+   "options": [
+    "carbon dioxide",
+    "oxygen",
+    "nitrogen",
+    "water vapour"
+   ],
+   "answer": 0,
+   "hint": "Limewater is the test for one gas.",
+   "explain": "Limewater turns milky with carbon dioxide. Breathed-out air has more carbon dioxide because your cells make it in respiration."
+  },
+  {
+   "id": "rsp-15",
+   "sub": "compare",
+   "level": 2,
+   "type": "mc",
+   "q": "How are photosynthesis and aerobic respiration linked?",
+   "options": [
+    "The products of one are the reactants of the other",
+    "They both need light",
+    "They both happen only in animals",
+    "They both make oxygen"
+   ],
+   "answer": 0,
+   "hint": "Write the two word equations side by side.",
+   "explain": "Photosynthesis: carbon dioxide + water → glucose + oxygen. Respiration: glucose + oxygen → carbon dioxide + water. Each uses what the other makes."
+  },
+  {
+   "id": "rsp-16",
+   "sub": "compare",
+   "level": 3,
+   "type": "mc",
+   "q": "A plant is sealed in a jar and kept in the dark for a day. Which gas increases in the jar?",
+   "options": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Nitrogen",
+    "Hydrogen"
+   ],
+   "answer": 0,
+   "hint": "In the dark, which of the two processes can the plant still do?",
+   "explain": "In the dark the plant cannot photosynthesise, but it still respires. Respiration uses oxygen and gives out carbon dioxide."
+  }
+ ]
+}

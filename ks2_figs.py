@@ -288,3 +288,33 @@ def table(head, rows, **_):
 
 
 FIGS.update({"colchart": barchart, "linegraph": linegraph, "picto": picto, "table": table})
+
+
+# ---------- bar models (Singapore-style) ----------
+def barmodel(rows, total=None, unit=34, **_):
+    """rows: [{"label": "Ben", "parts": [["63", 4], ["18", 1]]}, ...]; each part is [text, width in units], text "?" is shaded.
+    total: optional text for a bracket over the first row (the whole)."""
+    lw = 60 if any(r.get("label") for r in rows) else 0
+    width = max(sum(p[1] for p in r["parts"]) for r in rows) * unit
+    top = 30 if total else 6
+    h = top + len(rows) * 46
+    p = []
+    if total:
+        w0 = sum(x[1] for x in rows[0]["parts"]) * unit
+        p.append(f'<path d="M{lw} {top - 6} v-8 h{w0} v8" fill="none" stroke="{NAVY}" stroke-width="2"/>'
+                 f'<text x="{lw + w0 / 2}" y="{top - 18}" text-anchor="middle" font-size="16" font-weight="700" fill="{NAVY}">{html.escape(total)}</text>')
+    for i, r in enumerate(rows):
+        y, x = top + i * 46, lw
+        if r.get("label"):
+            p.append(f'<text x="{lw - 8}" y="{y + 24}" text-anchor="end" font-size="15" font-weight="600" fill="{NAVY}">{html.escape(r["label"])}</text>')
+        for text, n in r["parts"]:
+            w = n * unit
+            fill = FUN if text == "?" else (GOLD_LT if i % 2 == 0 else "var(--sci-lt, #d9f2ee)")
+            p.append(f'<rect x="{x}" y="{y}" width="{w}" height="36" rx="4" fill="{fill}" fill-opacity="{0.35 if text == "?" else 1}" stroke="{NAVY}" stroke-width="2"/>'
+                     f'<text x="{x + w / 2}" y="{y + 24}" text-anchor="middle" font-size="16" font-weight="700" fill="{NAVY}">{html.escape(text)}</text>')
+            x += w
+    label = "Bar model: " + "; ".join((r.get("label", "") + " " + " + ".join(t for t, _ in r["parts"])).strip() for r in rows) + (f"; total {total}" if total else "")
+    return _svg(lw + width + 4, h, f'<g font-family="sans-serif">{"".join(p)}</g>', label)
+
+
+FIGS.update({"barmodel": barmodel})

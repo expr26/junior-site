@@ -55,6 +55,7 @@
     { id: 'topic-materials', icon: '🧪', name: 'Material scientist', desc: 'Finish every Materials unit.' },
     { id: 'topic-earth-and-space', icon: '🪐', name: 'Space cadet', desc: 'Finish every Earth and space unit.' },
     { id: 'topic-evolution-and-inheritance', icon: '🦒', name: 'Darwin\'s helper', desc: 'Finish every Evolution and inheritance unit.' },
+    { id: 'topic-bar-models', icon: '📊', name: 'Bar model boss', desc: 'Finish every Word problems and bar models unit.' },
     { id: 'level-check', icon: '🧭', name: 'Know where I am', desc: 'Finish a level check, like Ready for Year 7?' },
     { id: 'mtc', icon: '🧮', name: 'Tables checker', desc: 'Finish a Year 4 times tables check practice.' },
     { id: 'mtc-25', icon: '💯', name: '25 out of 25', desc: 'Get all 25 right in a times tables check practice.' },

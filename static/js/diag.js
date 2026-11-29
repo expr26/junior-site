@@ -52,7 +52,7 @@
     skip.addEventListener('click', function () { done('skip'); });
     if (q.t === 'mc') {
       var order = q.options.map(function (_, k) { return k; });
-      for (var k = order.length - 1; k > 0; k--) { var j = Math.floor(Math.random() * (k + 1)), t = order[k]; order[k] = order[j]; order[j] = t; }
+      if (!q.keep) for (var k = order.length - 1; k > 0; k--) { var j = Math.floor(Math.random() * (k + 1)), t = order[k]; order[k] = order[j]; order[j] = t; }
       var list = h('div', 'q-options');
       order.forEach(function (idx) {
         var b = h('button', 'opt', q.options[idx]); b.type = 'button'; b.setAttribute('data-i', idx);
@@ -125,10 +125,11 @@
     }).join('');
     box.innerHTML = '';
     var end = h('div', 'endcard diag-end');
-    end.innerHTML = '<div class="end-mascot cheer">' + mascotSvg + '</div><h3>You finished the check!</h3>' +
-      '<p>' + (nReady === keys.length ? 'Wow: you\'re ready in every area. Secondary school Maths, here you come!' :
+    end.innerHTML = '<div class="end-mascot cheer">' + mascotSvg + '</div><h3>You finished! 🎉</h3>' +
+      '<p>' + (nReady === keys.length ? 'Wow: you\'re ready in every area. ' + (D.done || '') :
         nReady ? 'You\'re ready in ' + nReady + ' of ' + keys.length + ' areas. Start with the 🎯 ones at the top: a little practice there will help the most.' :
         'Great effort! Now you know exactly where to start. Pick one 🎯 area and have a go at the practice.') + '</p>' +
+      '<p><b>' + Object.keys(right).reduce(function (t, k) { return t + right[k]; }, 0) + ' out of ' + Q.length + ' right.</b></p>' +
       '<ul class="plain diag-list">' + rows + '</ul>' +
       '<p class="end-score"><b>+' + earned + ' ⭐</b> for finishing</p>' +
       (badges.length ? '<div class="end-badges"><p><b>New badges</b></p>' + badges.map(function (b) { return '<span class="badge-pill"><span>' + b.icon + '</span>' + b.name + '</span>'; }).join('') + '</div>' : '') +

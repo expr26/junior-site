@@ -36,6 +36,8 @@ def pages():
   <div class="wrap">
     <a class="card ks2-banner" href="/ready-for-year-7/"><span class="ks2-ic" aria-hidden="true">🧭</span><span class="tag">Year 6 · 24 questions</span>
       <h3>Ready for Year 7?</h3><p>A friendly check of the Maths you'll need at secondary school. No timer. See what you're ready for and where to practise.</p><span class="go">Start the check →</span></a>
+    <a class="card ks2-banner" href="/sats/"><span class="ks2-ic" aria-hidden="true">📝</span><span class="tag">Year 6 · free practice</span>
+      <h3>KS2 SATs Maths practice</h3><p>Arithmetic and reasoning tests like the real papers, marked as you go, plus a printable paper with answers.</p><span class="go">Start →</span></a>
     <a class="card ks2-banner" href="/times-tables-check/"><span class="ks2-ic" aria-hidden="true">🧮</span><span class="tag">Year 4 · 25 questions</span>
       <h3>Times tables check practice</h3><p>25 questions like the Year 4 multiplication tables check, on a number pad. No timer unless a parent switches it on.</p><span class="go">Start →</span></a>
     <h2>Topics</h2>

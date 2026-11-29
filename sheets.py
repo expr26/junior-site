@@ -19,7 +19,7 @@ import topics
 HERE = Path(__file__).resolve().parent
 E = html.escape
 CSS = '<link rel="stylesheet" href="/static/css/qbank.css">'
-GROUPS = ["Christmas", "SATs", "Word problems"]
+GROUPS = ["Christmas", "SATs", "Word problems", "11+"]
 
 
 def _faq(items):

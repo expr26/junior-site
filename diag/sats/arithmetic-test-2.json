@@ -1,0 +1,245 @@
+{
+ "crumbs": [
+  [
+   "Ages 9 to 11",
+   "/ks2/"
+  ],
+  [
+   "KS2 SATs Maths",
+   "/sats/"
+  ]
+ ],
+ "bubble": "20 calculations like SATs Paper 1. Grab some paper for working out. No timer!",
+ "done": "You're ready for the arithmetic paper!",
+ "icon": "🧮",
+ "tag": "Paper 1 style · 20 questions",
+ "slug": "sats-arithmetic-test-2",
+ "url": "/sats/arithmetic-test-2/",
+ "title": "SATs arithmetic practice test 2",
+ "crumb": "Arithmetic test 2",
+ "seo_title": "KS2 SATs arithmetic practice test 2: free online, with answers",
+ "description": "Free KS2 SATs arithmetic practice test 2 for Year 6: 20 calculations like Paper 1 (column methods, long division, fractions, decimals, percentages), marked on screen with every answer explained. No timer, no sign-up.",
+ "card": "Column methods, long division, fractions, decimals and percentages, marked as you go.",
+ "intro": "20 calculations like the ones in SATs Paper 1. Work them out on paper, type the answer, and see the right answer and the method straight away.",
+ "about": [
+  "For parents",
+  "In the real KS2 SATs, Paper 1 is arithmetic: 36 calculations in 30 minutes, worth 40 marks. This practice has 20 calculations in the same style, with no timer, so your child can show what they know and learn from each answer.",
+  "Each area at the end links to free practice on this site. Children may write on paper while they work, as in the real paper."
+ ],
+ "areas": {
+  "add": {
+   "name": "Adding and subtracting",
+   "icon": "➕",
+   "links": [
+    [
+     "Written methods",
+     "/maths/written-methods/"
+    ],
+    [
+     "Mental maths",
+     "/maths/mental-maths/"
+    ]
+   ]
+  },
+  "mul": {
+   "name": "Multiplying",
+   "icon": "✖️",
+   "links": [
+    [
+     "Written methods",
+     "/maths/written-methods/"
+    ],
+    [
+     "Times tables",
+     "/maths/times-tables/"
+    ]
+   ]
+  },
+  "div": {
+   "name": "Dividing",
+   "icon": "➗",
+   "links": [
+    [
+     "Written methods",
+     "/maths/written-methods/"
+    ]
+   ]
+  },
+  "frac": {
+   "name": "Fractions",
+   "icon": "🍕",
+   "links": [
+    [
+     "Fractions",
+     "/maths/fractions/"
+    ],
+    [
+     "Fractions questions",
+     "/question-bank/maths/fractions-decimals-percentages/"
+    ]
+   ]
+  },
+  "dec": {
+   "name": "Decimals and percentages",
+   "icon": "💯",
+   "links": [
+    [
+     "Decimals and percentages",
+     "/maths/decimals-and-percentages/"
+    ]
+   ]
+  },
+  "ord": {
+   "name": "Order of operations and powers",
+   "icon": "🧩",
+   "links": [
+    [
+     "Factors, primes and powers",
+     "/question-bank/maths/factors-primes-and-powers/"
+    ]
+   ]
+  }
+ },
+ "questions": [
+  {
+   "area": "add",
+   "type": "num",
+   "q": "7,094 + 865 =",
+   "answer": "7959",
+   "explain": "Line up the ones: 7,094 + 865 = 7,959."
+  },
+  {
+   "area": "add",
+   "type": "num",
+   "q": "60,000 − 24,817 =",
+   "answer": "35183",
+   "explain": "Count up from 24,817: 3 to 24,820, 180 to 25,000, 35,000 to 60,000. 3 + 180 + 35,000 = 35,183."
+  },
+  {
+   "area": "add",
+   "type": "num",
+   "q": "12.4 − 3.75 =",
+   "answer": "8.65",
+   "explain": "Write 12.4 as 12.40: 12.40 − 3.75 = 8.65."
+  },
+  {
+   "area": "add",
+   "type": "num",
+   "q": "456 + 1,200 + 44 =",
+   "answer": "1700",
+   "explain": "Add 456 and 44 first to make 500, then 500 + 1,200 = 1,700."
+  },
+  {
+   "area": "mul",
+   "type": "num",
+   "q": "509 × 6 =",
+   "answer": "3054",
+   "explain": "500 × 6 = 3,000 and 9 × 6 = 54. 3,000 + 54 = 3,054."
+  },
+  {
+   "area": "mul",
+   "type": "num",
+   "q": "1,234 × 45 =",
+   "answer": "55530",
+   "explain": "Long multiplication: 1,234 × 5 = 6,170 and 1,234 × 40 = 49,360. 6,170 + 49,360 = 55,530."
+  },
+  {
+   "area": "mul",
+   "type": "num",
+   "q": "0.25 × 12 =",
+   "answer": "3",
+   "explain": "0.25 is a quarter. A quarter of 12 is 3."
+  },
+  {
+   "area": "div",
+   "type": "num",
+   "q": "9,135 ÷ 5 =",
+   "answer": "1827",
+   "explain": "Short division: 9 ÷ 5 = 1 r 4, 41 ÷ 5 = 8 r 1, 13 ÷ 5 = 2 r 3, 35 ÷ 5 = 7. So 1,827."
+  },
+  {
+   "area": "div",
+   "type": "num",
+   "q": "4,968 ÷ 36 =",
+   "answer": "138",
+   "explain": "36 × 100 = 3,600, leaving 1,368. 36 × 30 = 1,080, leaving 288. 36 × 8 = 288. 100 + 30 + 8 = 138."
+  },
+  {
+   "area": "div",
+   "type": "num",
+   "q": "420 ÷ 1,000 =",
+   "answer": "0.42",
+   "explain": "Dividing by 1,000 moves every digit three places to the right: 0.42."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "{2/3} + {1/4} =",
+   "answer": "11/12",
+   "explain": "Use twelfths: {2/3} = {8/12} and {1/4} = {3/12}. {8/12} + {3/12} = {11/12}."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "{7/8} − {1/2} =",
+   "answer": "3/8",
+   "explain": "{1/2} = {4/8}. {7/8} − {4/8} = {3/8}."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "{3/4} × {2/9} =",
+   "answer": "1/6",
+   "explain": "3 × 2 = 6 and 4 × 9 = 36, so {6/36}, which simplifies to {1/6}."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "{2/5} ÷ 2 =",
+   "answer": "1/5",
+   "explain": "Half of 2 fifths is 1 fifth: {1/5}."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "{5/8} of 64 =",
+   "answer": "40",
+   "explain": "{1/8} of 64 is 8, so {5/8} is 5 × 8 = 40."
+  },
+  {
+   "area": "dec",
+   "type": "num",
+   "q": "35% of 80 =",
+   "answer": "28",
+   "explain": "10% of 80 is 8, so 30% is 24. 5% is 4. 24 + 4 = 28."
+  },
+  {
+   "area": "dec",
+   "type": "num",
+   "q": "3.6 ÷ 4 =",
+   "answer": "0.9",
+   "explain": "36 ÷ 4 = 9, so 3.6 ÷ 4 = 0.9."
+  },
+  {
+   "area": "dec",
+   "type": "num",
+   "q": "1% of 3,500 =",
+   "answer": "35",
+   "explain": "1% means divide by 100: 3,500 ÷ 100 = 35."
+  },
+  {
+   "area": "ord",
+   "type": "num",
+   "q": "(15 + 9) ÷ 3 =",
+   "answer": "8",
+   "explain": "Brackets first: 15 + 9 = 24. Then 24 ÷ 3 = 8."
+  },
+  {
+   "area": "ord",
+   "type": "num",
+   "q": "5³ =",
+   "answer": "125",
+   "explain": "5³ means 5 × 5 × 5. 5 × 5 = 25 and 25 × 5 = 125."
+  }
+ ]
+}

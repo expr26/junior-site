@@ -1,0 +1,245 @@
+{
+ "crumbs": [
+  [
+   "Ages 9 to 11",
+   "/ks2/"
+  ],
+  [
+   "KS2 SATs Maths",
+   "/sats/"
+  ]
+ ],
+ "bubble": "20 calculations like SATs Paper 1. Grab some paper for working out. No timer!",
+ "done": "You're ready for the arithmetic paper!",
+ "icon": "🧮",
+ "tag": "Paper 1 style · 20 questions",
+ "slug": "sats-arithmetic-test-1",
+ "url": "/sats/arithmetic-test-1/",
+ "title": "SATs arithmetic practice test 1",
+ "crumb": "Arithmetic test 1",
+ "seo_title": "KS2 SATs arithmetic practice test 1: free online, with answers",
+ "description": "Free KS2 SATs arithmetic practice test 1 for Year 6: 20 calculations like Paper 1 (column methods, long division, fractions, decimals, percentages), marked on screen with every answer explained. No timer, no sign-up.",
+ "card": "Column methods, long division, fractions, decimals and percentages, marked as you go.",
+ "intro": "20 calculations like the ones in SATs Paper 1. Work them out on paper, type the answer, and see the right answer and the method straight away.",
+ "about": [
+  "For parents",
+  "In the real KS2 SATs, Paper 1 is arithmetic: 36 calculations in 30 minutes, worth 40 marks. This practice has 20 calculations in the same style, with no timer, so your child can show what they know and learn from each answer.",
+  "Each area at the end links to free practice on this site. Children may write on paper while they work, as in the real paper."
+ ],
+ "areas": {
+  "add": {
+   "name": "Adding and subtracting",
+   "icon": "➕",
+   "links": [
+    [
+     "Written methods",
+     "/maths/written-methods/"
+    ],
+    [
+     "Mental maths",
+     "/maths/mental-maths/"
+    ]
+   ]
+  },
+  "mul": {
+   "name": "Multiplying",
+   "icon": "✖️",
+   "links": [
+    [
+     "Written methods",
+     "/maths/written-methods/"
+    ],
+    [
+     "Times tables",
+     "/maths/times-tables/"
+    ]
+   ]
+  },
+  "div": {
+   "name": "Dividing",
+   "icon": "➗",
+   "links": [
+    [
+     "Written methods",
+     "/maths/written-methods/"
+    ]
+   ]
+  },
+  "frac": {
+   "name": "Fractions",
+   "icon": "🍕",
+   "links": [
+    [
+     "Fractions",
+     "/maths/fractions/"
+    ],
+    [
+     "Fractions questions",
+     "/question-bank/maths/fractions-decimals-percentages/"
+    ]
+   ]
+  },
+  "dec": {
+   "name": "Decimals and percentages",
+   "icon": "💯",
+   "links": [
+    [
+     "Decimals and percentages",
+     "/maths/decimals-and-percentages/"
+    ]
+   ]
+  },
+  "ord": {
+   "name": "Order of operations and powers",
+   "icon": "🧩",
+   "links": [
+    [
+     "Factors, primes and powers",
+     "/question-bank/maths/factors-primes-and-powers/"
+    ]
+   ]
+  }
+ },
+ "questions": [
+  {
+   "area": "add",
+   "type": "num",
+   "q": "4,567 + 2,385 =",
+   "answer": "6952",
+   "explain": "Column addition: 7 + 5 = 12 (write 2, carry 1), 6 + 8 + 1 = 15 (write 5, carry 1), 5 + 3 + 1 = 9, 4 + 2 = 6. So 6,952."
+  },
+  {
+   "area": "add",
+   "type": "num",
+   "q": "8,002 − 3,457 =",
+   "answer": "4545",
+   "explain": "Column subtraction, exchanging across the zeros: 8,002 − 3,457 = 4,545. Check: 4,545 + 3,457 = 8,002."
+  },
+  {
+   "area": "add",
+   "type": "num",
+   "q": "34.6 + 7.85 =",
+   "answer": "42.45",
+   "explain": "Line up the decimal points: 34.60 + 7.85 = 42.45."
+  },
+  {
+   "area": "add",
+   "type": "num",
+   "q": "1,000 − 368 =",
+   "answer": "632",
+   "explain": "Count up from 368: 2 to 370, 30 to 400, 600 to 1,000. 2 + 30 + 600 = 632."
+  },
+  {
+   "area": "mul",
+   "type": "num",
+   "q": "346 × 7 =",
+   "answer": "2422",
+   "explain": "300 × 7 = 2,100, 40 × 7 = 280, 6 × 7 = 42. 2,100 + 280 + 42 = 2,422."
+  },
+  {
+   "area": "mul",
+   "type": "num",
+   "q": "2,145 × 23 =",
+   "answer": "49335",
+   "explain": "Long multiplication: 2,145 × 3 = 6,435 and 2,145 × 20 = 42,900. 6,435 + 42,900 = 49,335."
+  },
+  {
+   "area": "mul",
+   "type": "num",
+   "q": "4.7 × 100 =",
+   "answer": "470",
+   "explain": "Multiplying by 100 moves every digit two places to the left: 470."
+  },
+  {
+   "area": "div",
+   "type": "num",
+   "q": "8,712 ÷ 6 =",
+   "answer": "1452",
+   "explain": "Short division: 8 ÷ 6 = 1 r 2, 27 ÷ 6 = 4 r 3, 31 ÷ 6 = 5 r 1, 12 ÷ 6 = 2. So 1,452."
+  },
+  {
+   "area": "div",
+   "type": "num",
+   "q": "3,216 ÷ 24 =",
+   "answer": "134",
+   "explain": "Long division: 24 × 100 = 2,400, leaving 816. 24 × 30 = 720, leaving 96. 24 × 4 = 96. 100 + 30 + 4 = 134."
+  },
+  {
+   "area": "div",
+   "type": "num",
+   "q": "56.7 ÷ 10 =",
+   "answer": "5.67",
+   "explain": "Dividing by 10 moves every digit one place to the right: 5.67."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "{3/4} + {1/8} =",
+   "answer": "7/8",
+   "explain": "Make the denominators the same: {3/4} = {6/8}. {6/8} + {1/8} = {7/8}."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "{5/6} − {1/3} =",
+   "answer": "1/2",
+   "explain": "{1/3} = {2/6}. {5/6} − {2/6} = {3/6}, which simplifies to {1/2}."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "{2/5} × {3/7} =",
+   "answer": "6/35",
+   "explain": "Multiply the numerators and the denominators: 2 × 3 = 6 and 5 × 7 = 35, so {6/35}."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "{1/3} ÷ 4 =",
+   "answer": "1/12",
+   "explain": "Dividing by 4 is the same as finding a quarter: {1/3} ÷ 4 = {1/12}."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "{3/5} of 45 =",
+   "answer": "27",
+   "explain": "{1/5} of 45 is 9, so {3/5} is 3 × 9 = 27."
+  },
+  {
+   "area": "dec",
+   "type": "num",
+   "q": "15% of 260 =",
+   "answer": "39",
+   "explain": "10% of 260 is 26 and 5% is 13. 26 + 13 = 39."
+  },
+  {
+   "area": "dec",
+   "type": "num",
+   "q": "0.6 × 8 =",
+   "answer": "4.8",
+   "explain": "6 × 8 = 48, and 0.6 is ten times smaller than 6, so 4.8."
+  },
+  {
+   "area": "dec",
+   "type": "num",
+   "q": "7 − 2.35 =",
+   "answer": "4.65",
+   "explain": "7.00 − 2.35 = 4.65. Check: 4.65 + 2.35 = 7."
+  },
+  {
+   "area": "ord",
+   "type": "num",
+   "q": "6² + 4 × 5 =",
+   "answer": "56",
+   "explain": "Powers first, then multiply, then add: 6² = 36, 4 × 5 = 20, 36 + 20 = 56."
+  },
+  {
+   "area": "ord",
+   "type": "num",
+   "q": "20 − 3 × 4 =",
+   "answer": "8",
+   "explain": "Multiply before you subtract: 3 × 4 = 12, then 20 − 12 = 8."
+  }
+ ]
+}

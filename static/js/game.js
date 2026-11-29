@@ -48,6 +48,7 @@
     { id: 'topic-rocks-and-soils', icon: '🪨', name: 'Rock detective', desc: 'Finish every Rocks, fossils and soils unit.' },
     { id: 'topic-light-and-shadows', icon: '🔦', name: 'Light bright', desc: 'Finish every Light and shadows unit.' },
     { id: 'topic-sound-and-hearing', icon: '🔊', name: 'Sound explorer', desc: 'Finish every Sound unit.' },
+    { id: 'topic-working-scientifically', icon: '🔬', name: 'True scientist', desc: 'Finish every Working scientifically unit.' },
     { id: 'topic-electric-circuits', icon: '🔋', name: 'Circuit star', desc: 'Finish every Electricity unit.' },
     { id: 'topic-solids-liquids-and-gases', icon: '🧊', name: 'State changer', desc: 'Finish every Solids, liquids and gases unit.' },
     { id: 'topic-living-things', icon: '🐞', name: 'Nature sorter', desc: 'Finish every Living things and habitats unit.' },

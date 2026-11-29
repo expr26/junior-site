@@ -152,6 +152,57 @@
       ],
       "mistakes": ["Saying “heavier things fall faster” (without air resistance, they fall at the same rate).", "Mixing up mass and weight.", "Changing more than one thing in an experiment."],
       "links": [["Physics questions", "/question-bank/physics/"], ["Science videos", "/videos/"], ["Forces and motion topic", "/science/forces-and-motion/"]]
+    },
+    {
+      "slug": "help-with-science-projects",
+      "icon": "🧪",
+      "title": "How to help your child with a science project or science fair",
+      "short": "Science projects and fair tests",
+      "description": "How to help your child plan a science investigation for school or a science fair: choosing a question, a fair test with variables, recording results and drawing a conclusion, plus project ideas that work at home.",
+      "years": "Years 3 to 9 (working scientifically runs through KS2 and KS3)",
+      "why": "In school science, children are marked on **working scientifically** as well as on facts: asking a good question, planning a fair test, measuring carefully and explaining what the results show. A home project is the best way to practise all of it, and children remember what they find out for themselves.",
+      "learn": [
+        "Choosing a question that can be tested, and making a prediction with a reason.",
+        "Planning a fair test: change one thing (the independent variable), measure one thing (the dependent variable) and keep everything else the same (the control variables).",
+        "Repeating measurements, finding the mean, drawing a table and a bar chart or line graph, and writing a conclusion."
+      ],
+      "activities": [
+        [
+          "Paper helicopters",
+          "Change the length of the blades and time how long the helicopter takes to fall from the same height. Repeat each drop three times and find the mean."
+        ],
+        [
+          "Which kitchen towel is best?",
+          "Dip strips of different brands into coloured water for one minute and measure how high the water climbs. Keep the strip size and the time the same."
+        ],
+        [
+          "Melting ice",
+          "Put the same-sized ice cubes in different places around the house, or wrap them in different materials, and time how long they take to melt. A good way to test insulators."
+        ],
+        [
+          "Bouncing balls",
+          "Drop a ball from 50 cm, 100 cm and 150 cm and measure the bounce height against a wall chart. Draw a line graph of drop height against bounce height."
+        ],
+        [
+          "Growing cress",
+          "Grow cress on cotton wool with different amounts of water, or in the light and the dark, and measure its height every day. This mixes a fair test with observing over time."
+        ]
+      ],
+      "mistakes": [
+        "Changing more than one thing at once, so it's impossible to tell which one made the difference.",
+        "Doing each test only once: a single odd result can mislead.",
+        "Writing a conclusion that just repeats the results. A good conclusion says what the pattern is ('the higher the drop, the higher the bounce') and tries to explain it."
+      ],
+      "links": [
+        [
+          "Working scientifically practice",
+          "/science/working-scientifically/"
+        ],
+        [
+          "Experiments to do at home",
+          "/experiments/"
+        ]
+      ]
     }
   ]
 }

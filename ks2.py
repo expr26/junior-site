@@ -15,6 +15,17 @@ def pages():
     order = ["times-tables", "place-value", "mental-maths", "written-methods", "decimals-and-percentages", "measurement", "telling-the-time", "roman-numerals", "money", "shapes", "graphs-and-data"]
     topics.sort(key=lambda t: order.index(t["slug"]) if t["slug"] in order else 99)
     games = {g["slug"]: g for g in json.loads((HERE / "games" / "games.json").read_text(encoding="utf-8"))["games"]}
+    sci_order = ["plants", "rocks-and-soils", "light-and-shadows", "sound-and-hearing", "electric-circuits", "solids-liquids-and-gases",
+                 "living-things", "human-body", "materials", "earth-and-space", "evolution-and-inheritance"]
+    science = [t for t in topics if t["subject"] == "science"]
+    science.sort(key=lambda t: sci_order.index(t["slug"]) if t["slug"] in sci_order else 99)
+    topics = [t for t in topics if t["subject"] != "science"]
+
+    def card(t):
+        return (f'<a class="card topic ks2-card" href="/{t["subject"]}/{t["slug"]}/"><span class="ks2-ic" aria-hidden="true">{t.get("icon", "⭐")}</span>'
+                f'<span class="tag{" sci" if t["subject"] == "science" else ""}">{e(t.get("level", "KS2"))}</span><h3>{e(t["title"])}</h3><p>{e(t.get("card", t["intro"]))}</p>'
+                f'<span class="go">{len(t["units"])} units · Start →</span></a>')
+    sci_cards = "".join(card(t) for t in science)
     cards = "".join(
         f'<a class="card topic ks2-card" href="/{t["subject"]}/{t["slug"]}/"><span class="ks2-ic" aria-hidden="true">{t.get("icon", "⭐")}</span>'
         f'<span class="tag">{e(t.get("level", "KS2"))}</span><h3>{e(t["title"])}</h3><p>{e(t.get("card", t["intro"]))}</p>'
@@ -29,7 +40,7 @@ def pages():
     <p class="crumbs"><a href="/">Home</a> › Ages 9 to 11</p>
     <p class="eyebrow">KS2 · Years 4 to 6 · IB PYP</p>
     <h1>The 9 to 11 corner</h1>
-    <p class="lede">Times tables, place value, mental maths, decimals and percentages, measuring, time, money and shapes: the number skills that make secondary school Maths much easier. Short explanations with pictures, then practice with hints. No timer, ever.</p>
+    <p class="lede">Times tables, place value, fractions, decimals, measuring and shapes, plus KS2 Science: plants, rocks, light, sound, electricity and more. Everything that makes secondary school Maths and Science much easier. Short explanations with pictures, then practice with hints. No timer, ever.</p>
   </div>
 </section>
 <section class="section tight">
@@ -40,8 +51,11 @@ def pages():
       <h3>KS2 SATs Maths practice</h3><p>Arithmetic and reasoning tests like the real papers, marked as you go, plus a printable paper with answers.</p><span class="go">Start →</span></a>
     <a class="card ks2-banner" href="/times-tables-check/"><span class="ks2-ic" aria-hidden="true">🧮</span><span class="tag">Year 4 · 25 questions</span>
       <h3>Times tables check practice</h3><p>25 questions like the Year 4 multiplication tables check, on a number pad. No timer unless a parent switches it on.</p><span class="go">Start →</span></a>
-    <h2>Topics</h2>
+    <h2>Maths topics</h2>
     <div class="cards three">{cards}</div>
+    <h2 id="science">Science topics</h2>
+    <p>Plants, rocks, light, sound, electricity and more: the KS2 Science curriculum for Years 3 to 6, with pictures, hints and no timer.</p>
+    <div class="cards three">{sci_cards}</div>
   </div>
 </section>
 <section class="section tight">
@@ -58,7 +72,7 @@ def pages():
       <p>These topics follow the National Curriculum for England in Years 4 to 6 and the number strand of the IB Primary Years Programme. Progress is saved only in this browser, with no account and no data sent to us. You can print a summary from the <a href="/parent-report/">report for parents</a>.</p></div>
   </div>
 </section>"""
-    meta = {"title": "KS2 Maths practice for ages 9 to 11: times tables, place value and more",
-            "description": "Free KS2 Maths for Years 4 to 6 and IB PYP: times tables up to 12 × 12, place value, mental maths, telling the time, money and shapes. Pictures, hints and no timer.",
+    meta = {"title": "KS2 Maths and Science practice for ages 9 to 11",
+            "description": "Free KS2 Maths and Science for Years 4 to 6 and IB PYP: times tables, place value, fractions, decimals, SATs practice, plus plants, rocks, light, sound and electricity. Pictures, hints and no timer.",
             "body_class": "ks2"}
     return [("/ks2/", meta, body, "ks2.py")]

@@ -194,7 +194,8 @@ def table_page(n):
 
 
 # ---------- topic worksheets ----------
-WS_TOPICS = ["times-tables", "place-value", "mental-maths", "written-methods", "decimals-and-percentages", "measurement", "telling-the-time", "roman-numerals", "money", "shapes", "graphs-and-data", "fractions", "missions"]
+WS_TOPICS = ["times-tables", "place-value", "mental-maths", "written-methods", "decimals-and-percentages", "measurement", "telling-the-time", "roman-numerals", "money", "shapes", "graphs-and-data", "fractions", "missions",
+             "plants", "rocks-and-soils", "light-and-shadows", "sound-and-hearing", "electric-circuits", "solids-liquids-and-gases"]
 
 
 def _write(q):

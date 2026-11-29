@@ -1,0 +1,329 @@
+{
+ "slug": "solids-liquids-and-gases",
+ "subject": "science",
+ "stage": "ks2",
+ "icon": "🧊",
+ "card": "The three states of matter, melting, freezing, evaporating and the water cycle.",
+ "title": "Solids, liquids and gases",
+ "level": "KS2 · Year 4",
+ "description": "Free KS2 Science on states of matter for ages 8 to 11: solids, liquids and gases, melting, freezing, evaporation, condensation and the water cycle. Pictures, hints and worked answers.",
+ "intro": "Ice, water and steam are all the same stuff! Learn the three states of matter, how things change state, and how water travels round our planet.",
+ "units": [
+  {
+   "slug": "three-states",
+   "title": "Three states of matter",
+   "blurb": "Solids, liquids and gases.",
+   "learn": [
+    {
+     "h": "Solids, liquids, gases",
+     "p": "Everything is a **solid**, a **liquid** or a **gas**.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🧊",
+        "solid"
+       ],
+       [
+        "💧",
+        "liquid"
+       ],
+       [
+        "💨",
+        "gas"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "How they behave",
+     "p": "**Solids** keep their shape. **Liquids** flow and take the shape of their container, but keep the same volume. **Gases** spread out to fill whatever container they are in, and can be squashed."
+    },
+    {
+     "h": "Tricky ones",
+     "p": "Sand and sugar pour, but they are solids: each tiny grain keeps its shape. Air is a mix of gases."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Which of these is a liquid?",
+     "options": [
+      "Milk",
+      "Ice",
+      "Wood",
+      "Air"
+     ],
+     "answer": 0,
+     "hint": "Which one can you pour into a glass?",
+     "explain": "Milk flows and takes the shape of its container, so it's a liquid."
+    },
+    {
+     "type": "mc",
+     "q": "What does a gas do in a container?",
+     "options": [
+      "It spreads out to fill the whole container",
+      "It keeps its own shape",
+      "It sinks to the bottom",
+      "It turns into a solid"
+     ],
+     "answer": 0,
+     "hint": "Think of the smell of cooking spreading through a house.",
+     "explain": "Gas spreads out to fill any space it is in."
+    },
+    {
+     "type": "mc",
+     "q": "Sand can be poured. Is it a solid, a liquid or a gas?",
+     "options": [
+      "A solid",
+      "A liquid",
+      "A gas",
+      "None of these"
+     ],
+     "answer": 0,
+     "hint": "Look at one grain on its own.",
+     "explain": "Each grain of sand keeps its shape, so sand is a solid."
+    },
+    {
+     "type": "mc",
+     "q": "A liquid always takes the shape of...",
+     "options": [
+      "Its container",
+      "A ball",
+      "A cube",
+      "Nothing"
+     ],
+     "answer": 0,
+     "hint": "Pour water into a jug, then a bowl.",
+     "explain": "Liquids flow to fill the bottom of whatever holds them."
+    },
+    {
+     "type": "mc",
+     "q": "Which of these is a gas?",
+     "options": [
+      "The oxygen in the air",
+      "Orange juice",
+      "A stone",
+      "Butter"
+     ],
+     "answer": 0,
+     "hint": "You can't see it, but you breathe it.",
+     "explain": "Oxygen is a gas in the air we breathe."
+    }
+   ]
+  },
+  {
+   "slug": "changing-state",
+   "title": "Changing state",
+   "blurb": "Melting, freezing, boiling, condensing.",
+   "learn": [
+    {
+     "h": "Heating",
+     "p": "Heat a solid and it **melts** into a liquid. Heat a liquid and it **evaporates** into a gas (or **boils**, when bubbles of gas form all through it).",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🧊",
+        "solid"
+       ],
+       [
+        "💧",
+        "liquid"
+       ],
+       [
+        "💨",
+        "gas"
+       ]
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "h": "Cooling",
+     "p": "Cool a gas and it **condenses** into a liquid. Cool a liquid and it **freezes** into a solid."
+    },
+    {
+     "h": "Water's numbers",
+     "p": "Pure water **freezes** at **0 °C** and **boils** at **100 °C**. Other materials melt at different temperatures: chocolate melts in your hand, but iron needs over 1,500 °C."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Ice turning into water is called...",
+     "options": [
+      "Melting",
+      "Freezing",
+      "Boiling",
+      "Condensing"
+     ],
+     "answer": 0,
+     "hint": "It happens when you warm ice.",
+     "explain": "A solid turning into a liquid is melting."
+    },
+    {
+     "type": "mc",
+     "q": "At what temperature does pure water freeze?",
+     "options": [
+      "0 °C",
+      "100 °C",
+      "10 °C",
+      "−50 °C"
+     ],
+     "answer": 0,
+     "hint": "It's the start of the Celsius scale.",
+     "explain": "Pure water freezes at 0 °C."
+    },
+    {
+     "type": "mc",
+     "q": "At what temperature does pure water boil (at sea level)?",
+     "options": [
+      "100 °C",
+      "0 °C",
+      "50 °C",
+      "1,000 °C"
+     ],
+     "answer": 0,
+     "hint": "It's a nice round number.",
+     "explain": "Pure water boils at 100 °C at normal air pressure."
+    },
+    {
+     "type": "mc",
+     "q": "Water droplets appear on a cold window on a winter morning. What is this?",
+     "options": [
+      "Condensation",
+      "Evaporation",
+      "Melting",
+      "Boiling"
+     ],
+     "answer": 0,
+     "hint": "Water vapour in the air meets something cold.",
+     "explain": "Water vapour cools on the cold glass and condenses into liquid droplets."
+    },
+    {
+     "type": "mc",
+     "q": "A puddle slowly dries up on a sunny day. What is this?",
+     "options": [
+      "Evaporation",
+      "Condensation",
+      "Freezing",
+      "Melting"
+     ],
+     "answer": 0,
+     "hint": "The water turns into a gas without boiling.",
+     "explain": "The liquid water evaporates into water vapour in the air."
+    }
+   ]
+  },
+  {
+   "slug": "water-cycle",
+   "title": "The water cycle",
+   "blurb": "How water travels round our planet.",
+   "learn": [
+    {
+     "h": "Round and round",
+     "p": "The Sun warms water in seas, lakes and rivers and it **evaporates**. The water vapour rises, cools and **condenses** into clouds. Water falls as rain, snow or hail (**precipitation**), and **collects** in rivers and seas again.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "☀️",
+        "evaporation"
+       ],
+       [
+        "☁️",
+        "condensation"
+       ],
+       [
+        "🌧️",
+        "precipitation"
+       ],
+       [
+        "🌊",
+        "collection"
+       ]
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "h": "Faster drying",
+     "p": "Water evaporates faster when it is **warmer**, when it is **windy**, and when it is spread out over a **bigger surface**. That's why washing dries well on a warm, windy day."
+    },
+    {
+     "h": "The same water",
+     "p": "The water cycle has been going round for billions of years: the water in your glass may once have been part of a cloud, a glacier or the sea."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Which order is right for the water cycle?",
+     "options": [
+      "evaporation → condensation → precipitation → collection",
+      "condensation → evaporation → collection → precipitation",
+      "precipitation → evaporation → collection → condensation",
+      "collection → condensation → evaporation → precipitation"
+     ],
+     "answer": 0,
+     "hint": "Start with the Sun warming the sea.",
+     "explain": "Water evaporates, condenses into clouds, falls as precipitation and collects in rivers and seas."
+    },
+    {
+     "type": "mc",
+     "q": "How do clouds form?",
+     "options": [
+      "Water vapour cools and condenses into tiny droplets",
+      "The Sun makes clouds",
+      "Smoke from chimneys",
+      "Water freezes on the ground"
+     ],
+     "answer": 0,
+     "hint": "Cooling turns a gas back into a liquid.",
+     "explain": "As water vapour rises it cools and condenses into tiny droplets, which form clouds."
+    },
+    {
+     "type": "mc",
+     "q": "What is the name for rain, snow and hail?",
+     "options": [
+      "Precipitation",
+      "Evaporation",
+      "Condensation",
+      "Collection"
+     ],
+     "answer": 0,
+     "hint": "It's the water falling from clouds.",
+     "explain": "Water falling from clouds is called precipitation."
+    },
+    {
+     "type": "mc",
+     "q": "On which day will washing on a line dry fastest?",
+     "options": [
+      "A warm, windy day",
+      "A cold, still day",
+      "A cold, rainy day",
+      "A foggy night"
+     ],
+     "answer": 0,
+     "hint": "Warmth and wind both speed up evaporation.",
+     "explain": "Warmth and wind both make water evaporate faster."
+    },
+    {
+     "type": "mc",
+     "q": "What makes the water in seas evaporate?",
+     "options": [
+      "Heat from the Sun",
+      "The Moon",
+      "Fish swimming",
+      "Cold wind at night"
+     ],
+     "answer": 0,
+     "hint": "What warms the sea?",
+     "explain": "The Sun's energy warms the water so it evaporates."
+    }
+   ]
+  }
+ ],
+ "seo_title": "KS2 solids, liquids and gases: changing state and the water cycle (Year 4)"
+}

@@ -1,0 +1,302 @@
+{
+ "slug": "sound-and-hearing",
+ "subject": "science",
+ "stage": "ks2",
+ "icon": "🔊",
+ "card": "Vibrations, how sound travels, pitch and volume.",
+ "title": "Sound",
+ "level": "KS2 · Year 4",
+ "description": "Free KS2 Science on sound for ages 8 to 11: vibrations, how sound travels, pitch, volume and how we hear. Pictures, hints and worked answers.",
+ "intro": "Every sound you hear starts with something shaking. Find out how sound travels to your ears, and what makes it high, low, loud or quiet.",
+ "units": [
+  {
+   "slug": "vibrations",
+   "title": "Vibrations",
+   "blurb": "How sounds are made and travel.",
+   "learn": [
+    {
+     "h": "Sounds are vibrations",
+     "p": "Every sound is made by something **vibrating** (moving backwards and forwards very fast): a guitar string, a drum skin, your vocal cords.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🎸",
+        "string"
+       ],
+       [
+        "🥁",
+        "drum skin"
+       ],
+       [
+        "🗣️",
+        "vocal cords"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Travelling sound",
+     "p": "The vibrations pass through the air (or water, or solids) to your ear. Sound can't travel through **space**, because there is nothing there to vibrate."
+    },
+    {
+     "h": "Hearing",
+     "p": "When the vibrations reach your ear, they make your **eardrum** vibrate too, and your brain turns this into the sound you hear."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "All sounds are made by...",
+     "options": [
+      "Vibrations",
+      "Light",
+      "Magnets",
+      "Shadows"
+     ],
+     "answer": 0,
+     "hint": "Put your fingers on your throat while you hum.",
+     "explain": "Sounds come from things vibrating."
+    },
+    {
+     "type": "mc",
+     "q": "What vibrates when you pluck a guitar string?",
+     "options": [
+      "The string",
+      "The air only",
+      "Your ear only",
+      "Nothing"
+     ],
+     "answer": 0,
+     "hint": "What did you touch?",
+     "explain": "The plucked string vibrates and passes the vibrations to the air."
+    },
+    {
+     "type": "mc",
+     "q": "Can sound travel through space?",
+     "options": [
+      "No, there is nothing to carry the vibrations",
+      "Yes, faster than on Earth",
+      "Yes, but only at night",
+      "Only very loud sounds"
+     ],
+     "answer": 0,
+     "hint": "Space is nearly empty.",
+     "explain": "Sound needs something (a gas, liquid or solid) to travel through, and space is almost empty."
+    },
+    {
+     "type": "mc",
+     "q": "What can sound travel through?",
+     "options": [
+      "Solids, liquids and gases",
+      "Only gases",
+      "Only liquids",
+      "Only solids"
+     ],
+     "answer": 0,
+     "hint": "Whales hear each other underwater, and you hear knocks on a door.",
+     "explain": "Sound travels through all three: solids, liquids and gases."
+    },
+    {
+     "type": "mc",
+     "q": "Which part of your ear vibrates when a sound arrives?",
+     "options": [
+      "The eardrum",
+      "The earlobe",
+      "The nose",
+      "The tongue"
+     ],
+     "answer": 0,
+     "hint": "Its name has 'drum' in it.",
+     "explain": "The eardrum vibrates, and the brain turns this into sound."
+    }
+   ]
+  },
+  {
+   "slug": "pitch",
+   "title": "High and low",
+   "blurb": "What makes the pitch higher or lower.",
+   "learn": [
+    {
+     "h": "Pitch",
+     "p": "**Pitch** is how high or low a sound is. A whistle has a high pitch; a big drum has a low pitch."
+    },
+    {
+     "h": "Strings",
+     "p": "**Shorter**, **tighter** or **thinner** strings make a **higher** pitch. That's why a violin sounds higher than a double bass.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🎻",
+        "short: high"
+       ],
+       [
+        "🎸",
+        "long: lower"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Drums and pipes",
+     "p": "Smaller drums make higher sounds. In wind instruments, a **shorter** column of air makes a **higher** pitch."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "A guitar string is made shorter by pressing it. What happens to the pitch?",
+     "options": [
+      "It gets higher",
+      "It gets lower",
+      "It stays the same",
+      "The sound stops"
+     ],
+     "answer": 0,
+     "hint": "Short strings vibrate faster.",
+     "explain": "A shorter string vibrates faster and makes a higher pitch."
+    },
+    {
+     "type": "mc",
+     "q": "A string is tightened. What happens to the pitch?",
+     "options": [
+      "It gets higher",
+      "It gets lower",
+      "It stays the same",
+      "It gets quieter only"
+     ],
+     "answer": 0,
+     "hint": "Tighter strings vibrate faster.",
+     "explain": "Tightening a string makes it vibrate faster, so the pitch goes up."
+    },
+    {
+     "type": "mc",
+     "q": "Which drum makes a lower pitch?",
+     "options": [
+      "The bigger drum",
+      "The smaller drum",
+      "They are the same",
+      "Neither makes a sound"
+     ],
+     "answer": 0,
+     "hint": "Big things vibrate more slowly.",
+     "explain": "A big drum skin vibrates more slowly, giving a lower pitch."
+    },
+    {
+     "type": "mc",
+     "q": "You blow across the tops of bottles with different amounts of water. Which bottle makes the highest note?",
+     "options": [
+      "The one with the most water",
+      "The one with the least water",
+      "The empty one",
+      "They all sound the same"
+     ],
+     "answer": 0,
+     "hint": "When you blow, the air inside vibrates. Which has the shortest column of air?",
+     "explain": "More water leaves a shorter column of air, which vibrates faster and gives a higher note."
+    },
+    {
+     "type": "mc",
+     "q": "A mouse squeaks and a lion roars. Which sound has the higher pitch?",
+     "options": [
+      "The mouse's squeak",
+      "The lion's roar",
+      "They are the same",
+      "Neither"
+     ],
+     "answer": 0,
+     "hint": "Is a squeak high or low?",
+     "explain": "A squeak is a high-pitched sound; a roar is low."
+    }
+   ]
+  },
+  {
+   "slug": "loud-and-quiet",
+   "title": "Loud and quiet",
+   "blurb": "Volume, distance and protecting our ears.",
+   "learn": [
+    {
+     "h": "Volume",
+     "p": "**Volume** is how loud or quiet a sound is. Bigger vibrations make louder sounds: hit a drum harder and it's louder."
+    },
+    {
+     "h": "Distance",
+     "p": "Sounds get **quieter** the further you are from them, because the vibrations spread out and get weaker."
+    },
+    {
+     "h": "Muffling sound",
+     "p": "Soft materials like foam, fabric and carpet absorb sound well. People who work near very loud machines wear **ear defenders**. Sound level is measured in **decibels (dB)**."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "You hit a drum harder. What happens?",
+     "options": [
+      "It sounds louder",
+      "It sounds higher",
+      "It sounds quieter",
+      "Nothing changes"
+     ],
+     "answer": 0,
+     "hint": "Harder hits make bigger vibrations.",
+     "explain": "Bigger vibrations make a louder sound."
+    },
+    {
+     "type": "mc",
+     "q": "You walk away from a radio. What happens to the sound you hear?",
+     "options": [
+      "It gets quieter",
+      "It gets louder",
+      "It gets higher",
+      "It stays exactly the same"
+     ],
+     "answer": 0,
+     "hint": "Vibrations spread out as they travel.",
+     "explain": "The further away you are, the weaker the vibrations, so the sound is quieter."
+    },
+    {
+     "type": "mc",
+     "q": "Which material would be best for muffling sound?",
+     "options": [
+      "Thick foam",
+      "A sheet of metal",
+      "Glass",
+      "A wooden plank"
+     ],
+     "answer": 0,
+     "hint": "Soft materials absorb sound.",
+     "explain": "Soft, thick materials like foam absorb sound vibrations."
+    },
+    {
+     "type": "mc",
+     "q": "What unit is used to measure how loud a sound is?",
+     "options": [
+      "Decibels (dB)",
+      "Metres",
+      "Kilograms",
+      "Degrees"
+     ],
+     "answer": 0,
+     "hint": "It starts with 'deci'.",
+     "explain": "Sound levels are measured in decibels (dB)."
+    },
+    {
+     "type": "mc",
+     "q": "Why do airport ground workers wear ear defenders?",
+     "options": [
+      "To protect their ears from very loud sounds",
+      "To keep their ears warm",
+      "To hear better",
+      "To listen to music"
+     ],
+     "answer": 0,
+     "hint": "Jet engines are extremely loud.",
+     "explain": "Very loud sounds can damage hearing, so ear defenders cut down the sound reaching the ears."
+    }
+   ]
+  }
+ ],
+ "seo_title": "KS2 sound: vibrations, pitch and volume (Year 4 science, ages 8 to 11)"
+}

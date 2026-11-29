@@ -1,0 +1,328 @@
+{
+ "slug": "light-and-shadows",
+ "subject": "science",
+ "stage": "ks2",
+ "icon": "🔦",
+ "card": "Light sources, reflections, shadows and how we see things.",
+ "title": "Light and shadows",
+ "level": "KS2 · Years 3 and 6",
+ "description": "Free KS2 Science on light for ages 8 to 11: light sources and reflectors, shadows, transparent, translucent and opaque materials, and how we see. Pictures, hints and worked answers.",
+ "intro": "Why can you see the Moon? Why does your shadow change during the day? Learn how light travels and how our eyes see.",
+ "units": [
+  {
+   "slug": "light-and-dark",
+   "title": "Light and dark",
+   "blurb": "Light sources and reflectors.",
+   "learn": [
+    {
+     "h": "Light sources",
+     "p": "A **light source** gives out its own light: the Sun, a torch, a candle flame, a lamp.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "☀️",
+        "Sun"
+       ],
+       [
+        "🔦",
+        "torch"
+       ],
+       [
+        "🕯️",
+        "candle"
+       ],
+       [
+        "💡",
+        "lamp"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Reflecting light",
+     "p": "Most things don't give out light: we see them because light **bounces off** them. The Moon isn't a light source: it reflects light from the Sun. Shiny, smooth surfaces like mirrors reflect light best."
+    },
+    {
+     "h": "Stay safe",
+     "p": "Dark is the absence of light: with no light at all, we can't see anything. Never look straight at the Sun, even with sunglasses: it can damage your eyes."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Which of these is a light source?",
+     "options": [
+      "A candle flame",
+      "The Moon",
+      "A mirror",
+      "A white page"
+     ],
+     "answer": 0,
+     "hint": "Which one makes its own light?",
+     "explain": "A candle flame gives out light. The others only reflect light."
+    },
+    {
+     "type": "mc",
+     "q": "Why can we see the Moon at night?",
+     "options": [
+      "It reflects light from the Sun",
+      "It makes its own light",
+      "It is on fire",
+      "Light comes out of our eyes"
+     ],
+     "answer": 0,
+     "hint": "The Moon is a big ball of rock.",
+     "explain": "The Moon reflects sunlight towards the Earth."
+    },
+    {
+     "type": "mc",
+     "q": "In a room with no light at all, can you see a red ball?",
+     "options": [
+      "No, because there is no light to bounce off it",
+      "Yes, because red is bright",
+      "Yes, if you wait long enough",
+      "Only if it is shiny"
+     ],
+     "answer": 0,
+     "hint": "We see things when light reaches our eyes from them.",
+     "explain": "With no light, nothing can reflect light into your eyes, so you can't see the ball."
+    },
+    {
+     "type": "mc",
+     "q": "Why must you never look straight at the Sun?",
+     "options": [
+      "It can damage your eyes",
+      "It is too far away to see",
+      "It makes you sneeze",
+      "It is only there at night"
+     ],
+     "answer": 0,
+     "hint": "The Sun is extremely bright.",
+     "explain": "Sunlight is so strong that it can harm your eyes, even with sunglasses on."
+    },
+    {
+     "type": "mc",
+     "q": "Which surface reflects light best?",
+     "options": [
+      "A mirror",
+      "Black cloth",
+      "A wooden table",
+      "A carpet"
+     ],
+     "answer": 0,
+     "hint": "Shiny and smooth is the clue.",
+     "explain": "Smooth, shiny surfaces like mirrors reflect light best. Dark, rough surfaces reflect very little."
+    }
+   ]
+  },
+  {
+   "slug": "shadows",
+   "title": "Shadows",
+   "blurb": "How shadows form and change.",
+   "learn": [
+    {
+     "h": "What is a shadow?",
+     "p": "A shadow forms when an **opaque** object blocks light. Light can't get through, so a dark area forms behind the object.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🔦",
+        "light"
+       ],
+       [
+        "🧸",
+        "opaque object"
+       ],
+       [
+        "⬛",
+        "shadow"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Letting light through",
+     "p": "**Transparent** materials let light through (clear glass). **Translucent** materials let some through (tissue paper, frosted glass). **Opaque** materials let none through (wood, metal)."
+    },
+    {
+     "h": "Shadows change",
+     "p": "Move an object closer to the light and its shadow gets **bigger**. Outside, shadows are long in the morning and evening, and **shortest around midday** when the Sun is highest."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "How is a shadow made?",
+     "options": [
+      "An opaque object blocks the light",
+      "Light bounces off a mirror",
+      "Dark comes out of the object",
+      "Light shines through clear glass"
+     ],
+     "answer": 0,
+     "hint": "Shadows are where light can't reach.",
+     "explain": "An opaque object stops light passing through, leaving a dark shadow behind it."
+    },
+    {
+     "type": "mc",
+     "q": "Which material makes the darkest shadow?",
+     "options": [
+      "Wood",
+      "Clear glass",
+      "Tissue paper",
+      "Cling film"
+     ],
+     "answer": 0,
+     "hint": "Which one lets no light through?",
+     "explain": "Wood is opaque, so it blocks all the light."
+    },
+    {
+     "type": "mc",
+     "q": "A puppet is moved closer to a torch. What happens to its shadow?",
+     "options": [
+      "It gets bigger",
+      "It gets smaller",
+      "It disappears",
+      "It stays the same"
+     ],
+     "answer": 0,
+     "hint": "Closer to the light, it blocks more of the light.",
+     "explain": "Near the torch, the puppet blocks a wider spread of light, so the shadow grows."
+    },
+    {
+     "type": "mc",
+     "q": "When is your shadow shortest on a sunny day?",
+     "options": [
+      "Around midday",
+      "Early morning",
+      "Late evening",
+      "At night"
+     ],
+     "answer": 0,
+     "hint": "When is the Sun highest in the sky?",
+     "explain": "At midday the Sun is highest, so shadows are shortest."
+    },
+    {
+     "type": "mc",
+     "q": "Frosted glass lets some light through, but you can't see clearly through it. What word describes it?",
+     "options": [
+      "Translucent",
+      "Transparent",
+      "Opaque",
+      "Reflective"
+     ],
+     "answer": 0,
+     "hint": "Trans-parent lets all light through; this lets some.",
+     "explain": "Translucent materials let some light through, but scatter it."
+    }
+   ]
+  },
+  {
+   "slug": "how-we-see",
+   "title": "How we see",
+   "blurb": "Light travels in straight lines into our eyes.",
+   "learn": [
+    {
+     "h": "Straight lines",
+     "p": "Light travels in **straight lines**. That's why you can't see round corners, and why a shadow has the same outline as the object."
+    },
+    {
+     "h": "Into our eyes",
+     "p": "We see a light source when its light goes straight into our eyes. We see other objects when light **reflects** off them into our eyes.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "💡",
+        "light source"
+       ],
+       [
+        "📕",
+        "object"
+       ],
+       [
+        "👁️",
+        "eye"
+       ]
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "h": "Mirrors and periscopes",
+     "p": "A mirror reflects light in a new direction. A **periscope** uses two mirrors to let you see over a wall."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "How does light travel?",
+     "options": [
+      "In straight lines",
+      "In circles",
+      "In zigzags",
+      "Only downwards"
+     ],
+     "answer": 0,
+     "hint": "Think about torch beams.",
+     "explain": "Light travels in straight lines until it hits something."
+    },
+    {
+     "type": "mc",
+     "q": "How do you see a book on a table?",
+     "options": [
+      "Light reflects off the book into your eyes",
+      "Light comes out of your eyes onto the book",
+      "The book glows",
+      "Sound bounces off the book"
+     ],
+     "answer": 0,
+     "hint": "Your eyes receive light; they don't send it out.",
+     "explain": "Light from a lamp or the Sun bounces off the book and travels into your eyes."
+    },
+    {
+     "type": "mc",
+     "q": "How many mirrors does a simple periscope use?",
+     "options": [
+      "Two",
+      "One",
+      "None",
+      "Ten"
+     ],
+     "answer": 0,
+     "hint": "One mirror at the top and one at the bottom.",
+     "explain": "A periscope has two mirrors: one turns the light down the tube, the other turns it into your eye."
+    },
+    {
+     "type": "mc",
+     "q": "Why does a shadow have the same shape as the object?",
+     "options": [
+      "Light travels in straight lines, so it can't bend round the object",
+      "The object paints it",
+      "Shadows copy their owners",
+      "Light travels in curves"
+     ],
+     "answer": 0,
+     "hint": "Light can't go round corners.",
+     "explain": "Because light goes in straight lines, the edges of the shadow match the edges of the object."
+    },
+    {
+     "type": "mc",
+     "q": "Light from a torch hits a mirror. What happens?",
+     "options": [
+      "It reflects off the mirror",
+      "It stops completely",
+      "It turns into heat only",
+      "It goes through the mirror"
+     ],
+     "answer": 0,
+     "hint": "Mirrors are very good reflectors.",
+     "explain": "The light bounces off (reflects from) the mirror."
+    }
+   ]
+  }
+ ],
+ "seo_title": "KS2 light and shadows: light sources, reflection, shadows and how we see"
+}

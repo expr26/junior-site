@@ -1,0 +1,340 @@
+{
+ "slug": "electric-circuits",
+ "subject": "science",
+ "stage": "ks2",
+ "icon": "🔋",
+ "card": "Safety, simple circuits, switches, conductors and insulators.",
+ "title": "Electricity",
+ "level": "KS2 · Years 4 and 6",
+ "description": "Free KS2 Science on electricity for ages 8 to 11: staying safe, building simple circuits, switches, conductors and insulators, and circuit symbols. Pictures, hints and worked answers.",
+ "intro": "Learn how to make a bulb light, what a switch really does, and why wires are covered in plastic.",
+ "units": [
+  {
+   "slug": "using-electricity",
+   "title": "Using electricity safely",
+   "blurb": "Mains, batteries and staying safe.",
+   "learn": [
+    {
+     "h": "Where electricity comes from",
+     "p": "Some things use **mains** electricity from power stations, through plug sockets: fridges, TVs, washing machines. Others use **batteries**: torches, remote controls, watches.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🔌",
+        "mains"
+       ],
+       [
+        "🔋",
+        "battery"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Mains is dangerous",
+     "p": "Mains electricity is strong enough to kill. Never poke anything into a socket, never touch switches with wet hands, and keep electrical things away from water."
+    },
+    {
+     "h": "Batteries",
+     "p": "Batteries (cells) are much safer for experiments. Never cut one open, and never put batteries in your mouth."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Which of these normally uses mains electricity?",
+     "options": [
+      "A fridge",
+      "A torch",
+      "A TV remote",
+      "A wristwatch"
+     ],
+     "answer": 0,
+     "hint": "Which one plugs into the wall?",
+     "explain": "A fridge plugs into a socket. The others use batteries."
+    },
+    {
+     "type": "mc",
+     "q": "What should you never do?",
+     "options": [
+      "Put fingers or objects into a plug socket",
+      "Switch a lamp off",
+      "Use a battery torch",
+      "Read a book by a lamp"
+     ],
+     "answer": 0,
+     "hint": "Mains electricity is dangerous.",
+     "explain": "Never put anything into a socket: you could get a deadly electric shock."
+    },
+    {
+     "type": "mc",
+     "q": "Why should electrical things be kept away from water?",
+     "options": [
+      "Water can carry electricity and give you a shock",
+      "Water makes them too cold",
+      "Water makes them shine",
+      "Water is too heavy"
+     ],
+     "answer": 0,
+     "hint": "Water and electricity together are dangerous.",
+     "explain": "Water can conduct electricity, so wet electrical things can give a shock."
+    },
+    {
+     "type": "mc",
+     "q": "Where does mains electricity come from?",
+     "options": [
+      "Power stations, through cables",
+      "Batteries inside the walls",
+      "The plug socket makes it",
+      "The light bulbs"
+     ],
+     "answer": 0,
+     "hint": "It travels a long way to reach your home.",
+     "explain": "Power stations make electricity, and cables carry it to homes."
+    },
+    {
+     "type": "mc",
+     "q": "Which is the safest to use for a classroom circuit experiment?",
+     "options": [
+      "A battery",
+      "A plug socket",
+      "A broken cable",
+      "Mains wires"
+     ],
+     "answer": 0,
+     "hint": "Which has a small, safe amount of electricity?",
+     "explain": "Batteries give a small, safe push of electricity for experiments."
+    }
+   ]
+  },
+  {
+   "slug": "simple-circuits",
+   "title": "Simple circuits",
+   "blurb": "Complete loops and switches.",
+   "learn": [
+    {
+     "h": "A complete loop",
+     "p": "A bulb lights only if there is a **complete circuit**: a loop from one end of the cell, through the bulb, and back to the other end, with no gaps.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🔋",
+        "cell"
+       ],
+       [
+        "〰️",
+        "wire"
+       ],
+       [
+        "💡",
+        "bulb"
+       ],
+       [
+        "〰️",
+        "wire"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Switches",
+     "p": "A **switch** opens or closes a gap in the circuit. Open switch: gap, no current, bulb off. Closed switch: complete loop, bulb on."
+    },
+    {
+     "h": "More bulbs",
+     "p": "Add a second bulb in the same loop (with the same cell) and both bulbs are **dimmer**, because they share the push from the cell."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "When will a bulb light up?",
+     "options": [
+      "When it is in a complete circuit",
+      "Whenever it touches a wire",
+      "When the switch is open",
+      "When the cell is removed"
+     ],
+     "answer": 0,
+     "hint": "Electricity must be able to flow all the way round.",
+     "explain": "Current only flows round a complete loop with no gaps."
+    },
+    {
+     "type": "mc",
+     "q": "What does a switch do?",
+     "options": [
+      "It opens or closes a gap in the circuit",
+      "It makes electricity",
+      "It stores electricity",
+      "It makes the bulb brighter"
+     ],
+     "answer": 0,
+     "hint": "Think about a light switch on a wall.",
+     "explain": "A switch breaks the circuit (off) or completes it (on)."
+    },
+    {
+     "type": "mc",
+     "q": "A circuit has a cell and a bulb, but one wire has come loose. What happens?",
+     "options": [
+      "The bulb does not light",
+      "The bulb lights brightly",
+      "The cell explodes",
+      "The bulb lights dimly"
+     ],
+     "answer": 0,
+     "hint": "Is the loop complete?",
+     "explain": "A loose wire leaves a gap, so no current flows and the bulb stays off."
+    },
+    {
+     "type": "mc",
+     "q": "Which part of a circuit pushes the electricity round?",
+     "options": [
+      "The cell (battery)",
+      "The bulb",
+      "The switch",
+      "The wire"
+     ],
+     "answer": 0,
+     "hint": "This part is the energy source.",
+     "explain": "The cell provides the push that makes current flow."
+    },
+    {
+     "type": "mc",
+     "q": "A second bulb is added to the same loop. What happens to the bulbs?",
+     "options": [
+      "They are both dimmer",
+      "They are both brighter",
+      "Only one lights",
+      "Nothing changes"
+     ],
+     "answer": 0,
+     "hint": "Two bulbs share the same cell.",
+     "explain": "With two bulbs in the same loop, each gets less, so both are dimmer."
+    }
+   ]
+  },
+  {
+   "slug": "conductors-and-insulators",
+   "title": "Conductors and insulators",
+   "blurb": "Which materials let electricity through.",
+   "learn": [
+    {
+     "h": "Conductors",
+     "p": "**Conductors** let electricity flow through them. Metals are good conductors: copper, iron, steel, aluminium. Pencil lead (graphite) conducts too.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "📎",
+        "steel clip"
+       ],
+       [
+        "🥄",
+        "metal spoon"
+       ],
+       [
+        "🪙",
+        "coin"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Insulators",
+     "p": "**Insulators** don't let electricity through: plastic, rubber, wood, glass and fabric. Wires are covered in plastic to keep us safe.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "📏",
+        "plastic ruler"
+       ],
+       [
+        "🪵",
+        "wood"
+       ],
+       [
+        "🧤",
+        "rubber"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Brighter and symbols",
+     "p": "Add more cells and a bulb gets **brighter** (and a buzzer gets louder). Scientists draw circuits with symbols: a **cell** is a long line and a short line side by side."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Which of these is an electrical conductor?",
+     "options": [
+      "A steel paper clip",
+      "A plastic ruler",
+      "A rubber band",
+      "A wooden lolly stick"
+     ],
+     "answer": 0,
+     "hint": "Which one is made of metal?",
+     "explain": "Metals like steel conduct electricity."
+    },
+    {
+     "type": "mc",
+     "q": "Why are wires covered in plastic?",
+     "options": [
+      "Plastic is an insulator, so it keeps us safe",
+      "Plastic is a conductor",
+      "To make them heavier",
+      "Plastic makes electricity faster"
+     ],
+     "answer": 0,
+     "hint": "Plastic doesn't let electricity through.",
+     "explain": "The plastic coating stops electricity escaping and giving shocks."
+    },
+    {
+     "type": "mc",
+     "q": "You add another cell to a circuit with one bulb. What happens?",
+     "options": [
+      "The bulb gets brighter",
+      "The bulb gets dimmer",
+      "The bulb goes out",
+      "Nothing"
+     ],
+     "answer": 0,
+     "hint": "More cells give a bigger push.",
+     "explain": "More cells push more current through the bulb, so it is brighter."
+    },
+    {
+     "type": "mc",
+     "q": "In a circuit diagram, a long line next to a short line is the symbol for...",
+     "options": [
+      "A cell",
+      "A bulb",
+      "A switch",
+      "A buzzer"
+     ],
+     "answer": 0,
+     "hint": "It's the part that pushes the electricity.",
+     "explain": "A long and a short line side by side is the symbol for a cell."
+    },
+    {
+     "type": "mc",
+     "q": "Which of these is an insulator?",
+     "options": [
+      "Glass",
+      "Copper",
+      "Aluminium foil",
+      "An iron nail"
+     ],
+     "answer": 0,
+     "hint": "Three of these are metals.",
+     "explain": "Glass does not let electricity through. The other three are metals, which conduct."
+    }
+   ]
+  }
+ ],
+ "seo_title": "KS2 electricity: circuits, switches, conductors and insulators (ages 8 to 11)"
+}

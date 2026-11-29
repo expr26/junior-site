@@ -1,0 +1,332 @@
+{
+ "slug": "rocks-and-soils",
+ "subject": "science",
+ "stage": "ks2",
+ "icon": "🪨",
+ "card": "Igneous, sedimentary and metamorphic rocks, how fossils form, and what soil is made of.",
+ "title": "Rocks, fossils and soils",
+ "level": "KS2 · Year 3",
+ "description": "Free KS2 Science on rocks for ages 8 to 11: igneous, sedimentary and metamorphic rocks, how fossils form, Mary Anning, and types of soil. Pictures, hints and worked answers.",
+ "intro": "Rocks tell the story of our planet. Find out how they form, how a living thing can turn into stone, and what's really in soil.",
+ "units": [
+  {
+   "slug": "types-of-rock",
+   "title": "Three types of rock",
+   "blurb": "Igneous, sedimentary and metamorphic.",
+   "learn": [
+    {
+     "h": "Igneous rock",
+     "p": "**Igneous** rock forms when hot melted rock (magma underground, or lava from a volcano) cools and hardens. Granite and basalt are igneous. They have crystals: slow cooling underground makes big crystals.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🌋",
+        "lava cools"
+       ],
+       [
+        "🪨",
+        "granite"
+       ],
+       [
+        "⬛",
+        "basalt"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Sedimentary rock",
+     "p": "**Sedimentary** rock forms when layers of sand, mud or shells are pressed together over a very long time. Sandstone, limestone and chalk are sedimentary. You can often see the layers, and they may contain fossils."
+    },
+    {
+     "h": "Metamorphic rock",
+     "p": "**Metamorphic** rock is rock that has been changed by great heat and pressure deep underground. Limestone can turn into **marble**, and mudstone into **slate**."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What type of rock forms when lava or magma cools and hardens?",
+     "options": [
+      "Igneous",
+      "Sedimentary",
+      "Metamorphic",
+      "Soil"
+     ],
+     "answer": 0,
+     "hint": "Think of volcanoes.",
+     "explain": "Igneous rock forms from cooled magma or lava."
+    },
+    {
+     "type": "mc",
+     "q": "Sandstone forms from layers of sand pressed together. What type of rock is it?",
+     "options": [
+      "Sedimentary",
+      "Igneous",
+      "Metamorphic",
+      "Crystal"
+     ],
+     "answer": 0,
+     "hint": "Sediment means bits that settle in layers.",
+     "explain": "Rock made from layers of pressed sediment is sedimentary."
+    },
+    {
+     "type": "mc",
+     "q": "Marble forms when limestone is heated and squeezed deep underground. What type of rock is marble?",
+     "options": [
+      "Metamorphic",
+      "Igneous",
+      "Sedimentary",
+      "Volcanic"
+     ],
+     "answer": 0,
+     "hint": "Meta-morph means change of shape.",
+     "explain": "Rock changed by heat and pressure is metamorphic."
+    },
+    {
+     "type": "mc",
+     "q": "In which type of rock are you most likely to find fossils?",
+     "options": [
+      "Sedimentary",
+      "Igneous",
+      "Metamorphic",
+      "Any rock, equally"
+     ],
+     "answer": 0,
+     "hint": "Fossils form when remains are buried in layers of mud or sand.",
+     "explain": "Fossils form in layers of sediment, so they are found in sedimentary rocks."
+    },
+    {
+     "type": "mc",
+     "q": "Granite has large crystals. How did it form?",
+     "options": [
+      "Magma cooled slowly underground",
+      "Lava cooled quickly on the surface",
+      "Sand was pressed together",
+      "Shells were glued by water"
+     ],
+     "answer": 0,
+     "hint": "Big crystals need plenty of time to grow.",
+     "explain": "Slow cooling underground gives crystals time to grow large. Fast-cooling lava makes tiny crystals."
+    }
+   ]
+  },
+  {
+   "slug": "fossils",
+   "title": "Fossils",
+   "blurb": "How a living thing can become stone.",
+   "learn": [
+    {
+     "h": "How a fossil forms",
+     "p": "An animal or plant dies and is quickly covered by mud or sand. The soft parts rot away. Over thousands or millions of years, minerals slowly replace the hard parts, like bones and shells, and turn them into rock.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🦕",
+        "animal dies"
+       ],
+       [
+        "🟫",
+        "buried in mud"
+       ],
+       [
+        "🦴",
+        "bones turn to rock"
+       ],
+       [
+        "⛏️",
+        "found"
+       ]
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "h": "Mary Anning",
+     "p": "**Mary Anning** (1799 to 1847) collected fossils on the beach at Lyme Regis in England. She found the first complete ichthyosaur skeleton to be studied, and a plesiosaur. Her finds helped scientists learn about life long ago."
+    },
+    {
+     "h": "Why fossils matter",
+     "p": "Fossils show us plants and animals that lived long ago, many of which are now **extinct**. Comparing fossils with living things helps scientists see how living things have changed."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Which parts of an animal usually become fossils?",
+     "options": [
+      "Hard parts like bones, teeth and shells",
+      "Skin and fur",
+      "Eyes and muscles",
+      "Feathers only"
+     ],
+     "answer": 0,
+     "hint": "Soft parts rot away quickly.",
+     "explain": "Hard parts last long enough for minerals to replace them, so they are the parts most often fossilised."
+    },
+    {
+     "type": "mc",
+     "q": "Which order shows how a fossil forms?",
+     "options": [
+      "dies → buried by mud → minerals replace bones → rock is worn away and the fossil is found",
+      "buried → dies → found → minerals replace bones",
+      "found → dies → buried → turns to rock",
+      "dies → found → buried → turns to rock"
+     ],
+     "answer": 0,
+     "hint": "The animal has to be buried before it can turn to rock.",
+     "explain": "First the animal dies and is buried. Over a very long time minerals replace the bones. Much later, erosion uncovers the fossil."
+    },
+    {
+     "type": "mc",
+     "q": "What is Mary Anning famous for?",
+     "options": [
+      "Finding fossils on the coast at Lyme Regis",
+      "Inventing the light bulb",
+      "Discovering gravity",
+      "Being the first person to fly"
+     ],
+     "answer": 0,
+     "hint": "She lived by the sea in the early 1800s.",
+     "explain": "Mary Anning found important fossils, including an ichthyosaur and a plesiosaur, at Lyme Regis."
+    },
+    {
+     "type": "mc",
+     "q": "How long does it usually take for a fossil to form?",
+     "options": [
+      "Thousands or millions of years",
+      "About a week",
+      "About a year",
+      "About 10 years"
+     ],
+     "answer": 0,
+     "hint": "Rocks form very slowly.",
+     "explain": "Fossils form very slowly, over thousands or even millions of years."
+    },
+    {
+     "type": "mc",
+     "q": "What can fossils tell us?",
+     "options": [
+      "What plants and animals lived long ago",
+      "What the weather will be tomorrow",
+      "How old your teacher is",
+      "Where the nearest volcano is"
+     ],
+     "answer": 0,
+     "hint": "Fossils are remains from the distant past.",
+     "explain": "Fossils are evidence of living things from long ago, including extinct ones like dinosaurs."
+    }
+   ]
+  },
+  {
+   "slug": "soils",
+   "title": "Soils",
+   "blurb": "What soil is made of, and different types.",
+   "learn": [
+    {
+     "h": "What is soil?",
+     "p": "Soil is made of tiny pieces of worn-down rock, mixed with **humus** (the rotted remains of plants and animals), water and air.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🪨",
+        "rock bits"
+       ],
+       [
+        "🍂",
+        "humus"
+       ],
+       [
+        "💧",
+        "water"
+       ],
+       [
+        "💨",
+        "air"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Types of soil",
+     "p": "**Clay** soil is sticky and holds lots of water. **Sandy** soil is gritty and water drains through it quickly. **Loam** is a mix, and most plants love it."
+    },
+    {
+     "h": "Permeable or not?",
+     "p": "Rocks and soils that let water soak through are **permeable** (chalk, sandstone). Ones that don't are **impermeable** (granite, slate). That's why slate is used for roofs."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Soil is made of tiny pieces of rock and what else?",
+     "options": [
+      "Humus, the rotted remains of plants and animals",
+      "Plastic",
+      "Sugar",
+      "Salt"
+     ],
+     "answer": 0,
+     "hint": "Think of dead leaves breaking down.",
+     "explain": "Soil has rock pieces, humus, water and air."
+    },
+    {
+     "type": "mc",
+     "q": "Which type of soil holds the most water?",
+     "options": [
+      "Clay soil",
+      "Sandy soil",
+      "Gravel",
+      "They all hold the same"
+     ],
+     "answer": 0,
+     "hint": "This soil is sticky when wet.",
+     "explain": "Clay has very tiny particles packed closely, so water can't drain away easily."
+    },
+    {
+     "type": "mc",
+     "q": "Water drains quickly through which soil?",
+     "options": [
+      "Sandy soil",
+      "Clay soil",
+      "Soil with no gaps",
+      "Frozen clay"
+     ],
+     "answer": 0,
+     "hint": "This soil feels gritty.",
+     "explain": "Sand grains are big, with gaps between them, so water runs through fast."
+    },
+    {
+     "type": "mc",
+     "q": "Why is slate good for roofs?",
+     "options": [
+      "It is impermeable, so water can't soak through",
+      "It is soft",
+      "It is permeable",
+      "It is magnetic"
+     ],
+     "answer": 0,
+     "hint": "A roof has to keep rain out.",
+     "explain": "Slate does not let water through, and it splits into thin flat sheets."
+    },
+    {
+     "type": "mc",
+     "q": "Why are earthworms good for soil?",
+     "options": [
+      "Their tunnels let air and water in, and they mix in dead leaves",
+      "They eat all the roots",
+      "They make the soil dry",
+      "They turn soil into rock"
+     ],
+     "answer": 0,
+     "hint": "Think about what worms do all day.",
+     "explain": "Worms dig tunnels and pull dead leaves underground, which makes the soil healthier for plants."
+    }
+   ]
+  }
+ ],
+ "seo_title": "KS2 rocks, fossils and soils: igneous, sedimentary, metamorphic (ages 8 to 11)"
+}

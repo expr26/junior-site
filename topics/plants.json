@@ -1,0 +1,361 @@
+{
+ "slug": "plants",
+ "subject": "science",
+ "stage": "ks2",
+ "icon": "🌱",
+ "card": "Roots, stems, leaves and flowers, what plants need to grow, and how seeds are made and spread.",
+ "title": "Plants",
+ "level": "KS2 · Years 3 to 5",
+ "description": "Free KS2 Science on plants for ages 8 to 11: the parts of a plant, what plants need to grow, pollination and seed dispersal. Pictures, hints and worked answers.",
+ "intro": "Plants make their own food, drink through their roots and send their seeds on amazing journeys. Find out how!",
+ "units": [
+  {
+   "slug": "parts-of-a-plant",
+   "title": "Parts of a plant",
+   "blurb": "Roots, stem, leaves and flower: what each part does.",
+   "learn": [
+    {
+     "h": "Four main parts",
+     "p": "Most flowering plants have **roots**, a **stem**, **leaves** and **flowers**. Each part has its own job.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🟫",
+        "roots"
+       ],
+       [
+        "🌿",
+        "stem"
+       ],
+       [
+        "🍃",
+        "leaves"
+       ],
+       [
+        "🌸",
+        "flower"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Roots and stem",
+     "p": "The **roots** hold the plant in the ground and take in water and minerals from the soil. The **stem** holds the plant up and carries water from the roots to the leaves."
+    },
+    {
+     "h": "Leaves and flowers",
+     "p": "The **leaves** use sunlight to make food for the plant. The **flowers** make seeds, so new plants can grow."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Which part of a plant takes in water from the soil?",
+     "options": [
+      "The roots",
+      "The leaves",
+      "The flower",
+      "The petals"
+     ],
+     "answer": 0,
+     "hint": "Think about which part is under the ground.",
+     "explain": "The roots take in water and minerals from the soil."
+    },
+    {
+     "type": "mc",
+     "q": "Which part of a plant makes food using sunlight?",
+     "options": [
+      "The leaves",
+      "The roots",
+      "The stem",
+      "The seeds"
+     ],
+     "answer": 0,
+     "hint": "This part is usually flat and green, to catch lots of light.",
+     "explain": "Leaves use sunlight to make food. This is called photosynthesis."
+    },
+    {
+     "type": "mc",
+     "q": "What does the stem do?",
+     "options": [
+      "It holds the plant up and carries water to the leaves",
+      "It makes the seeds",
+      "It takes in water from the soil",
+      "It makes food from soil"
+     ],
+     "answer": 0,
+     "hint": "Think of the stem as a support and a pipe.",
+     "explain": "The stem supports the plant and carries water from the roots up to the leaves."
+    },
+    {
+     "type": "mc",
+     "q": "Which part of a plant makes seeds?",
+     "options": [
+      "The flower",
+      "The roots",
+      "The stem",
+      "The leaves"
+     ],
+     "answer": 0,
+     "hint": "Bees visit this part.",
+     "explain": "Flowers make seeds. The seeds can grow into new plants."
+    },
+    {
+     "type": "mc",
+     "q": "A white flower is put in water with blue food colouring. A day later its petals are blue. What does this show?",
+     "options": [
+      "Water travels up the stem to the flower",
+      "Flowers like the colour blue",
+      "The roots make colouring",
+      "Petals take in water from the air"
+     ],
+     "answer": 0,
+     "hint": "How did the blue water get from the glass to the petals?",
+     "explain": "The coloured water was carried up the stem to the petals. This shows how water travels through a plant."
+    }
+   ]
+  },
+  {
+   "slug": "what-plants-need",
+   "title": "What plants need",
+   "blurb": "Light, water, air, warmth and minerals.",
+   "learn": [
+    {
+     "h": "To grow well, plants need...",
+     "p": "**Light**, **water**, **air**, **warmth**, **minerals** from the soil and **room to grow**.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "☀️",
+        "light"
+       ],
+       [
+        "💧",
+        "water"
+       ],
+       [
+        "💨",
+        "air"
+       ],
+       [
+        "🌡️",
+        "warmth"
+       ],
+       [
+        "🟫",
+        "minerals"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Plants make their own food",
+     "p": "In their leaves, plants use light to turn water and **carbon dioxide** (a gas from the air) into food (a sugar called glucose). They give out **oxygen**. This is called **photosynthesis**."
+    },
+    {
+     "h": "Soil is not food",
+     "p": "Plants do not eat soil. They take in water and small amounts of **minerals** from it, which help them stay healthy, a bit like vitamins."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "A plant is kept in a dark cupboard for two weeks. What will probably happen?",
+     "options": [
+      "It goes pale and weak",
+      "It grows greener",
+      "Nothing changes",
+      "It grows lots of flowers"
+     ],
+     "answer": 0,
+     "hint": "What does a plant need to make its food?",
+     "explain": "Without light the plant can't make enough food, so it turns pale or yellow and gets weak."
+    },
+    {
+     "type": "mc",
+     "q": "Which gas do plants take in from the air to make food?",
+     "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Helium",
+      "Steam"
+     ],
+     "answer": 0,
+     "hint": "It's the gas we breathe out.",
+     "explain": "Plants use carbon dioxide, water and light energy to make food."
+    },
+    {
+     "type": "mc",
+     "q": "Which gas do plants give out when they make food?",
+     "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Hydrogen",
+      "Smoke"
+     ],
+     "answer": 0,
+     "hint": "It's the gas we need to breathe in.",
+     "explain": "Photosynthesis gives out oxygen, which animals and people breathe in."
+    },
+    {
+     "type": "mc",
+     "q": "Amir wants to test if plants need water. He waters one plant and not the other. What must he keep the same to make it a fair test?",
+     "options": [
+      "The type of plant, the pot and the amount of light",
+      "The amount of water",
+      "Nothing at all",
+      "Only the colour of the pots"
+     ],
+     "answer": 0,
+     "hint": "Only one thing should change: the thing you are testing.",
+     "explain": "In a fair test you change one thing (water) and keep everything else the same, so you know the water caused any difference."
+    },
+    {
+     "type": "mc",
+     "q": "What do plants get from the soil?",
+     "options": [
+      "Water and minerals",
+      "Ready-made food",
+      "Light",
+      "Carbon dioxide"
+     ],
+     "answer": 0,
+     "hint": "Plants make their own food in their leaves.",
+     "explain": "Roots take in water and minerals from the soil. The food is made in the leaves."
+    }
+   ]
+  },
+  {
+   "slug": "flowers-and-seeds",
+   "title": "Flowers and seeds",
+   "blurb": "Pollination, seeds and how seeds travel.",
+   "learn": [
+    {
+     "h": "A plant's life cycle",
+     "p": "A seed **germinates** (starts to grow), becomes a **seedling**, then an **adult plant**. The adult plant **flowers**, the flowers make **seeds**, and the cycle starts again.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🫘",
+        "seed"
+       ],
+       [
+        "🌱",
+        "seedling"
+       ],
+       [
+        "🪴",
+        "adult plant"
+       ],
+       [
+        "🌼",
+        "flower"
+       ]
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "h": "Pollination",
+     "p": "**Pollen** is a fine powder made in a flower. When pollen moves to another flower of the same kind (carried by insects or the wind), seeds can start to form. This is called **pollination**."
+    },
+    {
+     "h": "Seeds on the move",
+     "p": "Seeds are spread by the **wind** (dandelion, sycamore), by **animals** (berries, burrs that stick to fur), by **water** (coconuts) or by pods that **burst open** (peas).",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🌬️",
+        "wind"
+       ],
+       [
+        "🐿️",
+        "animals"
+       ],
+       [
+        "🌊",
+        "water"
+       ],
+       [
+        "💥",
+        "bursting pods"
+       ]
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Which order is right for a plant's life cycle?",
+     "options": [
+      "seed → seedling → adult plant → flower",
+      "flower → seed → adult plant → seedling",
+      "seedling → seed → flower → adult plant",
+      "adult plant → seedling → seed → flower"
+     ],
+     "answer": 0,
+     "hint": "Start with the smallest thing that can grow.",
+     "explain": "A seed grows into a seedling, then an adult plant, which flowers and makes new seeds."
+    },
+    {
+     "type": "mc",
+     "q": "How are dandelion seeds usually spread?",
+     "options": [
+      "By the wind",
+      "By bursting pods",
+      "By floating in the sea",
+      "They are not spread"
+     ],
+     "answer": 0,
+     "hint": "Think of blowing a dandelion clock.",
+     "explain": "Dandelion seeds have fluffy parachutes that the wind carries away."
+    },
+    {
+     "type": "mc",
+     "q": "What is it called when pollen moves from one flower to another?",
+     "options": [
+      "Pollination",
+      "Germination",
+      "Photosynthesis",
+      "Evaporation"
+     ],
+     "answer": 0,
+     "hint": "The word starts with the same letters as pollen.",
+     "explain": "Pollination is the moving of pollen between flowers so seeds can form."
+    },
+    {
+     "type": "mc",
+     "q": "Why do many flowers have bright petals and a sweet smell?",
+     "options": [
+      "To attract insects that carry pollen",
+      "To scare animals away",
+      "To keep the plant warm",
+      "To take in water"
+     ],
+     "answer": 0,
+     "hint": "Who visits flowers and leaves with pollen on their bodies?",
+     "explain": "Bright colours and smells attract insects like bees. Pollen sticks to them and is carried to other flowers."
+    },
+    {
+     "type": "mc",
+     "q": "Why is it useful for seeds to travel away from the parent plant?",
+     "options": [
+      "So young plants don't compete with it for light, water and space",
+      "So they can grow in the dark",
+      "So the parent plant can eat them",
+      "So they stay small"
+     ],
+     "answer": 0,
+     "hint": "What would happen if all the seeds grew right underneath the big plant?",
+     "explain": "Far from the parent, young plants have more light, water and space to grow."
+    }
+   ]
+  }
+ ],
+ "seo_title": "KS2 plants: parts of a plant, what plants need, pollination and seeds (ages 8 to 11)"
+}

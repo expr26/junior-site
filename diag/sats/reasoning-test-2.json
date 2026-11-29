@@ -1,0 +1,282 @@
+{
+ "slug": "sats-reasoning-test-2",
+ "url": "/sats/reasoning-test-2/",
+ "title": "SATs reasoning practice test 2",
+ "crumb": "Reasoning test 2",
+ "crumbs": [
+  [
+   "Ages 9 to 11",
+   "/ks2/"
+  ],
+  [
+   "KS2 SATs Maths",
+   "/sats/"
+  ]
+ ],
+ "icon": "🧠",
+ "tag": "Paper 2 and 3 style · 16 questions",
+ "seo_title": "KS2 SATs reasoning practice test 2: free online Year 6 maths",
+ "description": "Free KS2 SATs reasoning practice test 2 for Year 6: 16 word problems like Papers 2 and 3, on number, fractions, ratio, measures, shape, statistics and algebra. Marked on screen with explanations. No timer.",
+ "card": "Word problems on number, fractions, ratio, measures, shape, statistics and algebra.",
+ "intro": "16 word problems like SATs Papers 2 and 3. Read each one carefully, work it out on paper, then type or pick your answer.",
+ "bubble": "16 word problems. Read carefully, use paper for working out. No timer!",
+ "done": "You're ready for the reasoning papers!",
+ "about": [
+  "For parents",
+  "In the real KS2 SATs, Papers 2 and 3 are reasoning papers: about 40 minutes each, with word problems from every part of the Year 6 curriculum. This practice has 16 questions in the same style, with no timer.",
+  "At the end each area shows Ready, Nearly there or Practise this first, with links to free practice."
+ ],
+ "areas": {
+  "num": {
+   "name": "Number and place value",
+   "icon": "🔢",
+   "links": [
+    [
+     "Place value",
+     "/maths/place-value/"
+    ],
+    [
+     "Negative numbers questions",
+     "/question-bank/maths/negative-numbers/"
+    ]
+   ]
+  },
+  "calc": {
+   "name": "Word problems",
+   "icon": "🧠",
+   "links": [
+    [
+     "Real-life maths missions",
+     "/maths/missions/"
+    ],
+    [
+     "Written methods",
+     "/maths/written-methods/"
+    ]
+   ]
+  },
+  "frac": {
+   "name": "Fractions, decimals and percentages",
+   "icon": "💯",
+   "links": [
+    [
+     "Decimals and percentages",
+     "/maths/decimals-and-percentages/"
+    ],
+    [
+     "Fractions",
+     "/maths/fractions/"
+    ]
+   ]
+  },
+  "ratio": {
+   "name": "Ratio and scaling",
+   "icon": "⚖️",
+   "links": [
+    [
+     "Ratio questions",
+     "/question-bank/maths/ratio-and-proportion/"
+    ],
+    [
+     "Smoothie Mixer game",
+     "/games/smoothie-mixer/"
+    ]
+   ]
+  },
+  "meas": {
+   "name": "Measures and time",
+   "icon": "📏",
+   "links": [
+    [
+     "Measurement",
+     "/maths/measurement/"
+    ],
+    [
+     "Telling the time",
+     "/maths/telling-the-time/"
+    ]
+   ]
+  },
+  "shape": {
+   "name": "Shape, angles and position",
+   "icon": "📐",
+   "links": [
+    [
+     "Shapes",
+     "/maths/shapes/"
+    ],
+    [
+     "Angles and shapes questions",
+     "/question-bank/maths/angles-and-shapes/"
+    ]
+   ]
+  },
+  "stats": {
+   "name": "Statistics",
+   "icon": "📊",
+   "links": [
+    [
+     "Graphs and data",
+     "/maths/graphs-and-data/"
+    ],
+    [
+     "Statistics questions",
+     "/question-bank/maths/statistics/"
+    ]
+   ]
+  },
+  "alg": {
+   "name": "Algebra",
+   "icon": "🧩",
+   "links": [
+    [
+     "Algebra Machine game",
+     "/games/algebra-machine/"
+    ],
+    [
+     "Equations questions",
+     "/question-bank/maths/equations/"
+    ]
+   ]
+  }
+ },
+ "questions": [
+  {
+   "area": "num",
+   "type": "num",
+   "q": "Write four million, two hundred thousand and fifty in digits.",
+   "answer": "4200050",
+   "explain": "4 millions, 2 hundred thousands, 0 ten thousands, 0 thousands, 0 hundreds, 5 tens, 0 ones: 4,200,050."
+  },
+  {
+   "area": "num",
+   "type": "mc",
+   "q": "Which of these is a prime number?",
+   "options": [
+    "37",
+    "39",
+    "51",
+    "57"
+   ],
+   "answer": 0,
+   "explain": "37 has only two factors, 1 and 37. The others are not prime: 39 = 3 × 13, 51 = 3 × 17 and 57 = 3 × 19."
+  },
+  {
+   "area": "num",
+   "type": "num",
+   "q": "Round 6.748 to 1 decimal place.",
+   "answer": "6.7",
+   "explain": "Look at the second decimal digit: 4. It is less than 5, so round down to 6.7."
+  },
+  {
+   "area": "calc",
+   "type": "num",
+   "q": "Ben has £50. He buys a game for £27.99 and a book for £8.50. How much money does he have left, in pounds?",
+   "answer": "13.51",
+   "explain": "He spends £27.99 + £8.50 = £36.49. £50 − £36.49 = £13.51.",
+   "unit": "pounds"
+  },
+  {
+   "area": "calc",
+   "type": "num",
+   "q": "A bus holds 52 people. How many buses are needed to take 380 people on a trip?",
+   "answer": "8",
+   "explain": "380 ÷ 52 = 7 remainder 16 (7 × 52 = 364). 7 buses leave 16 people behind, so 8 buses are needed."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "What is {3/8} of 96?",
+   "answer": "36",
+   "explain": "{1/8} of 96 is 96 ÷ 8 = 12, so {3/8} is 3 × 12 = 36."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "A coat costs £60. In the sale there is 20% off. What is the sale price, in pounds?",
+   "answer": "48",
+   "explain": "10% of £60 is £6, so 20% is £12. £60 − £12 = £48.",
+   "unit": "pounds"
+  },
+  {
+   "area": "ratio",
+   "type": "num",
+   "q": "In a club, for every 3 boys there are 4 girls. There are 21 boys. How many girls are there?",
+   "answer": "28",
+   "explain": "21 boys is 7 groups of 3. Each group has 4 girls: 7 × 4 = 28."
+  },
+  {
+   "area": "ratio",
+   "type": "num",
+   "q": "On a map, 1 cm stands for 5 km. Two towns are 7.5 cm apart on the map. How far apart are they really?",
+   "answer": "37.5",
+   "explain": "7.5 × 5 = 37.5 km.",
+   "unit": "km"
+  },
+  {
+   "area": "meas",
+   "type": "num",
+   "q": "A parcel weighs 2.35 kg. Another parcel weighs 750 g. What do they weigh together, in grams?",
+   "answer": "3100",
+   "explain": "2.35 kg = 2,350 g. 2,350 + 750 = 3,100 g.",
+   "unit": "g"
+  },
+  {
+   "area": "meas",
+   "type": "num",
+   "q": "A cuboid is 5 cm long, 4 cm wide and 3 cm high. What is its volume?",
+   "answer": "60",
+   "explain": "Volume = length × width × height = 5 × 4 × 3 = 60 cm³.",
+   "unit": "cm³"
+  },
+  {
+   "area": "shape",
+   "type": "num",
+   "q": "Two angles in a triangle are 47° and 68°. What is the third angle?",
+   "answer": "65",
+   "explain": "Angles in a triangle add up to 180°. 47 + 68 = 115, and 180 − 115 = 65.",
+   "unit": "°"
+  },
+  {
+   "area": "shape",
+   "type": "mc",
+   "q": "The point (3, 5) is reflected in the x-axis. Where does it go?",
+   "options": [
+    "(3, −5)",
+    "(−3, 5)",
+    "(5, 3)",
+    "(−3, −5)"
+   ],
+   "answer": 0,
+   "explain": "Reflecting in the x-axis keeps the x-coordinate and changes the sign of the y-coordinate: (3, −5)."
+  },
+  {
+   "area": "stats",
+   "type": "num",
+   "q": "In a survey, {1/3} of the children chose football. In a pie chart, what angle is the football sector?",
+   "answer": "120",
+   "explain": "A whole pie chart is 360°. {1/3} of 360 = 120°.",
+   "unit": "°"
+  },
+  {
+   "area": "alg",
+   "type": "mc",
+   "q": "A cupcake costs c pence and a biscuit costs b pence. Which expression is the cost of 3 cupcakes and 2 biscuits?",
+   "options": [
+    "3c + 2b",
+    "5cb",
+    "3b + 2c",
+    "6cb"
+   ],
+   "answer": 0,
+   "explain": "3 cupcakes cost 3 × c = 3c, and 2 biscuits cost 2 × b = 2b. Together: 3c + 2b."
+  },
+  {
+   "area": "alg",
+   "type": "num",
+   "q": "y = 4x − 3. What is y when x = 5?",
+   "answer": "17",
+   "explain": "4 × 5 = 20, and 20 − 3 = 17."
+  }
+ ]
+}

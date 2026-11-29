@@ -1,0 +1,281 @@
+{
+ "slug": "sats-reasoning-test-1",
+ "url": "/sats/reasoning-test-1/",
+ "title": "SATs reasoning practice test 1",
+ "crumb": "Reasoning test 1",
+ "crumbs": [
+  [
+   "Ages 9 to 11",
+   "/ks2/"
+  ],
+  [
+   "KS2 SATs Maths",
+   "/sats/"
+  ]
+ ],
+ "icon": "🧠",
+ "tag": "Paper 2 and 3 style · 16 questions",
+ "seo_title": "KS2 SATs reasoning practice test 1: free online Year 6 maths",
+ "description": "Free KS2 SATs reasoning practice test 1 for Year 6: 16 word problems like Papers 2 and 3, on number, fractions, ratio, measures, shape, statistics and algebra. Marked on screen with explanations. No timer.",
+ "card": "Word problems on number, fractions, ratio, measures, shape, statistics and algebra.",
+ "intro": "16 word problems like SATs Papers 2 and 3. Read each one carefully, work it out on paper, then type or pick your answer.",
+ "bubble": "16 word problems. Read carefully, use paper for working out. No timer!",
+ "done": "You're ready for the reasoning papers!",
+ "about": [
+  "For parents",
+  "In the real KS2 SATs, Papers 2 and 3 are reasoning papers: about 40 minutes each, with word problems from every part of the Year 6 curriculum. This practice has 16 questions in the same style, with no timer.",
+  "At the end each area shows Ready, Nearly there or Practise this first, with links to free practice."
+ ],
+ "areas": {
+  "num": {
+   "name": "Number and place value",
+   "icon": "🔢",
+   "links": [
+    [
+     "Place value",
+     "/maths/place-value/"
+    ],
+    [
+     "Negative numbers questions",
+     "/question-bank/maths/negative-numbers/"
+    ]
+   ]
+  },
+  "calc": {
+   "name": "Word problems",
+   "icon": "🧠",
+   "links": [
+    [
+     "Real-life maths missions",
+     "/maths/missions/"
+    ],
+    [
+     "Written methods",
+     "/maths/written-methods/"
+    ]
+   ]
+  },
+  "frac": {
+   "name": "Fractions, decimals and percentages",
+   "icon": "💯",
+   "links": [
+    [
+     "Decimals and percentages",
+     "/maths/decimals-and-percentages/"
+    ],
+    [
+     "Fractions",
+     "/maths/fractions/"
+    ]
+   ]
+  },
+  "ratio": {
+   "name": "Ratio and scaling",
+   "icon": "⚖️",
+   "links": [
+    [
+     "Ratio questions",
+     "/question-bank/maths/ratio-and-proportion/"
+    ],
+    [
+     "Smoothie Mixer game",
+     "/games/smoothie-mixer/"
+    ]
+   ]
+  },
+  "meas": {
+   "name": "Measures and time",
+   "icon": "📏",
+   "links": [
+    [
+     "Measurement",
+     "/maths/measurement/"
+    ],
+    [
+     "Telling the time",
+     "/maths/telling-the-time/"
+    ]
+   ]
+  },
+  "shape": {
+   "name": "Shape, angles and position",
+   "icon": "📐",
+   "links": [
+    [
+     "Shapes",
+     "/maths/shapes/"
+    ],
+    [
+     "Angles and shapes questions",
+     "/question-bank/maths/angles-and-shapes/"
+    ]
+   ]
+  },
+  "stats": {
+   "name": "Statistics",
+   "icon": "📊",
+   "links": [
+    [
+     "Graphs and data",
+     "/maths/graphs-and-data/"
+    ],
+    [
+     "Statistics questions",
+     "/question-bank/maths/statistics/"
+    ]
+   ]
+  },
+  "alg": {
+   "name": "Algebra",
+   "icon": "🧩",
+   "links": [
+    [
+     "Algebra Machine game",
+     "/games/algebra-machine/"
+    ],
+    [
+     "Equations questions",
+     "/question-bank/maths/equations/"
+    ]
+   ]
+  }
+ },
+ "questions": [
+  {
+   "area": "num",
+   "type": "num",
+   "q": "Round 2,708,350 to the nearest 100,000.",
+   "answer": "2700000",
+   "explain": "Look at the ten thousands digit: 0. It is less than 5, so round down to 2,700,000."
+  },
+  {
+   "area": "num",
+   "type": "num",
+   "q": "At night the temperature was −6 °C. At noon it was 9 °C. How many degrees warmer was it at noon?",
+   "answer": "15",
+   "explain": "From −6 up to 0 is 6 degrees, and from 0 up to 9 is 9 degrees. 6 + 9 = 15.",
+   "unit": "°C"
+  },
+  {
+   "area": "num",
+   "type": "mc",
+   "q": "Which number is a common multiple of 6 and 8?",
+   "options": [
+    "24",
+    "14",
+    "32",
+    "18"
+   ],
+   "answer": 0,
+   "explain": "24 is in both times tables: 6 × 4 = 24 and 8 × 3 = 24. 32 is not in the 6 times table, and 14 and 18 are not in the 8 times table."
+  },
+  {
+   "area": "calc",
+   "type": "num",
+   "q": "A school orders 28 boxes of pencils. Each box has 36 pencils. How many pencils is that?",
+   "answer": "1008",
+   "explain": "28 × 36: 28 × 30 = 840 and 28 × 6 = 168. 840 + 168 = 1,008."
+  },
+  {
+   "area": "calc",
+   "type": "num",
+   "q": "Cinema tickets cost £8.75 each. How much do 4 tickets cost, in pounds?",
+   "answer": "35",
+   "explain": "£8.75 × 4: £8 × 4 = £32 and 75p × 4 = £3. £32 + £3 = £35.",
+   "unit": "pounds"
+  },
+  {
+   "area": "frac",
+   "type": "mc",
+   "q": "Which list is in order from smallest to largest?",
+   "options": [
+    "0.58, 0.6, {5/8}",
+    "0.6, 0.58, {5/8}",
+    "{5/8}, 0.58, 0.6",
+    "0.58, {5/8}, 0.6"
+   ],
+   "answer": 0,
+   "explain": "Change them all to decimals: {5/8} = 0.625. So 0.58 < 0.6 < 0.625."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "Write 0.35 as a fraction in its simplest form.",
+   "answer": "7/20",
+   "explain": "0.35 = {35/100}. Divide the top and the bottom by 5: {7/20}."
+  },
+  {
+   "area": "ratio",
+   "type": "num",
+   "q": "A recipe for 4 people uses 300 g of flour. How much flour is needed for 10 people?",
+   "answer": "750",
+   "explain": "For 1 person: 300 ÷ 4 = 75 g. For 10 people: 75 × 10 = 750 g.",
+   "unit": "g"
+  },
+  {
+   "area": "ratio",
+   "type": "num",
+   "q": "A necklace has red and blue beads in the ratio 2 : 5. There are 35 beads. How many are red?",
+   "answer": "10",
+   "explain": "2 + 5 = 7 parts. 35 ÷ 7 = 5 beads in each part. Red is 2 parts: 2 × 5 = 10."
+  },
+  {
+   "area": "meas",
+   "type": "mc",
+   "q": "A film starts at 17:45 and lasts 1 hour 50 minutes. When does it end?",
+   "options": [
+    "19:35",
+    "18:35",
+    "19:25",
+    "19:95"
+   ],
+   "answer": 0,
+   "explain": "17:45 + 1 hour = 18:45. 18:45 + 15 minutes = 19:00, and 35 more minutes makes 19:35."
+  },
+  {
+   "area": "meas",
+   "type": "num",
+   "q": "How many millilitres are there in 2.4 litres?",
+   "answer": "2400",
+   "explain": "1 litre = 1,000 ml, so 2.4 litres = 2.4 × 1,000 = 2,400 ml.",
+   "unit": "ml"
+  },
+  {
+   "area": "shape",
+   "type": "num",
+   "q": "Two angles sit on a straight line. One of them is 128°. What is the other angle?",
+   "answer": "52",
+   "explain": "Angles on a straight line add up to 180°. 180 − 128 = 52.",
+   "unit": "°"
+  },
+  {
+   "area": "shape",
+   "type": "num",
+   "q": "A rectangle has an area of 48 cm². Its length is 8 cm. What is its perimeter?",
+   "answer": "28",
+   "explain": "Width = 48 ÷ 8 = 6 cm. Perimeter = 8 + 6 + 8 + 6 = 28 cm.",
+   "unit": "cm"
+  },
+  {
+   "area": "stats",
+   "type": "num",
+   "q": "What is the mean of 12, 15, 9, 20 and 14?",
+   "answer": "14",
+   "explain": "Add them: 12 + 15 + 9 + 20 + 14 = 70. There are 5 numbers, so the mean is 70 ÷ 5 = 14."
+  },
+  {
+   "area": "alg",
+   "type": "num",
+   "q": "2a + 5 = 31. What is a?",
+   "answer": "13",
+   "explain": "Take 5 from both sides: 2a = 26. Then halve: a = 13."
+  },
+  {
+   "area": "alg",
+   "type": "num",
+   "q": "A sequence starts at 4 and goes up by 7 each time. What is the 10th number?",
+   "answer": "67",
+   "explain": "From the 1st to the 10th number there are 9 steps of 7. 4 + 9 × 7 = 4 + 63 = 67."
+  }
+ ]
+}

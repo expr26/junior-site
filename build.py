@@ -170,6 +170,7 @@ def main():
     import printables   # /printables/, times tables sheets and KS2 worksheets
     import whatis       # /what-is/, explainer pages for big ideas
     import exams        # exam-prep hubs: /sats/, /11-plus/, /checkpoint/...
+    import years        # /year-4/ to /year-9/
     import mtc          # /times-tables-check/, Year 4 multiplication tables check practice
     import sheets       # hand-written printable sheets from sheets/ (seasonal maths, SATs-style papers...)
     try:
@@ -188,6 +189,7 @@ def main():
         jobs += whatis.pages()
         jobs += sheets.pages()
         jobs += mtc.pages()
+        jobs += years.pages()
         jobs += exams.pages()
         (DIST / "static" / "topics.json").write_text(json.dumps(topics.index()), encoding="utf-8")
         (DIST / "static" / "diag.json").write_text(json.dumps(diag.index()), encoding="utf-8")

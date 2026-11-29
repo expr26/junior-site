@@ -1184,3 +1184,11 @@ html[data-proj="on"] .proj-btn{position:fixed;top:12px;right:12px;z-index:50;dis
 .yr-nav a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:99px;border:2px solid var(--line);background:var(--card);font-weight:700;text-decoration:none}
 .yr-nav a.on,.yr-nav a:hover{border-color:var(--fun);background:var(--fun);color:#fff}
 .q-options.opts-row{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.q-options.opts-row .opt{text-align:center;padding:12px 0}
+
+/* problem of the week */
+.potw-q{font-size:19px;line-height:1.55;margin:16px 0}
+.potw-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.form .potw-row input{width:auto;flex:1 1 140px;max-width:220px}
+.potw-unit{font-weight:700;font-size:18px}
+.potw-hint,.potw-sol{margin-top:12px;padding:14px 18px}
+.potw-hint summary,.potw-sol summary{cursor:pointer}

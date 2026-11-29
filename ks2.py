@@ -53,6 +53,8 @@ def pages():
       <h3>11+ Maths and non-verbal reasoning</h3><p>Maths tests with harder problem solving, and picture puzzles: series, odd one out, reflections and rotations.</p><span class="go">Start →</span></a>
     <a class="card ks2-banner" href="/times-tables-check/"><span class="ks2-ic" aria-hidden="true">🧮</span><span class="tag">Year 4 · 25 questions</span>
       <h3>Times tables check practice</h3><p>25 questions like the Year 4 multiplication tables check, on a number pad. No timer unless a parent switches it on.</p><span class="go">Start →</span></a>
+    <a class="card ks2-banner" href="/problem-of-the-week/"><span class="ks2-ic" aria-hidden="true">🧩</span><span class="tag">New every Monday</span>
+      <h3>Problem of the week</h3><p>A maths puzzle to crack each week, with a hint if you need one and a full solution.</p><span class="go">Try this week's →</span></a>
     <h2>Maths topics</h2>
     <div class="cards three">{cards}</div>
     <h2 id="science">Science topics</h2>

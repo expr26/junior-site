@@ -105,5 +105,40 @@ def art_ecosystems():
     return _svg(s + _sparkles((40, 50, 6, P)), "A food chain: grass, then a rabbit, then a fox, with the Sun above")
 
 
+def art_respiration():
+    mito = (f'<ellipse cx="110" cy="104" rx="70" ry="40" fill="{ORANGE}" stroke="{INK}" stroke-width="4"/>'
+            f'<path d="M52 104 q10 -26 20 0 t20 0 t20 0 t20 0 t20 0 t16 0" fill="none" stroke="{SUN}" stroke-width="5" stroke-linejoin="round"/>')
+    glu = f'<path d="M190 40 l14 8 v16 l-14 8 l-14 -8 v-16 Z" fill="{LEAF}" stroke="{INK}" stroke-width="3"/>'
+    o2 = (f'<circle cx="44" cy="170" r="10" fill="#E5484D" stroke="{INK}" stroke-width="3"/><circle cx="62" cy="170" r="10" fill="#E5484D" stroke="{INK}" stroke-width="3"/>')
+    bolt = f'<path d="M180 150 l-14 22 h12 l-8 20 l22 -28 h-12 l10 -14 Z" fill="{SUN}" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>'
+    return _svg(mito + glu + o2 + bolt + _sparkles((40, 46, 6, P)), "A mitochondrion, with a glucose molecule, an oxygen molecule and a lightning bolt for energy")
+
+
+def art_reproduction():
+    petals = "".join(f'<ellipse cx="96" cy="70" rx="14" ry="30" fill="{PINK}" stroke="{INK}" stroke-width="3" transform="rotate({a} 96 100)"/>' for a in range(0, 360, 60))
+    s = (f'<path d="M96 110 v76" stroke="{GREEN}" stroke-width="6"/><path d="M96 160 q-30 -6 -36 -26 q24 2 36 26 Z" fill="{LEAF}" stroke="{GREEN}" stroke-width="3"/>'
+         + petals + f'<circle cx="96" cy="100" r="16" fill="{SUN}" stroke="{INK}" stroke-width="3"/>'
+         f'<ellipse cx="176" cy="70" rx="18" ry="12" fill="{SUN}" stroke="{INK}" stroke-width="3"/>'
+         f'<path d="M170 60 v20 M182 60 v20" stroke="{INK}" stroke-width="4"/>'
+         f'<ellipse cx="172" cy="54" rx="9" ry="6" fill="#fff" stroke="{INK}" stroke-width="2" opacity=".9"/><ellipse cx="184" cy="54" rx="9" ry="6" fill="#fff" stroke="{INK}" stroke-width="2" opacity=".9"/>'
+         f'<path d="M158 82 q-20 14 -40 12" fill="none" stroke="{INK}" stroke-width="2" stroke-dasharray="4 5"/>')
+    return _svg(s + _sparkles((200, 160, 6, P), (36, 50, 6, TEAL)), "A flower with a bee flying towards it to pollinate it")
+
+
+def art_inheritance():
+    import math
+    s = ""
+    for i in range(13):
+        y = 30 + i * 12
+        x1 = 120 + 40 * math.sin(i * .55)
+        x2 = 120 - 40 * math.sin(i * .55)
+        s += f'<line x1="{x1:.1f}" y1="{y}" x2="{x2:.1f}" y2="{y}" stroke="{(P, TEAL, ORANGE, PINK)[i % 4]}" stroke-width="5" stroke-linecap="round"/>'
+    pts1 = " ".join(f"{120 + 40 * math.sin(i * .55):.1f},{30 + i * 12}" for i in range(13))
+    pts2 = " ".join(f"{120 - 40 * math.sin(i * .55):.1f},{30 + i * 12}" for i in range(13))
+    s += f'<polyline points="{pts1}" fill="none" stroke="{INK}" stroke-width="5" stroke-linejoin="round"/><polyline points="{pts2}" fill="none" stroke="{INK}" stroke-width="5" stroke-linejoin="round"/>'
+    return _svg(s + _sparkles((40, 60, 7, SUN), (200, 150, 6, P)), "A DNA double helix")
+
+
+ART.update({"respiration": art_respiration, "reproduction": art_reproduction, "inheritance": art_inheritance})
 ART.update({"chemistry": art_chemistry, "biology": art_biology, "atoms": art_atoms, "mixtures": art_mixtures, "acids": art_acids,
             "reactions": art_reactions, "cells": art_cells, "body": art_body, "digestion": art_digestion, "ecosystems": art_ecosystems})

@@ -1,0 +1,291 @@
+{
+ "slug": "reproduction",
+ "title": "Reproduction",
+ "ks3": "Reproduction in humans and plants",
+ "art": "reproduction",
+ "intro": "How flowering plants make seeds, how seeds spread and grow, and how humans reproduce: the Year 7 and 8 reproduction topic.",
+ "description": "Free KS3 Biology questions with answers on reproduction: parts of a flower, pollination, fertilisation, seed dispersal, germination, human sex cells, the placenta and the menstrual cycle. Marked instantly, for Year 7, 8 and 9.",
+ "subtopics": [
+  {
+   "slug": "flowers",
+   "title": "Flowers and pollination"
+  },
+  {
+   "slug": "seeds",
+   "title": "Fruits, seeds and germination"
+  },
+  {
+   "slug": "humans",
+   "title": "Human reproduction"
+  }
+ ],
+ "questions": [
+  {
+   "id": "rep-01",
+   "sub": "flowers",
+   "level": 1,
+   "type": "mc",
+   "q": "Which part of a flower makes pollen?",
+   "options": [
+    "Anther",
+    "Stigma",
+    "Ovary",
+    "Petal"
+   ],
+   "answer": 0,
+   "hint": "It sits on top of a thin stalk called the filament.",
+   "explain": "The anther makes pollen. The anther and filament together are the stamen, the male part of the flower."
+  },
+  {
+   "id": "rep-02",
+   "sub": "flowers",
+   "level": 1,
+   "type": "mc",
+   "q": "What is **pollination**?",
+   "options": [
+    "Pollen moving from an anther to a stigma",
+    "A seed growing into a new plant",
+    "Seeds being spread away from the plant",
+    "A leaf making food from sunlight"
+   ],
+   "answer": 0,
+   "hint": "It has to happen before fertilisation.",
+   "explain": "Pollination is the transfer of pollen from an anther to a stigma, by insects, other animals or the wind."
+  },
+  {
+   "id": "rep-03",
+   "sub": "flowers",
+   "level": 2,
+   "type": "mc",
+   "q": "What are the female parts of a flower (the carpel)?",
+   "options": [
+    "Stigma, style and ovary",
+    "Anther and filament",
+    "Petals and sepals",
+    "Stamen and sepal"
+   ],
+   "answer": 0,
+   "hint": "One part is sticky to catch pollen, one is a tube, one holds the ovules.",
+   "explain": "The carpel is the stigma (catches pollen), the style (joins it to the ovary) and the ovary (contains the ovules)."
+  },
+  {
+   "id": "rep-04",
+   "sub": "flowers",
+   "level": 2,
+   "type": "mc",
+   "q": "Flowers pollinated by insects usually have...",
+   "options": [
+    "Bright petals, a scent and nectar",
+    "Small dull petals and no scent",
+    "Feathery stigmas hanging outside the flower",
+    "No petals at all"
+   ],
+   "answer": 0,
+   "hint": "The flower needs to attract the insect.",
+   "explain": "Insect-pollinated flowers attract insects with bright petals, scent and sugary nectar. Their pollen is often sticky or spiky."
+  },
+  {
+   "id": "rep-05",
+   "sub": "flowers",
+   "level": 2,
+   "type": "mc",
+   "q": "Grasses are pollinated by the wind. What do their flowers have?",
+   "options": [
+    "Feathery stigmas and anthers that hang outside the flower",
+    "Big, brightly coloured petals",
+    "Sweet nectar",
+    "Heavy, sticky pollen"
+   ],
+   "answer": 0,
+   "hint": "The flower needs to catch pollen from the air and release it into the wind.",
+   "explain": "Wind-pollinated flowers have feathery stigmas to catch pollen and anthers hanging out to release lots of light, smooth pollen."
+  },
+  {
+   "id": "rep-06",
+   "sub": "seeds",
+   "level": 1,
+   "type": "mc",
+   "q": "After fertilisation, what does an ovule become?",
+   "options": [
+    "A seed",
+    "A fruit",
+    "A petal",
+    "Pollen"
+   ],
+   "answer": 0,
+   "hint": "It contains the tiny new plant (the embryo).",
+   "explain": "The fertilised ovule becomes a seed. The ovary around it becomes the fruit."
+  },
+  {
+   "id": "rep-07",
+   "sub": "seeds",
+   "level": 2,
+   "type": "mc",
+   "q": "After fertilisation, what does the ovary of a flower become?",
+   "options": [
+    "The fruit",
+    "The seed",
+    "The stigma",
+    "The root"
+   ],
+   "answer": 0,
+   "hint": "Think of an apple: what is around the pips?",
+   "explain": "The ovary becomes the fruit, which protects the seeds and often helps to spread them."
+  },
+  {
+   "id": "rep-08",
+   "sub": "seeds",
+   "level": 1,
+   "type": "mc",
+   "q": "Dandelion seeds have tiny parachutes. How are they dispersed?",
+   "options": [
+    "By the wind",
+    "By animals eating them",
+    "By floating on water",
+    "By the pod exploding"
+   ],
+   "answer": 0,
+   "hint": "What can carry something light with a parachute?",
+   "explain": "The parachutes let the wind carry dandelion seeds a long way."
+  },
+  {
+   "id": "rep-09",
+   "sub": "seeds",
+   "level": 3,
+   "type": "mc",
+   "q": "Why is it useful for seeds to be spread far from the parent plant?",
+   "options": [
+    "So the new plants don't compete with the parent for light, water and minerals",
+    "So the parent plant can make more pollen",
+    "Because seeds can never grow near roots",
+    "To stop insects pollinating them"
+   ],
+   "answer": 0,
+   "hint": "What do plants growing close together have to share?",
+   "explain": "If seeds landed right under the parent plant, the young plants would compete with it for light, water, space and minerals."
+  },
+  {
+   "id": "rep-10",
+   "sub": "seeds",
+   "level": 2,
+   "type": "mc",
+   "q": "What do most seeds need to germinate (start growing)?",
+   "options": [
+    "Water, oxygen and warmth",
+    "Light, soil and wind",
+    "Carbon dioxide only",
+    "Darkness and cold"
+   ],
+   "answer": 0,
+   "hint": "Seeds often start growing underground, in the dark.",
+   "explain": "Most seeds need water, oxygen and warmth to germinate. Light is needed later, once the shoot reaches the surface."
+  },
+  {
+   "id": "rep-11",
+   "sub": "humans",
+   "level": 1,
+   "type": "mc",
+   "q": "What is the male sex cell (gamete) in humans?",
+   "options": [
+    "The sperm cell",
+    "The egg cell",
+    "The red blood cell",
+    "The ovary"
+   ],
+   "answer": 0,
+   "hint": "It has a tail for swimming.",
+   "explain": "The sperm cell is the male gamete. The egg cell (ovum) is the female gamete."
+  },
+  {
+   "id": "rep-12",
+   "sub": "humans",
+   "level": 1,
+   "type": "mc",
+   "q": "Where are egg cells made?",
+   "options": [
+    "In the ovaries",
+    "In the testes",
+    "In the uterus",
+    "In the placenta"
+   ],
+   "answer": 0,
+   "hint": "There are two of them, one on each side of the uterus.",
+   "explain": "Egg cells are made in the ovaries. Sperm cells are made in the testes."
+  },
+  {
+   "id": "rep-13",
+   "sub": "humans",
+   "level": 2,
+   "type": "mc",
+   "q": "Where does fertilisation usually happen in humans?",
+   "options": [
+    "In an oviduct (fallopian tube)",
+    "In the uterus",
+    "In the ovary",
+    "In the placenta"
+   ],
+   "answer": 0,
+   "hint": "It's the tube the egg travels along from the ovary.",
+   "explain": "Fertilisation usually happens in the oviduct. The fertilised egg then moves to the uterus and settles into its lining."
+  },
+  {
+   "id": "rep-14",
+   "sub": "humans",
+   "level": 2,
+   "type": "mc",
+   "q": "What does the **placenta** do?",
+   "options": [
+    "Lets food and oxygen pass from the mother's blood to the fetus, and waste pass back",
+    "Cushions the fetus from bumps with fluid",
+    "Makes egg cells",
+    "Makes sperm cells"
+   ],
+   "answer": 0,
+   "hint": "It is joined to the fetus by the umbilical cord.",
+   "explain": "The placenta lets oxygen and nutrients pass from the mother's blood to the fetus, and carbon dioxide and other waste pass back. The fluid that cushions the fetus is the amniotic fluid."
+  },
+  {
+   "id": "rep-15",
+   "sub": "humans",
+   "level": 1,
+   "type": "num",
+   "q": "A human pregnancy lasts about 40 weeks. How many days is that?",
+   "answer": "280",
+   "hint": "There are 7 days in a week.",
+   "explain": "40 × 7 = 280 days, which is about 9 months.",
+   "unit": "days"
+  },
+  {
+   "id": "rep-16",
+   "sub": "humans",
+   "level": 3,
+   "type": "mc",
+   "q": "The menstrual cycle lasts about 28 days. What happens if the egg is not fertilised?",
+   "options": [
+    "The lining of the uterus breaks down and leaves the body (a period)",
+    "The egg grows into a baby anyway",
+    "The ovaries stop working",
+    "The lining of the uterus keeps getting thicker"
+   ],
+   "answer": 0,
+   "hint": "The lining is built up each month in case it's needed.",
+   "explain": "If the egg is not fertilised, the thick uterus lining isn't needed. It breaks down and leaves the body with a little blood: this is a period."
+  },
+  {
+   "id": "rep-17",
+   "sub": "humans",
+   "level": 3,
+   "type": "mc",
+   "q": "Why does a sperm cell have a tail and lots of mitochondria?",
+   "options": [
+    "To swim to the egg, using energy released by respiration",
+    "To store food for the embryo",
+    "To fix itself to the wall of the uterus",
+    "To make hormones"
+   ],
+   "answer": 0,
+   "hint": "What does a tail do, and what happens in mitochondria?",
+   "explain": "The tail lets the sperm swim, and the mitochondria release the energy it needs by respiration. It is a specialised cell."
+  }
+ ]
+}

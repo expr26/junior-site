@@ -62,13 +62,16 @@
       "slug": "biology",
       "title": "Biology",
       "art": "biology",
-      "blurb": "Cells, the human body, food and digestion, and ecosystems.",
+      "blurb": "Cells, the human body, food and digestion, ecosystems, respiration, reproduction and evolution.",
       "description": "Free KS3 Biology question bank for ages 9 to 14: practice questions by topic with instant marking, hints and worked answers.",
       "topics": [
         {"slug": "cells", "title": "Cells", "icon": "🦠", "ks3": "Cells and organisation"},
         {"slug": "body-systems", "title": "Body systems", "icon": "❤️", "ks3": "Structure and function of living organisms"},
         {"slug": "nutrition-and-digestion", "title": "Nutrition and digestion", "icon": "🍎", "ks3": "Nutrition and digestion"},
-        {"slug": "ecosystems", "title": "Food chains and ecosystems", "icon": "🌿", "ks3": "Interactions and interdependencies"}
+        {"slug": "ecosystems", "title": "Food chains and ecosystems", "icon": "🌿", "ks3": "Interactions and interdependencies"},
+        {"slug": "respiration", "title": "Respiration", "icon": "⚡", "ks3": "Cellular processes"},
+        {"slug": "reproduction", "title": "Reproduction", "icon": "🌸", "ks3": "Reproduction"},
+        {"slug": "variation-and-evolution", "title": "Variation, inheritance and evolution", "icon": "🧬", "ks3": "Genetics and evolution"}
       ]
     }
   ]

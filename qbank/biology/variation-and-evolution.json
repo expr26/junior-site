@@ -1,0 +1,310 @@
+{
+ "slug": "variation-and-evolution",
+ "title": "Variation, inheritance and evolution",
+ "ks3": "Genetics and evolution",
+ "art": "inheritance",
+ "intro": "Why are we all different? Learn about variation, DNA, genes and chromosomes, how natural selection works, and why species become extinct.",
+ "description": "Free KS3 Biology questions with answers on variation, inheritance and evolution: continuous and discontinuous variation, DNA, genes and chromosomes, natural selection, Darwin, fossils, extinction and gene banks. For Year 7, 8 and 9.",
+ "subtopics": [
+  {
+   "slug": "variation",
+   "title": "Variation"
+  },
+  {
+   "slug": "inheritance",
+   "title": "DNA and inheritance"
+  },
+  {
+   "slug": "evolution",
+   "title": "Natural selection and evolution"
+  },
+  {
+   "slug": "extinction",
+   "title": "Extinction and biodiversity"
+  }
+ ],
+ "questions": [
+  {
+   "id": "gen-01",
+   "sub": "variation",
+   "level": 1,
+   "type": "mc",
+   "q": "What do we call the differences between individuals of the same species?",
+   "options": [
+    "Variation",
+    "Adaptation",
+    "Evolution",
+    "Fertilisation"
+   ],
+   "answer": 0,
+   "hint": "Look around your class: everyone is a bit different.",
+   "explain": "Differences between individuals of the same species are called variation."
+  },
+  {
+   "id": "gen-02",
+   "sub": "variation",
+   "level": 1,
+   "type": "mc",
+   "q": "Which of these is caused by the environment, not by genes?",
+   "options": [
+    "A scar",
+    "Natural eye colour",
+    "Blood group",
+    "Natural hair colour"
+   ],
+   "answer": 0,
+   "hint": "Which one did you get from something that happened to you?",
+   "explain": "A scar comes from an injury, so it is environmental variation. The others are inherited from your parents."
+  },
+  {
+   "id": "gen-03",
+   "sub": "variation",
+   "level": 2,
+   "type": "mc",
+   "q": "What affects how tall a person grows?",
+   "options": [
+    "Both their genes and their environment, such as diet",
+    "Only their genes",
+    "Only their environment",
+    "Nothing: height is random"
+   ],
+   "answer": 0,
+   "hint": "Tall parents often have tall children, but food matters too.",
+   "explain": "Height is affected by inherited genes and by the environment, for example diet and health while growing."
+  },
+  {
+   "id": "gen-04",
+   "sub": "variation",
+   "level": 2,
+   "type": "mc",
+   "q": "Height can be any value within a range (like 151.3 cm). What kind of variation is this?",
+   "options": [
+    "Continuous variation",
+    "Discontinuous variation",
+    "Environmental variation only",
+    "No variation"
+   ],
+   "answer": 0,
+   "hint": "Can you list all the possible heights as a few groups?",
+   "explain": "Height can take any value in a range, so it is continuous variation. It is shown on a histogram or line graph."
+  },
+  {
+   "id": "gen-05",
+   "sub": "variation",
+   "level": 2,
+   "type": "mc",
+   "q": "Blood group (A, B, AB or O) is an example of...",
+   "options": [
+    "Discontinuous variation",
+    "Continuous variation",
+    "Environmental variation",
+    "Adaptation"
+   ],
+   "answer": 0,
+   "hint": "There are only a few separate groups, with nothing in between.",
+   "explain": "Blood group falls into separate categories, so it is discontinuous variation. It is shown on a bar chart."
+  },
+  {
+   "id": "gen-06",
+   "sub": "inheritance",
+   "level": 1,
+   "type": "mc",
+   "q": "Where is the genetic information in a cell kept?",
+   "options": [
+    "In the nucleus, as DNA",
+    "In the cell membrane",
+    "In the cytoplasm, as glucose",
+    "In the cell wall"
+   ],
+   "answer": 0,
+   "hint": "Which part of the cell is the control centre?",
+   "explain": "The nucleus contains chromosomes, which are made of DNA. DNA carries the genetic information."
+  },
+  {
+   "id": "gen-07",
+   "sub": "inheritance",
+   "level": 2,
+   "type": "mc",
+   "q": "What is a **gene**?",
+   "options": [
+    "A short section of DNA that carries the instructions for one characteristic",
+    "A whole cell",
+    "A chromosome found only in plants",
+    "A protein found in blood"
+   ],
+   "answer": 0,
+   "hint": "Chromosomes are long strands of DNA, divided into many sections.",
+   "explain": "A gene is a section of DNA on a chromosome. It carries the instructions for one characteristic, like part of your eye colour."
+  },
+  {
+   "id": "gen-08",
+   "sub": "inheritance",
+   "level": 2,
+   "type": "num",
+   "q": "How many chromosomes are there in a normal human body cell?",
+   "answer": "46",
+   "hint": "They come in 23 pairs.",
+   "explain": "Human body cells have 46 chromosomes, in 23 pairs. Sex cells (sperm and eggs) have 23."
+  },
+  {
+   "id": "gen-09",
+   "sub": "inheritance",
+   "level": 2,
+   "type": "mc",
+   "q": "What does each parent pass on to their child?",
+   "options": [
+    "Half of their chromosomes, in the sex cell",
+    "All of their chromosomes",
+    "None of their chromosomes",
+    "A quarter of their chromosomes"
+   ],
+   "answer": 0,
+   "hint": "A sperm cell and an egg cell join to make a cell with the full number.",
+   "explain": "Each sex cell has half the chromosomes (23). When a sperm fertilises an egg, the new cell has 46: half from each parent."
+  },
+  {
+   "id": "gen-10",
+   "sub": "inheritance",
+   "level": 3,
+   "type": "mc",
+   "q": "In 1953 two scientists used X-ray images made by Rosalind Franklin to build a model of DNA as a double helix. Who were they?",
+   "options": [
+    "James Watson and Francis Crick",
+    "Charles Darwin and Alfred Russel Wallace",
+    "Isaac Newton and Robert Hooke",
+    "Marie and Pierre Curie"
+   ],
+   "answer": 0,
+   "hint": "They worked in Cambridge.",
+   "explain": "James Watson and Francis Crick built the double helix model in 1953. Rosalind Franklin's X-ray images (with Maurice Wilkins' work) were key evidence."
+  },
+  {
+   "id": "gen-11",
+   "sub": "evolution",
+   "level": 1,
+   "type": "mc",
+   "q": "Who explained evolution by natural selection in his book 'On the Origin of Species' (1859)?",
+   "options": [
+    "Charles Darwin",
+    "Isaac Newton",
+    "Albert Einstein",
+    "Louis Pasteur"
+   ],
+   "answer": 0,
+   "hint": "He visited the Galápagos Islands on HMS Beagle.",
+   "explain": "Charles Darwin published 'On the Origin of Species' in 1859. Alfred Russel Wallace came up with the same idea at the same time."
+  },
+  {
+   "id": "gen-12",
+   "sub": "evolution",
+   "level": 2,
+   "type": "mc",
+   "q": "Which sentence best describes **natural selection**?",
+   "options": [
+    "Individuals best suited to their environment are more likely to survive and pass on their genes",
+    "Animals choose to change their bodies so they can survive",
+    "Changes an animal gets during its life are passed to its young",
+    "Every individual has exactly the same chance of surviving"
+   ],
+   "answer": 0,
+   "hint": "Variation means some individuals are better suited than others.",
+   "explain": "Because of variation, some individuals are better suited to their environment. They are more likely to survive, breed and pass on their genes, so over many generations the species changes."
+  },
+  {
+   "id": "gen-13",
+   "sub": "evolution",
+   "level": 2,
+   "type": "mc",
+   "q": "How do fossils give evidence for evolution?",
+   "options": [
+    "They show how living things have changed over millions of years",
+    "They are living animals",
+    "They show that species never change",
+    "They are only found in Britain"
+   ],
+   "answer": 0,
+   "hint": "Older rock layers have older fossils.",
+   "explain": "Fossils in rocks of different ages show how living things have changed gradually over millions of years."
+  },
+  {
+   "id": "gen-14",
+   "sub": "evolution",
+   "level": 3,
+   "type": "mc",
+   "q": "Some bacteria are now resistant to antibiotics. What is this evidence of?",
+   "options": [
+    "Natural selection happening today",
+    "Bacteria learning from each other",
+    "Antibiotics getting stronger",
+    "Bacteria turning into plants"
+   ],
+   "answer": 0,
+   "hint": "Which bacteria survive when an antibiotic is used?",
+   "explain": "A few bacteria happen to be resistant. They survive the antibiotic and multiply, so the resistant type becomes common: natural selection in action."
+  },
+  {
+   "id": "gen-15",
+   "sub": "extinction",
+   "level": 1,
+   "type": "mc",
+   "q": "When is a species **extinct**?",
+   "options": [
+    "When there are no living individuals of it left",
+    "When it has moved to another country",
+    "When it is hibernating",
+    "When there are fewer than 100 left"
+   ],
+   "answer": 0,
+   "hint": "Think of the dinosaurs or the dodo.",
+   "explain": "A species is extinct when there are none left alive anywhere. A species with very few left is endangered."
+  },
+  {
+   "id": "gen-16",
+   "sub": "extinction",
+   "level": 2,
+   "type": "mc",
+   "q": "Which of these could make a species extinct?",
+   "options": [
+    "Its habitat being destroyed",
+    "Its population growing",
+    "Having plenty of food",
+    "A single cold night"
+   ],
+   "answer": 0,
+   "hint": "What would make it hard for the species to survive and breed?",
+   "explain": "Habitat destruction, new diseases, new predators, hunting and climate change can all make species extinct."
+  },
+  {
+   "id": "gen-17",
+   "sub": "extinction",
+   "level": 2,
+   "type": "mc",
+   "q": "What is a gene bank, such as a seed bank, for?",
+   "options": [
+    "Storing genetic material so species could be grown again if they die out in the wild",
+    "Keeping money safe for scientists",
+    "Making brand new species quickly",
+    "Stopping evolution"
+   ],
+   "answer": 0,
+   "hint": "The Millennium Seed Bank in England stores billions of seeds.",
+   "explain": "Gene banks store seeds, eggs, sperm or tissue so that species can be protected or brought back if they become rare or die out in the wild."
+  },
+  {
+   "id": "gen-18",
+   "sub": "extinction",
+   "level": 3,
+   "type": "mc",
+   "q": "Why is **biodiversity** (having many different species) important?",
+   "options": [
+    "Ecosystems are more stable, and species depend on each other for food and shelter",
+    "It only matters to zoos",
+    "It doesn't matter as long as humans have food",
+    "It stops the climate from ever changing"
+   ],
+   "answer": 0,
+   "hint": "Think about food webs: what happens if one species disappears?",
+   "explain": "With high biodiversity, ecosystems are more stable because species depend on each other. We also rely on many species for food, medicines and materials."
+  }
+ ]
+}

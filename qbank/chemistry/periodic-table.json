@@ -1,0 +1,291 @@
+{
+ "slug": "periodic-table",
+ "title": "The periodic table",
+ "ks3": "The periodic table",
+ "art": "periodic",
+ "intro": "How the periodic table is arranged, metals and non-metals, and the patterns in Group 1, Group 7 and Group 0.",
+ "description": "Free KS3 Chemistry questions with answers on the periodic table: groups and periods, Mendeleev, metals and non-metals, alkali metals, halogens and noble gases. Marked instantly, for Year 7, 8 and 9.",
+ "subtopics": [
+  {
+   "slug": "layout",
+   "title": "Groups and periods"
+  },
+  {
+   "slug": "metals",
+   "title": "Metals and non-metals"
+  },
+  {
+   "slug": "groups",
+   "title": "Group 1, Group 7 and Group 0"
+  }
+ ],
+ "questions": [
+  {
+   "id": "ptb-01",
+   "sub": "layout",
+   "level": 1,
+   "type": "mc",
+   "q": "Who made the first periodic table that grouped elements by their properties, in 1869?",
+   "options": [
+    "Dmitri Mendeleev",
+    "Isaac Newton",
+    "John Dalton",
+    "Marie Curie"
+   ],
+   "answer": 0,
+   "hint": "He was a Russian chemist.",
+   "explain": "Dmitri Mendeleev published his periodic table in 1869, arranging elements so that similar ones lined up."
+  },
+  {
+   "id": "ptb-02",
+   "sub": "layout",
+   "level": 1,
+   "type": "mc",
+   "q": "What are the **columns** of the periodic table called?",
+   "options": [
+    "Groups",
+    "Periods",
+    "Shells",
+    "Compounds"
+   ],
+   "answer": 0,
+   "hint": "The rows have a different name.",
+   "explain": "Columns are groups and rows are periods."
+  },
+  {
+   "id": "ptb-03",
+   "sub": "layout",
+   "level": 1,
+   "type": "mc",
+   "q": "What are the **rows** of the periodic table called?",
+   "options": [
+    "Periods",
+    "Groups",
+    "Families",
+    "Columns"
+   ],
+   "answer": 0,
+   "hint": "Think of a lesson timetable.",
+   "explain": "Rows are periods. Columns are groups."
+  },
+  {
+   "id": "ptb-04",
+   "sub": "layout",
+   "level": 2,
+   "type": "mc",
+   "q": "What do elements in the same group have in common?",
+   "options": [
+    "Similar chemical properties",
+    "Exactly the same mass",
+    "They are all gases",
+    "They were all discovered in the same year"
+   ],
+   "answer": 0,
+   "hint": "Sodium and potassium are in the same group and both fizz in water.",
+   "explain": "Elements in the same group react in similar ways, because their atoms have the same number of electrons in their outer shell."
+  },
+  {
+   "id": "ptb-05",
+   "sub": "layout",
+   "level": 2,
+   "type": "mc",
+   "q": "Why did Mendeleev leave gaps in his periodic table?",
+   "options": [
+    "For elements not yet discovered, and he predicted their properties",
+    "Because he ran out of space",
+    "For compounds",
+    "For elements found only in space"
+   ],
+   "answer": 0,
+   "hint": "Later, elements were found that fitted the gaps.",
+   "explain": "Mendeleev left gaps for undiscovered elements and predicted their properties. When gallium and germanium were found, they matched his predictions."
+  },
+  {
+   "id": "ptb-06",
+   "sub": "layout",
+   "level": 2,
+   "type": "num",
+   "q": "Oxygen has atomic number 8. How many protons are in an oxygen atom?",
+   "answer": "8",
+   "hint": "The atomic number is the number of protons.",
+   "explain": "The atomic number tells you the number of protons: every oxygen atom has 8.",
+   "unit": "protons"
+  },
+  {
+   "id": "ptb-07",
+   "sub": "metals",
+   "level": 1,
+   "type": "mc",
+   "q": "Where are the metals in the periodic table?",
+   "options": [
+    "On the left and in the middle",
+    "On the right",
+    "Only in the top row",
+    "Only in the bottom row"
+   ],
+   "answer": 0,
+   "hint": "Non-metals are in the top right corner.",
+   "explain": "Most elements are metals. They are on the left and in the middle; non-metals are on the right."
+  },
+  {
+   "id": "ptb-08",
+   "sub": "metals",
+   "level": 1,
+   "type": "mc",
+   "q": "Which is a property of most metals?",
+   "options": [
+    "They conduct electricity well",
+    "They are brittle",
+    "They are dull",
+    "They have low melting points"
+   ],
+   "answer": 0,
+   "hint": "Why are wires made of copper?",
+   "explain": "Metals are good conductors of electricity and heat, shiny, and most have high melting points. Non-metals are usually dull and brittle when solid."
+  },
+  {
+   "id": "ptb-09",
+   "sub": "metals",
+   "level": 2,
+   "type": "mc",
+   "q": "Which non-metal conducts electricity?",
+   "options": [
+    "Carbon, as graphite",
+    "Sulfur",
+    "Oxygen",
+    "Neon"
+   ],
+   "answer": 0,
+   "hint": "It is in your pencil.",
+   "explain": "Graphite, a form of carbon, conducts electricity. It is an unusual non-metal."
+  },
+  {
+   "id": "ptb-10",
+   "sub": "metals",
+   "level": 2,
+   "type": "mc",
+   "q": "Which metal is a liquid at room temperature?",
+   "options": [
+    "Mercury",
+    "Iron",
+    "Sodium",
+    "Copper"
+   ],
+   "answer": 0,
+   "hint": "It was used in old thermometers.",
+   "explain": "Mercury is the only metal that is liquid at room temperature."
+  },
+  {
+   "id": "ptb-11",
+   "sub": "groups",
+   "level": 1,
+   "type": "mc",
+   "q": "What are the Group 1 metals called?",
+   "options": [
+    "The alkali metals",
+    "The halogens",
+    "The noble gases",
+    "The transition metals"
+   ],
+   "answer": 0,
+   "hint": "They react with water to make alkaline solutions.",
+   "explain": "Group 1 metals (lithium, sodium, potassium...) are the alkali metals."
+  },
+  {
+   "id": "ptb-12",
+   "sub": "groups",
+   "level": 2,
+   "type": "mc",
+   "q": "What happens when a small piece of sodium is put in water?",
+   "options": [
+    "It fizzes and moves around, giving off hydrogen gas",
+    "Nothing happens",
+    "It sinks and gives off oxygen",
+    "It turns into a gas straight away"
+   ],
+   "answer": 0,
+   "hint": "Group 1 metals react quickly with water.",
+   "explain": "Sodium floats, fizzes and whizzes around, making hydrogen gas and sodium hydroxide (an alkali)."
+  },
+  {
+   "id": "ptb-13",
+   "sub": "groups",
+   "level": 3,
+   "type": "mc",
+   "q": "Going down Group 1 (lithium, sodium, potassium), how does reactivity change?",
+   "options": [
+    "The metals get more reactive",
+    "The metals get less reactive",
+    "It stays the same",
+    "They turn into non-metals"
+   ],
+   "answer": 0,
+   "hint": "Potassium reacts with water so strongly that the hydrogen catches fire.",
+   "explain": "Reactivity increases down Group 1: lithium fizzes steadily, sodium faster, potassium bursts into a lilac flame."
+  },
+  {
+   "id": "ptb-14",
+   "sub": "groups",
+   "level": 2,
+   "type": "mc",
+   "q": "What are the Group 7 elements called?",
+   "options": [
+    "The halogens",
+    "The alkali metals",
+    "The noble gases",
+    "The metalloids"
+   ],
+   "answer": 0,
+   "hint": "Chlorine is one of them.",
+   "explain": "Group 7 elements (fluorine, chlorine, bromine, iodine) are the halogens."
+  },
+  {
+   "id": "ptb-15",
+   "sub": "groups",
+   "level": 3,
+   "type": "mc",
+   "q": "Going down Group 7 (fluorine, chlorine, bromine, iodine), how does reactivity change?",
+   "options": [
+    "It decreases",
+    "It increases",
+    "They turn into metals",
+    "It stays the same"
+   ],
+   "answer": 0,
+   "hint": "This is the opposite pattern to Group 1.",
+   "explain": "Reactivity decreases down Group 7: fluorine is the most reactive halogen."
+  },
+  {
+   "id": "ptb-16",
+   "sub": "groups",
+   "level": 2,
+   "type": "mc",
+   "q": "Group 0 elements are very unreactive. Which one is used in party balloons because it is less dense than air and does not burn?",
+   "options": [
+    "Helium",
+    "Hydrogen",
+    "Chlorine",
+    "Argon"
+   ],
+   "answer": 0,
+   "hint": "Hydrogen is also light, but it is dangerous. Why?",
+   "explain": "Helium is less dense than air and unreactive, so it is safe. Hydrogen is light too, but it burns explosively."
+  },
+  {
+   "id": "ptb-17",
+   "sub": "groups",
+   "level": 3,
+   "type": "mc",
+   "q": "Why is argon used inside filament light bulbs?",
+   "options": [
+    "It is unreactive, so the hot filament doesn't react with it",
+    "It glows green",
+    "It conducts electricity well",
+    "It makes the bulb lighter"
+   ],
+   "answer": 0,
+   "hint": "What would happen to a white-hot metal filament in oxygen?",
+   "explain": "Argon is a noble gas, so it is unreactive. The hot filament would burn away in air, but not in argon."
+  }
+ ]
+}

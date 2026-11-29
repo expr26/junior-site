@@ -139,6 +139,40 @@ def art_inheritance():
     return _svg(s + _sparkles((40, 60, 7, SUN), (200, 150, 6, P)), "A DNA double helix")
 
 
+def art_periodic():
+    cols = (P, P, TEAL, TEAL, TEAL, SUN, SUN, PINK)
+    s = ""
+    for r in range(4):
+        for c in range(8):
+            if r == 0 and 0 < c < 7:
+                continue
+            s += f'<rect x="{28 + c * 23}" y="{48 + r * 26}" width="20" height="22" rx="3" fill="{cols[c]}" stroke="{INK}" stroke-width="2"/>'
+    s += (f'<rect x="74" y="150" width="44" height="40" rx="5" fill="#fff" stroke="{INK}" stroke-width="3"/>'
+          f'<text x="96" y="178" text-anchor="middle" font-family="Fredoka,Trebuchet MS,sans-serif" font-weight="700" font-size="20" fill="{INK}">Na</text>'
+          f'<text x="80" y="162" font-size="9" font-weight="700" fill="{INK}">11</text>')
+    return _svg(s + _sparkles((206, 168, 6, P)), "A simple periodic table with coloured groups, and the sodium symbol Na")
+
+
+def art_reactivity():
+    tube = (f'<path d="M96 40 v100 a20 20 0 0 0 40 0 v-100" fill="#fff" stroke="{INK}" stroke-width="4"/>'
+            f'<path d="M100 96 v44 a16 16 0 0 0 32 0 v-44 Z" fill="#BEE6FF"/>'
+            f'<rect x="108" y="132" width="16" height="12" rx="2" fill="#9AA3B5" stroke="{INK}" stroke-width="2"/>')
+    bubbles = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" stroke="{BLUE}" stroke-width="2"/>' for x, y, r in ((112, 120, 4), (122, 108, 3), (114, 100, 3), (126, 124, 3)))
+    pop = f'<text x="150" y="44" font-family="Fredoka,Trebuchet MS,sans-serif" font-weight="700" font-size="18" fill="{ORANGE}">pop!</text>'
+    nail = f'<path d="M176 70 v100" stroke="#8A6D3B" stroke-width="7" stroke-linecap="round"/><path d="M168 70 h16" stroke="#8A6D3B" stroke-width="6" stroke-linecap="round"/>'
+    return _svg(tube + bubbles + pop + nail + _sparkles((50, 60, 7, SUN), (52, 160, 6, P)), "A metal fizzing in acid in a test tube, and an iron nail")
+
+
+def art_earth():
+    s = (f'<path d="M20 150 L84 70 L104 84 L124 70 L188 150 Z" fill="#B0805A" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
+         f'<path d="M84 70 q20 -40 40 0" fill="#E5484D" opacity=".85"/>'
+         f'<path d="M96 66 q-6 -20 4 -34 M112 64 q8 -18 0 -36" stroke="#9AA3B5" stroke-width="5" fill="none" stroke-linecap="round"/>'
+         f'<rect x="20" y="150" width="200" height="12" fill="#E9D7B0"/><rect x="20" y="162" width="200" height="12" fill="#C9A27A"/><rect x="20" y="174" width="200" height="10" fill="#9C7A5A"/>'
+         f'<circle cx="196" cy="56" r="18" fill="{SUN}"/>')
+    return _svg(s + _sparkles((40, 50, 6, P)), "A volcano above layers of sedimentary rock, with the Sun in the sky")
+
+
+ART.update({"periodic": art_periodic, "reactivity": art_reactivity, "earth": art_earth})
 ART.update({"respiration": art_respiration, "reproduction": art_reproduction, "inheritance": art_inheritance})
 ART.update({"chemistry": art_chemistry, "biology": art_biology, "atoms": art_atoms, "mixtures": art_mixtures, "acids": art_acids,
             "reactions": art_reactions, "cells": art_cells, "body": art_body, "digestion": art_digestion, "ecosystems": art_ecosystems})

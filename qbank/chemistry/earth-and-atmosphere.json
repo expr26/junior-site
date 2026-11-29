@@ -1,0 +1,316 @@
+{
+ "slug": "earth-and-atmosphere",
+ "title": "Earth and atmosphere",
+ "ks3": "Earth and atmosphere",
+ "art": "earth",
+ "intro": "Igneous, sedimentary and metamorphic rocks, the rock cycle, what air is made of, the carbon cycle and climate change.",
+ "description": "Free KS3 Chemistry questions with answers on the Earth and atmosphere: types of rock, weathering, the rock cycle, gases in the air, the carbon cycle, the greenhouse effect and climate change. For Year 7, 8 and 9.",
+ "subtopics": [
+  {
+   "slug": "rocks",
+   "title": "Types of rock"
+  },
+  {
+   "slug": "cycle",
+   "title": "Weathering and the rock cycle"
+  },
+  {
+   "slug": "atmosphere",
+   "title": "The air and the carbon cycle"
+  },
+  {
+   "slug": "climate",
+   "title": "Climate change and resources"
+  }
+ ],
+ "questions": [
+  {
+   "id": "eat-01",
+   "sub": "rocks",
+   "level": 1,
+   "type": "mc",
+   "q": "What type of rock forms when magma or lava cools and hardens?",
+   "options": [
+    "Igneous",
+    "Sedimentary",
+    "Metamorphic",
+    "Fossil rock"
+   ],
+   "answer": 0,
+   "hint": "The name comes from the Latin word for fire.",
+   "explain": "Igneous rock forms when molten rock (magma underground, lava at the surface) cools and becomes solid."
+  },
+  {
+   "id": "eat-02",
+   "sub": "rocks",
+   "level": 1,
+   "type": "mc",
+   "q": "Which type of rock is most likely to contain fossils?",
+   "options": [
+    "Sedimentary",
+    "Igneous",
+    "Metamorphic",
+    "None of them can"
+   ],
+   "answer": 0,
+   "hint": "Fossils form when dead plants and animals are buried in layers of mud and sand.",
+   "explain": "Sedimentary rock forms from layers of sediment, which can bury and preserve living things as fossils. Heat and melting destroy fossils."
+  },
+  {
+   "id": "eat-03",
+   "sub": "rocks",
+   "level": 2,
+   "type": "mc",
+   "q": "Granite has large crystals and basalt has small crystals. Why?",
+   "options": [
+    "Granite cooled slowly underground; basalt cooled quickly at the surface",
+    "Granite cooled quickly at the surface; basalt cooled slowly underground",
+    "Granite is a sedimentary rock",
+    "Basalt was squashed by heat and pressure"
+   ],
+   "answer": 0,
+   "hint": "Crystals need time to grow.",
+   "explain": "Slow cooling gives crystals time to grow large. Granite cooled slowly deep underground; basalt is lava that cooled quickly."
+  },
+  {
+   "id": "eat-04",
+   "sub": "rocks",
+   "level": 2,
+   "type": "mc",
+   "q": "Marble forms when limestone is changed by heat and pressure. What type of rock is marble?",
+   "options": [
+    "Metamorphic",
+    "Igneous",
+    "Sedimentary",
+    "Volcanic"
+   ],
+   "answer": 0,
+   "hint": "'Meta' means change.",
+   "explain": "Rocks changed by heat and pressure (without melting) are metamorphic. Marble is metamorphosed limestone."
+  },
+  {
+   "id": "eat-05",
+   "sub": "rocks",
+   "level": 2,
+   "type": "mc",
+   "q": "Which of these is a sedimentary rock?",
+   "options": [
+    "Limestone",
+    "Granite",
+    "Marble",
+    "Basalt"
+   ],
+   "answer": 0,
+   "hint": "It is often made from the shells of sea creatures.",
+   "explain": "Limestone is sedimentary. Granite and basalt are igneous, and marble is metamorphic."
+  },
+  {
+   "id": "eat-06",
+   "sub": "cycle",
+   "level": 1,
+   "type": "mc",
+   "q": "What is **weathering**?",
+   "options": [
+    "Rocks being broken down where they are",
+    "Rocks melting underground",
+    "Crystals growing in cooling magma",
+    "Rivers carrying rock pieces away"
+   ],
+   "answer": 0,
+   "hint": "Moving the pieces away has a different name.",
+   "explain": "Weathering breaks rocks down where they are, by physical, chemical or biological processes. Carrying the pieces away is transport (erosion)."
+  },
+  {
+   "id": "eat-07",
+   "sub": "cycle",
+   "level": 2,
+   "type": "mc",
+   "q": "How does freeze-thaw weathering break rocks?",
+   "options": [
+    "Water in cracks freezes and expands, making the cracks wider",
+    "Ice melts the rock",
+    "Plant roots dissolve the rock",
+    "Wind blows sand against the rock"
+   ],
+   "answer": 0,
+   "hint": "Water does something unusual when it freezes.",
+   "explain": "Water expands when it freezes. Ice in a crack pushes it wider; after many freezes and thaws, pieces break off."
+  },
+  {
+   "id": "eat-08",
+   "sub": "cycle",
+   "level": 2,
+   "type": "mc",
+   "q": "How do layers of sediment become sedimentary rock?",
+   "options": [
+    "They are buried, squashed (compacted) and cemented together",
+    "They melt and then cool",
+    "They are heated until new crystals grow",
+    "They evaporate"
+   ],
+   "answer": 0,
+   "hint": "New layers keep piling on top.",
+   "explain": "Layers of sediment are buried. The weight above compacts them, and dissolved minerals cement the grains together."
+  },
+  {
+   "id": "eat-09",
+   "sub": "cycle",
+   "level": 3,
+   "type": "mc",
+   "q": "In the rock cycle, what happens if a metamorphic rock is heated so much that it melts?",
+   "options": [
+    "It becomes magma, which can cool to form igneous rock",
+    "It becomes sedimentary rock",
+    "It turns into fossils",
+    "It leaves the rock cycle for ever"
+   ],
+   "answer": 0,
+   "hint": "Molten rock underground is called magma.",
+   "explain": "Melted rock becomes magma. When magma cools it forms igneous rock, and the cycle carries on."
+  },
+  {
+   "id": "eat-10",
+   "sub": "atmosphere",
+   "level": 1,
+   "type": "mc",
+   "q": "Which gas makes up most of the air (about 78%)?",
+   "options": [
+    "Nitrogen",
+    "Oxygen",
+    "Carbon dioxide",
+    "Argon"
+   ],
+   "answer": 0,
+   "hint": "It isn't the one we need to breathe in for respiration.",
+   "explain": "About 78% of dry air is nitrogen and about 21% is oxygen."
+  },
+  {
+   "id": "eat-11",
+   "sub": "atmosphere",
+   "level": 1,
+   "type": "mc",
+   "q": "About what percentage of the air is oxygen?",
+   "options": [
+    "21%",
+    "78%",
+    "1%",
+    "50%"
+   ],
+   "answer": 0,
+   "hint": "It's about one fifth.",
+   "explain": "About 21% of the air is oxygen."
+  },
+  {
+   "id": "eat-12",
+   "sub": "atmosphere",
+   "level": 2,
+   "type": "mc",
+   "q": "About how much of the air is carbon dioxide?",
+   "options": [
+    "About 0.04%",
+    "About 21%",
+    "About 78%",
+    "About 10%"
+   ],
+   "answer": 0,
+   "hint": "It is a very small amount, but it matters a lot.",
+   "explain": "Carbon dioxide is only about 0.04% of the air, but it is an important greenhouse gas."
+  },
+  {
+   "id": "eat-13",
+   "sub": "atmosphere",
+   "level": 2,
+   "type": "mc",
+   "q": "In the carbon cycle, which process takes carbon dioxide **out** of the air?",
+   "options": [
+    "Photosynthesis",
+    "Respiration",
+    "Burning (combustion)",
+    "Decay by microorganisms"
+   ],
+   "answer": 0,
+   "hint": "Plants use it to make glucose.",
+   "explain": "Photosynthesis removes carbon dioxide from the air. Respiration, combustion and decay all release it."
+  },
+  {
+   "id": "eat-14",
+   "sub": "atmosphere",
+   "level": 2,
+   "type": "mc",
+   "q": "Which of these **adds** carbon dioxide to the air?",
+   "options": [
+    "Burning fossil fuels",
+    "Photosynthesis",
+    "Trees growing",
+    "Carbon dioxide dissolving in the oceans"
+   ],
+   "answer": 0,
+   "hint": "Which one is a kind of combustion?",
+   "explain": "Burning fossil fuels releases carbon that was stored underground for millions of years as carbon dioxide."
+  },
+  {
+   "id": "eat-15",
+   "sub": "climate",
+   "level": 2,
+   "type": "mc",
+   "q": "What do greenhouse gases in the atmosphere do?",
+   "options": [
+    "Trap some heat from the Earth, keeping it warmer",
+    "Make holes in the ozone layer",
+    "Block all sunlight from reaching Earth",
+    "Make oxygen"
+   ],
+   "answer": 0,
+   "hint": "Without them the Earth would be much colder.",
+   "explain": "Greenhouse gases such as carbon dioxide and methane absorb some of the heat given off by the Earth, keeping it warmer. This is the greenhouse effect."
+  },
+  {
+   "id": "eat-16",
+   "sub": "climate",
+   "level": 3,
+   "type": "mc",
+   "q": "Why is the Earth's average temperature rising?",
+   "options": [
+    "Burning fossil fuels and cutting down forests have increased greenhouse gases",
+    "The Sun is moving closer to the Earth",
+    "The ozone layer is getting thicker",
+    "Volcanoes have stopped erupting"
+   ],
+   "answer": 0,
+   "hint": "What have humans added much more of to the air since the 1800s?",
+   "explain": "Burning fossil fuels and deforestation have raised the amount of carbon dioxide in the air, so more heat is trapped. This is causing global warming and climate change."
+  },
+  {
+   "id": "eat-17",
+   "sub": "climate",
+   "level": 2,
+   "type": "mc",
+   "q": "Why are fossil fuels called **non-renewable**?",
+   "options": [
+    "They take millions of years to form, so they will run out",
+    "They cannot be burned",
+    "They are made in factories",
+    "They are only found on the surface"
+   ],
+   "answer": 0,
+   "hint": "How long did coal take to form?",
+   "explain": "Coal, oil and gas formed from ancient living things over millions of years. We use them far faster than they form."
+  },
+  {
+   "id": "eat-18",
+   "sub": "climate",
+   "level": 3,
+   "type": "mc",
+   "q": "Which of these helps to reduce the carbon dioxide in the atmosphere?",
+   "options": [
+    "Planting trees and using renewable energy",
+    "Burning more coal",
+    "Cutting down rainforests",
+    "Driving more instead of walking"
+   ],
+   "answer": 0,
+   "hint": "Which choice removes carbon dioxide or avoids making it?",
+   "explain": "Trees take in carbon dioxide for photosynthesis, and renewable energy such as wind and solar doesn't burn fossil fuels."
+  }
+ ]
+}

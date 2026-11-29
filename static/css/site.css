@@ -1192,3 +1192,49 @@ html[data-proj="on"] .proj-btn{position:fixed;top:12px;right:12px;z-index:50;dis
 .potw-unit{font-weight:700;font-size:18px}
 .potw-hint,.potw-sol{margin-top:12px;padding:14px 18px}
 .potw-hint summary,.potw-sol summary{cursor:pointer}
+
+/* maths tools (/tools/) */
+.tool{padding:16px}
+.tl-svg{display:block;width:100%;height:auto;touch-action:none;user-select:none;-webkit-user-select:none}
+.tl-pro{fill:var(--fun-bg);stroke:var(--fun);stroke-width:2}
+.tl-tick{stroke:var(--ink);stroke-width:1}
+.tl-base{stroke:var(--ink);stroke-width:2}
+.tl-num{font:600 13px var(--sans);fill:var(--ink);text-anchor:middle}.tl-num.in{font-size:10px;fill:var(--muted)}
+.tl-arm{stroke:var(--fun);stroke-width:4;stroke-linecap:round}
+.tl-knob{fill:var(--fun);cursor:grab;stroke:#fff;stroke-width:3}
+.tl-centre{fill:var(--ink)}
+.tl-arc{fill:none;stroke:var(--pink);stroke-width:4}
+.tl-target{stroke:#FF8A3D;stroke-width:4;stroke-linecap:round}
+.tl-range{display:flex;gap:10px;align-items:center;font-weight:600;margin:10px 0}.tl-range input{flex:1}
+.tl-out{background:var(--bg-alt);border-radius:12px;padding:12px 14px;margin:12px 0}
+.tl-big{font-size:22px}
+.tl-how{color:var(--muted)}
+.tl-form{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.tl-form input{max-width:110px}
+.tl-deg{font-weight:700;font-size:20px}
+.tl-prac{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.tl-presets{display:flex;flex-wrap:wrap;gap:8px}
+.btn.sm{min-height:40px;padding:0 14px;font-size:15px}
+.btn.ghost.on{background:var(--fun);color:#fff}
+.tl-rowlab{font:700 12px var(--sans);fill:var(--muted)}
+.tl-piece{cursor:pointer}.tl-piece rect{fill:var(--card);stroke:var(--fun);stroke-width:1.5}
+.tl-piece.on rect{fill:var(--gold-lt)}.tl-piece.eq rect{fill:var(--sci-bg)}
+.tl-piece:focus{outline:none}.tl-piece:focus rect{stroke-width:3}
+.tl-plab{font:600 11px var(--sans);fill:var(--ink);text-anchor:middle;pointer-events:none}
+.tl-eqline{stroke:var(--bad);stroke-width:2;stroke-dasharray:5 4}
+.tl-line{cursor:pointer}
+.tl-pt{fill:var(--fun);stroke:#fff;stroke-width:2}.tl-pt.p1{fill:var(--pink)}
+.tl-ptlab{font:700 14px var(--sans);fill:var(--ink);text-anchor:middle}
+.tl-jump{fill:none;stroke:var(--sci);stroke-width:3;stroke-dasharray:6 4}
+.tl-gridwrap{overflow-x:auto}
+.tl-grid{border-collapse:collapse;width:100%;font-size:13px;text-align:center;font-variant-numeric:tabular-nums}
+.tl-grid th,.tl-grid td{border:1px solid var(--line);padding:5px 0}
+@media (min-width:640px){.tl-grid{font-size:16px}.tl-grid th,.tl-grid td{padding:8px 2px}}
+.tl-line .tl-num{font-size:15px}
+.tl-grid th{background:var(--fun-bg);color:var(--fun)}
+.tl-grid td{cursor:pointer}
+.tl-grid td.lit{background:var(--gold-bg)}.tl-grid td.pick{background:var(--gold-lt);font-weight:700}
+.tl-grid.squares td.sq{outline:2px solid var(--sci);outline-offset:-3px}
+.tl-grid.hide td span{visibility:hidden}.tl-grid.hide td.shown span{visibility:visible}
+.tl-convrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.form .tl-convrow input{max-width:140px}.form .tl-convrow select{flex:1 1 160px;width:auto}
+.tl-to{font-weight:700}

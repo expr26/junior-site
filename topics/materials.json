@@ -1,0 +1,344 @@
+{
+ "slug": "materials",
+ "subject": "science",
+ "stage": "ks2",
+ "icon": "🧪",
+ "card": "Properties of materials, dissolving, separating mixtures and reversible changes.",
+ "title": "Materials and their properties",
+ "level": "KS2 · Year 5",
+ "description": "Free KS2 Science on materials for ages 9 to 11: properties of materials, dissolving, separating mixtures by sieving, filtering and evaporating, and reversible and irreversible changes. Pictures, hints and worked answers.",
+ "intro": "Why are windows made of glass and saucepans made of metal? Learn about properties of materials, how to separate mixtures and which changes can be undone.",
+ "units": [
+  {
+   "slug": "properties",
+   "title": "Properties of materials",
+   "blurb": "Hard, flexible, transparent, magnetic...",
+   "learn": [
+    {
+     "h": "Properties",
+     "p": "A **property** describes what a material is like: hard or soft, flexible or rigid, transparent or opaque, waterproof, magnetic, a conductor of heat or electricity.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🪟",
+        "transparent"
+       ],
+       [
+        "🧽",
+        "absorbent"
+       ],
+       [
+        "🧲",
+        "magnetic"
+       ],
+       [
+        "🧥",
+        "waterproof"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Choosing a material",
+     "p": "We choose materials for their properties. Windows: **transparent** glass. Saucepans: metal, a good **conductor** of heat, with a plastic or wooden handle, a **thermal insulator**."
+    },
+    {
+     "h": "Magnets",
+     "p": "Only some metals are **magnetic**: iron, nickel, cobalt and steel (which has iron in it). Aluminium, copper and gold are not magnetic."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Why are windows made of glass?",
+     "options": [
+      "Glass is transparent",
+      "Glass is magnetic",
+      "Glass is flexible",
+      "Glass is absorbent"
+     ],
+     "answer": 0,
+     "hint": "What do you need to do through a window?",
+     "explain": "Transparent glass lets light through, so we can see out."
+    },
+    {
+     "type": "mc",
+     "q": "Why do saucepans often have plastic or wooden handles?",
+     "options": [
+      "They are thermal insulators, so the handle stays cool",
+      "They conduct heat well",
+      "They are magnetic",
+      "They are transparent"
+     ],
+     "answer": 0,
+     "hint": "You don't want to burn your hand.",
+     "explain": "Plastic and wood don't let heat through easily, so the handle stays cool."
+    },
+    {
+     "type": "mc",
+     "q": "Which metal is magnetic?",
+     "options": [
+      "Iron",
+      "Aluminium",
+      "Copper",
+      "Gold"
+     ],
+     "answer": 0,
+     "hint": "Steel contains it.",
+     "explain": "Iron is magnetic. Aluminium, copper and gold are not."
+    },
+    {
+     "type": "mc",
+     "q": "Which material would be best for a raincoat?",
+     "options": [
+      "Waterproof plastic",
+      "Paper",
+      "Cotton wool",
+      "Sponge"
+     ],
+     "answer": 0,
+     "hint": "It must keep the rain out.",
+     "explain": "A raincoat needs a waterproof material that does not let water through."
+    },
+    {
+     "type": "mc",
+     "q": "A material that soaks up water is...",
+     "options": [
+      "Absorbent",
+      "Transparent",
+      "Magnetic",
+      "Rigid"
+     ],
+     "answer": 0,
+     "hint": "Think of a sponge or a paper towel.",
+     "explain": "Absorbent materials, like sponges and towels, soak up liquid."
+    }
+   ]
+  },
+  {
+   "slug": "dissolving-and-separating",
+   "title": "Dissolving and separating",
+   "blurb": "Solutions and how to get things back out.",
+   "learn": [
+    {
+     "h": "Dissolving",
+     "p": "When sugar or salt is stirred into water, it **dissolves**: it breaks into pieces too tiny to see and makes a **solution**. Sand does not dissolve: it is **insoluble**.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🧂",
+        "salt: dissolves"
+       ],
+       [
+        "🏖️",
+        "sand: insoluble"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Separating mixtures",
+     "p": "**Sieving** separates big bits from small (rice from flour). **Filtering** separates an insoluble solid from a liquid (sand from water). **Evaporating** gets a dissolved solid back (salt from salty water). A **magnet** separates iron filings."
+    },
+    {
+     "h": "Faster dissolving",
+     "p": "Sugar dissolves faster in **warmer** water, if you **stir** it, and if the pieces are **smaller** (caster sugar is faster than sugar cubes)."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Which of these dissolves in water?",
+     "options": [
+      "Salt",
+      "Sand",
+      "Pebbles",
+      "Plastic beads"
+     ],
+     "answer": 0,
+     "hint": "Which one disappears when you stir it?",
+     "explain": "Salt dissolves to make a salty solution. The others are insoluble."
+    },
+    {
+     "type": "mc",
+     "q": "How would you separate sand from water?",
+     "options": [
+      "Filter it through filter paper",
+      "Use a magnet",
+      "Dissolve it",
+      "Freeze it"
+     ],
+     "answer": 0,
+     "hint": "The water can go through tiny holes but the sand can't.",
+     "explain": "Filtering lets the water through and traps the sand."
+    },
+    {
+     "type": "mc",
+     "q": "How could you get salt back from salty water?",
+     "options": [
+      "Let the water evaporate",
+      "Filter it",
+      "Use a sieve",
+      "Use a magnet"
+     ],
+     "answer": 0,
+     "hint": "Dissolved salt goes straight through filter paper.",
+     "explain": "When the water evaporates, the salt is left behind as crystals."
+    },
+    {
+     "type": "mc",
+     "q": "How would you separate iron filings from sand?",
+     "options": [
+      "Use a magnet",
+      "Add water and filter",
+      "Use a sieve with big holes",
+      "Evaporate it"
+     ],
+     "answer": 0,
+     "hint": "Only one of them is magnetic.",
+     "explain": "Iron is magnetic, so a magnet pulls the filings out of the sand."
+    },
+    {
+     "type": "mc",
+     "q": "How could you make sugar dissolve faster?",
+     "options": [
+      "Use warm water and stir",
+      "Use ice-cold water",
+      "Use bigger sugar lumps",
+      "Don't touch it"
+     ],
+     "answer": 0,
+     "hint": "Heat and movement speed it up.",
+     "explain": "Warmer water and stirring both make sugar dissolve faster."
+    }
+   ]
+  },
+  {
+   "slug": "changes",
+   "title": "Reversible and irreversible changes",
+   "blurb": "Which changes can be undone?",
+   "learn": [
+    {
+     "h": "Reversible changes",
+     "p": "A **reversible** change can be undone. Melting, freezing, dissolving and evaporating are reversible: melted chocolate can set again, and ice can melt and refreeze.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🍫",
+        "melting"
+       ],
+       [
+        "🧊",
+        "freezing"
+       ],
+       [
+        "🧂",
+        "dissolving"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Irreversible changes",
+     "p": "An **irreversible** change makes a **new material** and can't be undone: burning wood, baking a cake, cooking an egg, rusting, and mixing vinegar with bicarbonate of soda (it fizzes and makes a gas).",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🔥",
+        "burning"
+       ],
+       [
+        "🎂",
+        "baking"
+       ],
+       [
+        "🍳",
+        "cooking an egg"
+       ],
+       [
+        "🟤",
+        "rusting"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Spotting a new material",
+     "p": "Signs of an irreversible change: bubbles of gas, a colour change, light or heat given out, or a smell."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Which of these is a reversible change?",
+     "options": [
+      "Melting chocolate",
+      "Baking a cake",
+      "Burning paper",
+      "Frying an egg"
+     ],
+     "answer": 0,
+     "hint": "Which one can you undo by cooling?",
+     "explain": "Melted chocolate sets again when it cools, so it's reversible."
+    },
+    {
+     "type": "mc",
+     "q": "Which of these is an irreversible change?",
+     "options": [
+      "Burning wood",
+      "Freezing water",
+      "Dissolving sugar",
+      "Melting butter"
+     ],
+     "answer": 0,
+     "hint": "Can you turn ash back into wood?",
+     "explain": "Burning makes new materials (ash, smoke and gases), so it can't be undone."
+    },
+    {
+     "type": "mc",
+     "q": "Vinegar and bicarbonate of soda fizz when mixed. Why is this an irreversible change?",
+     "options": [
+      "A new material, a gas, is made",
+      "It gets colder",
+      "It can be undone by stirring",
+      "Nothing new is made"
+     ],
+     "answer": 0,
+     "hint": "Where do the bubbles come from?",
+     "explain": "The fizzing is a new gas (carbon dioxide) being made, so it's a chemical, irreversible change."
+    },
+    {
+     "type": "mc",
+     "q": "An iron bike left out in the rain goes rusty. What kind of change is this?",
+     "options": [
+      "Irreversible",
+      "Reversible",
+      "Dissolving",
+      "Melting"
+     ],
+     "answer": 0,
+     "hint": "Rust is a new orange-brown material.",
+     "explain": "Rusting makes a new material, so it's irreversible."
+    },
+    {
+     "type": "mc",
+     "q": "Salt is dissolved in water. Is this reversible?",
+     "options": [
+      "Yes, evaporating the water gets the salt back",
+      "No, the salt is gone for ever",
+      "Only if you add sugar",
+      "Only with a magnet"
+     ],
+     "answer": 0,
+     "hint": "Think about how sea salt is made.",
+     "explain": "Dissolving is reversible: evaporate the water and the salt is left."
+    }
+   ]
+  }
+ ],
+ "seo_title": "KS2 materials: properties, dissolving, separating and reversible changes"
+}

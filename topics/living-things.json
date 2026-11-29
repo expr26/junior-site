@@ -1,0 +1,372 @@
+{
+ "slug": "living-things",
+ "subject": "science",
+ "stage": "ks2",
+ "icon": "🐞",
+ "card": "Grouping living things, classification keys, habitats and life cycles.",
+ "title": "Living things and habitats",
+ "level": "KS2 · Years 4 to 6",
+ "description": "Free KS2 Science on living things for ages 8 to 11: vertebrates and invertebrates, classification keys, habitats, and the life cycles of mammals, birds, amphibians and insects. Pictures, hints and worked answers.",
+ "intro": "There are millions of kinds of living things. Learn how scientists sort them into groups, and how different animals grow up.",
+ "units": [
+  {
+   "slug": "grouping-living-things",
+   "title": "Grouping living things",
+   "blurb": "Vertebrates, invertebrates, plants and more.",
+   "learn": [
+    {
+     "h": "Two big animal groups",
+     "p": "**Vertebrates** have a backbone: fish, amphibians, reptiles, birds and mammals. **Invertebrates** have no backbone: insects, spiders, worms, snails, jellyfish.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🐟",
+        "fish"
+       ],
+       [
+        "🐸",
+        "amphibian"
+       ],
+       [
+        "🦎",
+        "reptile"
+       ],
+       [
+        "🐦",
+        "bird"
+       ],
+       [
+        "🐘",
+        "mammal"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Five vertebrate groups",
+     "p": "**Mammals** have hair or fur and feed their babies milk. **Birds** have feathers and lay hard-shelled eggs. **Reptiles** have dry scales. **Amphibians** have moist skin and live in water and on land. **Fish** have gills and fins."
+    },
+    {
+     "h": "Insects",
+     "p": "**Insects** are invertebrates with **six legs** and three body parts. Spiders are not insects: they have **eight legs**."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Which animal is a vertebrate?",
+     "options": [
+      "A frog",
+      "A worm",
+      "A snail",
+      "A jellyfish"
+     ],
+     "answer": 0,
+     "hint": "Which one has a backbone?",
+     "explain": "A frog is an amphibian, so it has a backbone. The others are invertebrates."
+    },
+    {
+     "type": "mc",
+     "q": "Which group feeds its babies milk?",
+     "options": [
+      "Mammals",
+      "Birds",
+      "Reptiles",
+      "Fish"
+     ],
+     "answer": 0,
+     "hint": "Think of cows, cats and people.",
+     "explain": "Mammals feed their young on milk."
+    },
+    {
+     "type": "mc",
+     "q": "How many legs does an insect have?",
+     "options": [
+      "6",
+      "8",
+      "4",
+      "10"
+     ],
+     "answer": 0,
+     "hint": "Ants, bees and beetles all have the same number.",
+     "explain": "All adult insects have six legs."
+    },
+    {
+     "type": "mc",
+     "q": "Why is a spider not an insect?",
+     "options": [
+      "It has 8 legs",
+      "It can't fly",
+      "It is too small",
+      "It eats other animals"
+     ],
+     "answer": 0,
+     "hint": "Count its legs.",
+     "explain": "Spiders have eight legs and two body parts, so they are arachnids, not insects."
+    },
+    {
+     "type": "mc",
+     "q": "A whale lives in the sea. Which group is it in?",
+     "options": [
+      "Mammals",
+      "Fish",
+      "Amphibians",
+      "Reptiles"
+     ],
+     "answer": 0,
+     "hint": "Whales breathe air and feed their calves milk.",
+     "explain": "Whales breathe air with lungs and feed their young milk, so they are mammals, not fish."
+    }
+   ]
+  },
+  {
+   "slug": "classification-keys",
+   "title": "Classification keys",
+   "blurb": "Yes or no questions that name a living thing.",
+   "learn": [
+    {
+     "h": "What is a key?",
+     "p": "A **classification key** asks yes or no questions, one after another, until you reach the name of a living thing.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "❓",
+        "question"
+       ],
+       [
+        "✅",
+        "yes"
+       ],
+       [
+        "❌",
+        "no"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Good questions",
+     "p": "Good questions are about things you can **see** and that are either true or not: 'Does it have legs?', 'Does it have more than 6 legs?'. 'Is it pretty?' is a bad question, because people disagree."
+    },
+    {
+     "h": "Using a key",
+     "p": "Start at the top and follow your answers. Example: Has it got legs? No → Does it have a shell? Yes → **snail**. No → **worm**."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Which is the best question for a classification key?",
+     "options": [
+      "Does it have wings?",
+      "Is it cute?",
+      "Do you like it?",
+      "Is it a good animal?"
+     ],
+     "answer": 0,
+     "hint": "A good question has a clear yes or no answer everyone agrees on.",
+     "explain": "'Does it have wings?' can be checked by looking, so everyone gets the same answer."
+    },
+    {
+     "type": "mc",
+     "q": "Key: Has it got legs? No → Does it have a shell? Yes → snail; No → worm. An animal has no legs and no shell. What is it?",
+     "options": [
+      "A worm",
+      "A snail",
+      "A spider",
+      "A beetle"
+     ],
+     "answer": 0,
+     "hint": "Follow the 'no' answers.",
+     "explain": "No legs, then no shell, leads to worm."
+    },
+    {
+     "type": "mc",
+     "q": "Key: Does it have 8 legs? Yes → spider. No → Does it have wings? Yes → butterfly; No → ant. An animal has 6 legs and wings. What is it?",
+     "options": [
+      "A butterfly",
+      "A spider",
+      "An ant",
+      "A worm"
+     ],
+     "answer": 0,
+     "hint": "6 legs is not 8, so go to the second question.",
+     "explain": "It does not have 8 legs, and it does have wings, so it is the butterfly."
+    },
+    {
+     "type": "mc",
+     "q": "Why do scientists use classification keys?",
+     "options": [
+      "To identify and sort living things",
+      "To make animals grow",
+      "To count stars",
+      "To measure temperature"
+     ],
+     "answer": 0,
+     "hint": "Key comes from 'unlock the name'.",
+     "explain": "Keys help us identify a living thing and group it with similar ones."
+    },
+    {
+     "type": "mc",
+     "q": "Who came up with the way scientists still name living things, like Homo sapiens?",
+     "options": [
+      "Carl Linnaeus",
+      "Isaac Newton",
+      "Mary Anning",
+      "Albert Einstein"
+     ],
+     "answer": 0,
+     "hint": "He was a Swedish scientist in the 1700s.",
+     "explain": "Carl Linnaeus gave each living thing a two-part Latin name, such as Homo sapiens for humans."
+    }
+   ]
+  },
+  {
+   "slug": "life-cycles",
+   "title": "Life cycles",
+   "blurb": "How mammals, birds, amphibians and insects grow.",
+   "learn": [
+    {
+     "h": "Mammals and birds",
+     "p": "Most mammals grow inside their mother and are born alive, then grow into adults. Birds hatch from eggs.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🥚",
+        "egg"
+       ],
+       [
+        "🐣",
+        "chick"
+       ],
+       [
+        "🐔",
+        "adult"
+       ]
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "h": "Amphibians",
+     "p": "Frogs have a **metamorphosis** (a big change): egg (frogspawn) → tadpole → froglet → adult frog.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🫧",
+        "frogspawn"
+       ],
+       [
+        "🐟",
+        "tadpole"
+       ],
+       [
+        "🐸",
+        "frog"
+       ]
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "h": "Insects",
+     "p": "Many insects have a **complete metamorphosis**: egg → larva (caterpillar) → pupa (chrysalis) → adult (butterfly).",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🥚",
+        "egg"
+       ],
+       [
+        "🐛",
+        "larva"
+       ],
+       [
+        "🫘",
+        "pupa"
+       ],
+       [
+        "🦋",
+        "adult"
+       ]
+      ],
+      "arrows": true
+     }
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What is the right order for a frog's life cycle?",
+     "options": [
+      "frogspawn → tadpole → froglet → frog",
+      "tadpole → frogspawn → frog → froglet",
+      "frog → tadpole → frogspawn → froglet",
+      "froglet → frogspawn → tadpole → frog"
+     ],
+     "answer": 0,
+     "hint": "It starts as an egg in a jelly.",
+     "explain": "Frogspawn hatches into tadpoles, which grow legs to become froglets, then adult frogs."
+    },
+    {
+     "type": "mc",
+     "q": "What is a caterpillar?",
+     "options": [
+      "The larva of a butterfly or moth",
+      "A kind of worm",
+      "A baby snake",
+      "An adult insect"
+     ],
+     "answer": 0,
+     "hint": "It's the second stage of the butterfly's life cycle.",
+     "explain": "A caterpillar is the larva stage. It later forms a pupa and turns into a butterfly."
+    },
+    {
+     "type": "mc",
+     "q": "What is the stage between a caterpillar and a butterfly called?",
+     "options": [
+      "Pupa (chrysalis)",
+      "Tadpole",
+      "Egg",
+      "Seedling"
+     ],
+     "answer": 0,
+     "hint": "The caterpillar wraps itself up.",
+     "explain": "Inside the pupa (chrysalis) the caterpillar's body is rebuilt into a butterfly."
+    },
+    {
+     "type": "mc",
+     "q": "What does metamorphosis mean?",
+     "options": [
+      "A big change in body shape while growing up",
+      "Laying eggs",
+      "Eating plants",
+      "Sleeping in winter"
+     ],
+     "answer": 0,
+     "hint": "Think of a tadpole turning into a frog.",
+     "explain": "Metamorphosis is a big change in body form, like tadpole to frog or caterpillar to butterfly."
+    },
+    {
+     "type": "mc",
+     "q": "Which animal is born alive rather than hatching from an egg?",
+     "options": [
+      "A dog",
+      "A chicken",
+      "A frog",
+      "A butterfly"
+     ],
+     "answer": 0,
+     "hint": "Most mammals are born alive.",
+     "explain": "Dogs are mammals: puppies grow inside their mother and are born alive."
+    }
+   ]
+  }
+ ],
+ "seo_title": "KS2 living things and habitats: classification keys and life cycles"
+}

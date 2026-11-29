@@ -1,0 +1,320 @@
+{
+ "slug": "evolution-and-inheritance",
+ "subject": "science",
+ "stage": "ks2",
+ "icon": "🦒",
+ "card": "Inheritance, adaptation, fossils as evidence and Charles Darwin.",
+ "title": "Evolution and inheritance",
+ "level": "KS2 · Year 6",
+ "description": "Free KS2 Science on evolution and inheritance for Year 6 (ages 10 to 11): how offspring inherit features, adaptation to habitats, fossils as evidence, natural selection and Charles Darwin. Pictures, hints and worked answers.",
+ "intro": "Why do you look a bit like your parents, but not exactly? How did giraffes get such long necks? Find out how living things change over very long times.",
+ "units": [
+  {
+   "slug": "inheritance",
+   "title": "Inheritance",
+   "blurb": "Offspring are like their parents, but not identical.",
+   "learn": [
+    {
+     "h": "Inherited features",
+     "p": "Living things pass features to their **offspring** (young). This is **inheritance**: puppies look like dogs, and you may have your mum's eyes or your dad's hair colour."
+    },
+    {
+     "h": "Variation",
+     "p": "Offspring are similar to their parents but **not identical**. Differences between living things of the same kind are called **variation**. Even brothers and sisters vary (unless they are identical twins).",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🐕",
+        "parent"
+       ],
+       [
+        "🐶",
+        "puppy"
+       ],
+       [
+        "🐶",
+        "puppy"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Not everything is inherited",
+     "p": "Some features come from how you live, not from your parents: a scar, a hairstyle, being able to ride a bike, or speaking French."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What is inheritance?",
+     "options": [
+      "Passing features from parents to their offspring",
+      "Growing taller each year",
+      "Learning to read",
+      "Moving to a new habitat"
+     ],
+     "answer": 0,
+     "hint": "It's about parents and children.",
+     "explain": "Inheritance is when offspring get features from their parents."
+    },
+    {
+     "type": "mc",
+     "q": "Which of these features is inherited?",
+     "options": [
+      "Natural eye colour",
+      "A scar on your knee",
+      "Being able to swim",
+      "Dyed hair"
+     ],
+     "answer": 0,
+     "hint": "Which one were you born with?",
+     "explain": "Eye colour is passed on from parents. The others come from what happens to you or what you learn."
+    },
+    {
+     "type": "mc",
+     "q": "What is variation?",
+     "options": [
+      "The differences between living things of the same kind",
+      "Changing your clothes",
+      "A type of rock",
+      "An animal moving house"
+     ],
+     "answer": 0,
+     "hint": "No two people are exactly alike.",
+     "explain": "Variation means the differences between individuals of the same kind."
+    },
+    {
+     "type": "mc",
+     "q": "Two black dogs have puppies. What are the puppies most likely to be like?",
+     "options": [
+      "Similar to their parents but not identical",
+      "Exactly the same as one parent",
+      "Cats",
+      "Completely different from their parents"
+     ],
+     "answer": 0,
+     "hint": "Think of brothers and sisters.",
+     "explain": "Offspring inherit features from both parents, so they're similar but vary a little."
+    },
+    {
+     "type": "mc",
+     "q": "Which feature is NOT inherited?",
+     "options": [
+      "Speaking French",
+      "Blood group",
+      "Natural hair colour",
+      "Freckles"
+     ],
+     "answer": 0,
+     "hint": "Which one did you have to learn?",
+     "explain": "Languages are learned, not inherited."
+    }
+   ]
+  },
+  {
+   "slug": "adaptation",
+   "title": "Adaptation",
+   "blurb": "How living things suit their habitats.",
+   "learn": [
+    {
+     "h": "Adaptations",
+     "p": "An **adaptation** is a feature that helps a living thing survive in its **habitat**. Polar bears have thick fur and fat to keep warm, and white fur for camouflage on snow.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🐻‍❄️",
+        "thick fur"
+       ],
+       [
+        "🐪",
+        "stores fat"
+       ],
+       [
+        "🌵",
+        "stores water"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Deserts and water",
+     "p": "Camels can go days without drinking and have wide feet for sand. Cacti store water in their stems and have spines instead of leaves to lose less water. Fish have gills to take oxygen from water."
+    },
+    {
+     "h": "Beaks and teeth",
+     "p": "Birds' beaks suit their food: a hooked beak tears meat, a long thin beak reaches nectar, a strong short beak cracks seeds."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "How is a polar bear adapted to the Arctic?",
+     "options": [
+      "Thick fur and a layer of fat keep it warm",
+      "Big ears to lose heat",
+      "Gills to breathe underwater",
+      "Spines to lose less water"
+     ],
+     "answer": 0,
+     "hint": "The Arctic is freezing.",
+     "explain": "Thick fur and fat stop the polar bear losing heat."
+    },
+    {
+     "type": "mc",
+     "q": "Why do cacti have spines instead of big leaves?",
+     "options": [
+      "To lose less water",
+      "To soak up rain",
+      "To attract bees",
+      "To make food faster"
+     ],
+     "answer": 0,
+     "hint": "Deserts are very dry.",
+     "explain": "Spines lose much less water than big leaves, and they also stop animals eating the cactus."
+    },
+    {
+     "type": "mc",
+     "q": "What is an adaptation?",
+     "options": [
+      "A feature that helps a living thing survive in its habitat",
+      "A type of food chain",
+      "Moving to a new house",
+      "A kind of rock"
+     ],
+     "answer": 0,
+     "hint": "Think about the polar bear's fur.",
+     "explain": "Adaptations are features that suit a living thing to where it lives."
+    },
+    {
+     "type": "mc",
+     "q": "A bird has a strong, short, thick beak. What does it probably eat?",
+     "options": [
+      "Seeds and nuts",
+      "Nectar from flowers",
+      "Fish from deep water",
+      "Nothing"
+     ],
+     "answer": 0,
+     "hint": "What needs cracking?",
+     "explain": "A strong, short beak is good for cracking hard seeds and nuts."
+    },
+    {
+     "type": "mc",
+     "q": "Why are many Arctic animals white in winter?",
+     "options": [
+      "Camouflage against the snow",
+      "White fur is lighter to carry",
+      "To keep cool",
+      "To look tidy"
+     ],
+     "answer": 0,
+     "hint": "It helps them hide.",
+     "explain": "White fur or feathers help them hide from predators or prey against the snow."
+    }
+   ]
+  },
+  {
+   "slug": "evolution",
+   "title": "Evolution",
+   "blurb": "Change over millions of years, and Charles Darwin.",
+   "learn": [
+    {
+     "h": "Evolution",
+     "p": "**Evolution** is the slow change of living things over many generations, over millions of years. **Fossils** are evidence: they show living things from long ago that are different from today's.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🦖",
+        "dinosaurs"
+       ],
+       [
+        "🦅",
+        "birds today"
+       ]
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "h": "Natural selection",
+     "p": "Living things vary. Those with features that suit their habitat are more likely to survive and have offspring, and pass those features on. Over a very long time this changes the species. This is **natural selection**."
+    },
+    {
+     "h": "Charles Darwin",
+     "p": "**Charles Darwin** (1809 to 1882) studied finches and other animals on the **Galápagos Islands**. He explained natural selection in his book *On the Origin of Species* (1859). **Alfred Russel Wallace** had the same idea at the same time."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What is evolution?",
+     "options": [
+      "The slow change of living things over many generations",
+      "How a caterpillar becomes a butterfly",
+      "Growing up from a baby",
+      "Changing your mind"
+     ],
+     "answer": 0,
+     "hint": "It happens over millions of years.",
+     "explain": "Evolution is gradual change in living things over very many generations."
+    },
+    {
+     "type": "mc",
+     "q": "Which scientist is famous for explaining evolution by natural selection?",
+     "options": [
+      "Charles Darwin",
+      "Isaac Newton",
+      "Mary Anning",
+      "Thomas Edison"
+     ],
+     "answer": 0,
+     "hint": "He visited the Galápagos Islands.",
+     "explain": "Charles Darwin explained natural selection in 1859."
+    },
+    {
+     "type": "mc",
+     "q": "Where did Darwin study finches with different beaks?",
+     "options": [
+      "The Galápagos Islands",
+      "The North Pole",
+      "The Moon",
+      "London Zoo"
+     ],
+     "answer": 0,
+     "hint": "They are islands in the Pacific Ocean.",
+     "explain": "Darwin's observations on the Galápagos Islands helped him develop his ideas."
+    },
+    {
+     "type": "mc",
+     "q": "How do fossils give evidence for evolution?",
+     "options": [
+      "They show living things from long ago that were different from today's",
+      "They prove dinosaurs are still alive",
+      "They show the future",
+      "They show the weather long ago only"
+     ],
+     "answer": 0,
+     "hint": "Compare old fossils with animals alive now.",
+     "explain": "Fossils show that living things long ago were different, and how they changed over time."
+    },
+    {
+     "type": "mc",
+     "q": "In natural selection, which animals are most likely to survive and have young?",
+     "options": [
+      "Those with features that suit their habitat best",
+      "The biggest ones, always",
+      "The ones that are born first",
+      "Any of them, it's all luck"
+     ],
+     "answer": 0,
+     "hint": "Think of a well-camouflaged moth.",
+     "explain": "Animals with helpful features survive more often and pass those features on."
+    }
+   ]
+  }
+ ],
+ "seo_title": "KS2 evolution and inheritance: adaptation, fossils and Darwin (Year 6 science)"
+}

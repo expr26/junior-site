@@ -45,6 +45,8 @@
     { id: 'topic-shapes', icon: '🔷', name: 'Shape spotter', desc: 'Finish every Shapes unit.' },
     { id: 'topic-missions', icon: '🚀', name: 'Mission complete', desc: 'Finish every Real-life maths mission.' },
     { id: 'level-check', icon: '🧭', name: 'Know where I am', desc: 'Finish a level check, like Ready for Year 7?' },
+    { id: 'mtc', icon: '🧮', name: 'Tables checker', desc: 'Finish a Year 4 times tables check practice.' },
+    { id: 'mtc-25', icon: '💯', name: '25 out of 25', desc: 'Get all 25 right in a times tables check practice.' },
     { id: 'tt-map', icon: '🗺️', name: 'Times table map', desc: 'Colour in the whole times table map in the Times Table Trainer.' },
     { id: 'welcome-back', icon: '👋', name: 'Welcome back', desc: 'Come back after a few days away.' }
   ];

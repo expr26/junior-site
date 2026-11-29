@@ -169,6 +169,7 @@ def main():
     import worksheets   # /worksheets/, the worksheet maker
     import printables   # /printables/, times tables sheets and KS2 worksheets
     import whatis       # /what-is/, explainer pages for big ideas
+    import mtc          # /times-tables-check/, Year 4 multiplication tables check practice
     import sheets       # hand-written printable sheets from sheets/ (seasonal maths, SATs-style papers...)
     try:
         jobs += topics.pages()
@@ -185,6 +186,7 @@ def main():
         jobs += printables.pages()
         jobs += whatis.pages()
         jobs += sheets.pages()
+        jobs += mtc.pages()
         (DIST / "static" / "topics.json").write_text(json.dumps(topics.index()), encoding="utf-8")
         (DIST / "static" / "diag.json").write_text(json.dumps(diag.index()), encoding="utf-8")
     except topics.ContentError as e:

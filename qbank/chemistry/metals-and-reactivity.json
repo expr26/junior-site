@@ -1,0 +1,295 @@
+{
+ "slug": "metals-and-reactivity",
+ "title": "Metals and reactivity",
+ "ks3": "Chemical reactions: reactivity series, displacement and extracting metals",
+ "art": "reactivity",
+ "intro": "Why does potassium fizz in water while gold stays shiny for ever? Learn the reactivity series, metals with acids, displacement reactions and how metals are extracted.",
+ "description": "Free KS3 Chemistry questions with answers on metals and reactivity: the reactivity series, metals with acids and oxygen, the hydrogen test, displacement reactions, ores, extraction with carbon and recycling. For Year 7, 8 and 9.",
+ "subtopics": [
+  {
+   "slug": "series",
+   "title": "The reactivity series"
+  },
+  {
+   "slug": "reactions",
+   "title": "Metals with acids and oxygen"
+  },
+  {
+   "slug": "displacement",
+   "title": "Displacement"
+  },
+  {
+   "slug": "extraction",
+   "title": "Extracting and recycling metals"
+  }
+ ],
+ "questions": [
+  {
+   "id": "mrx-01",
+   "sub": "series",
+   "level": 1,
+   "type": "mc",
+   "q": "Which of these metals is the most reactive?",
+   "options": [
+    "Potassium",
+    "Copper",
+    "Gold",
+    "Iron"
+   ],
+   "answer": 0,
+   "hint": "It's an alkali metal.",
+   "explain": "Potassium is near the top of the reactivity series. Gold is at the bottom."
+  },
+  {
+   "id": "mrx-02",
+   "sub": "series",
+   "level": 1,
+   "type": "mc",
+   "q": "Which metal is so unreactive that it is found in the ground as the pure metal?",
+   "options": [
+    "Gold",
+    "Sodium",
+    "Magnesium",
+    "Calcium"
+   ],
+   "answer": 0,
+   "hint": "People have panned for it in rivers.",
+   "explain": "Gold is very unreactive, so it is found as the pure element, not in a compound."
+  },
+  {
+   "id": "mrx-03",
+   "sub": "series",
+   "level": 2,
+   "type": "mc",
+   "q": "Which list is in order from most reactive to least reactive?",
+   "options": [
+    "magnesium, zinc, iron, copper",
+    "copper, iron, zinc, magnesium",
+    "zinc, copper, magnesium, iron",
+    "iron, magnesium, copper, zinc"
+   ],
+   "answer": 0,
+   "hint": "Magnesium burns brightly; copper hardly reacts at all.",
+   "explain": "The reactivity series has magnesium above zinc, zinc above iron, and iron above copper."
+  },
+  {
+   "id": "mrx-04",
+   "sub": "reactions",
+   "level": 1,
+   "type": "mc",
+   "q": "What does a metal make when it reacts with an acid?",
+   "options": [
+    "A salt and hydrogen",
+    "A salt and water",
+    "Oxygen and water",
+    "Only carbon dioxide"
+   ],
+   "answer": 0,
+   "hint": "You see bubbles of a gas that gives a squeaky pop.",
+   "explain": "metal + acid → salt + hydrogen."
+  },
+  {
+   "id": "mrx-05",
+   "sub": "reactions",
+   "level": 2,
+   "type": "mc",
+   "q": "What is the test for hydrogen gas?",
+   "options": [
+    "A lit splint gives a squeaky pop",
+    "Limewater turns milky",
+    "A glowing splint relights",
+    "Damp litmus paper is bleached"
+   ],
+   "answer": 0,
+   "hint": "Hydrogen burns very quickly.",
+   "explain": "Hydrogen burns with a squeaky pop when a lit splint is held near it. A glowing splint relighting is the test for oxygen."
+  },
+  {
+   "id": "mrx-06",
+   "sub": "reactions",
+   "level": 2,
+   "type": "mc",
+   "q": "What does magnesium make when it reacts with hydrochloric acid?",
+   "options": [
+    "Magnesium chloride and hydrogen",
+    "Magnesium sulfate and hydrogen",
+    "Magnesium oxide and water",
+    "Magnesium chloride and oxygen"
+   ],
+   "answer": 0,
+   "hint": "Hydrochloric acid makes chlorides; sulfuric acid makes sulfates.",
+   "explain": "magnesium + hydrochloric acid → magnesium chloride + hydrogen."
+  },
+  {
+   "id": "mrx-07",
+   "sub": "reactions",
+   "level": 2,
+   "type": "mc",
+   "q": "What forms when iron reacts with oxygen?",
+   "options": [
+    "Iron oxide",
+    "Iron chloride",
+    "Iron sulfate",
+    "Iron hydroxide only"
+   ],
+   "answer": 0,
+   "hint": "A metal + oxygen makes a metal ...",
+   "explain": "metal + oxygen → metal oxide, so iron + oxygen → iron oxide. Rust is a form of hydrated iron oxide."
+  },
+  {
+   "id": "mrx-08",
+   "sub": "reactions",
+   "level": 3,
+   "type": "mc",
+   "q": "Why is copper used for water pipes?",
+   "options": [
+    "It doesn't react with water, and it is easy to bend",
+    "It is the most reactive metal",
+    "It is magnetic",
+    "It dissolves slowly to clean the water"
+   ],
+   "answer": 0,
+   "hint": "Think about where copper is in the reactivity series.",
+   "explain": "Copper is low in the reactivity series, so it doesn't react with water. It is also easy to bend into shape."
+  },
+  {
+   "id": "mrx-09",
+   "sub": "displacement",
+   "level": 2,
+   "type": "mc",
+   "q": "What happens in a **displacement** reaction?",
+   "options": [
+    "A more reactive metal takes the place of a less reactive metal in a compound",
+    "A less reactive metal pushes out a more reactive one",
+    "Two metals melt together",
+    "A metal dissolves in water"
+   ],
+   "answer": 0,
+   "hint": "'Displace' means push out of place.",
+   "explain": "A more reactive metal displaces (pushes out) a less reactive metal from its compound."
+  },
+  {
+   "id": "mrx-10",
+   "sub": "displacement",
+   "level": 2,
+   "type": "mc",
+   "q": "An iron nail is put into blue copper sulfate solution. What do you see?",
+   "options": [
+    "The nail gets a coating of copper and the blue colour fades",
+    "Nothing happens",
+    "The nail turns blue",
+    "The solution turns bright red"
+   ],
+   "answer": 0,
+   "hint": "Iron is more reactive than copper.",
+   "explain": "Iron displaces copper: iron + copper sulfate → iron sulfate + copper. Reddish-brown copper coats the nail and the blue colour fades."
+  },
+  {
+   "id": "mrx-11",
+   "sub": "displacement",
+   "level": 3,
+   "type": "mc",
+   "q": "Which pair will react?",
+   "options": [
+    "Zinc and copper sulfate solution",
+    "Copper and zinc sulfate solution",
+    "Copper and magnesium sulfate solution",
+    "Iron and magnesium sulfate solution"
+   ],
+   "answer": 0,
+   "hint": "The metal on its own must be more reactive than the metal in the compound.",
+   "explain": "Zinc is more reactive than copper, so it displaces it. In the other pairs, the metal on its own is less reactive, so nothing happens."
+  },
+  {
+   "id": "mrx-12",
+   "sub": "displacement",
+   "level": 3,
+   "type": "mc",
+   "q": "Complete the word equation: zinc + copper sulfate → ?",
+   "options": [
+    "zinc sulfate + copper",
+    "copper + zinc",
+    "zinc oxide + copper sulfate",
+    "No reaction"
+   ],
+   "answer": 0,
+   "hint": "Zinc and copper swap places.",
+   "explain": "Zinc is more reactive, so it takes copper's place: zinc + copper sulfate → zinc sulfate + copper."
+  },
+  {
+   "id": "mrx-13",
+   "sub": "extraction",
+   "level": 1,
+   "type": "mc",
+   "q": "What is an **ore**?",
+   "options": [
+    "A rock with enough of a metal compound to be worth extracting",
+    "A pure metal",
+    "A type of acid",
+    "A mixture of two metals"
+   ],
+   "answer": 0,
+   "hint": "Miners dig it up to get metals.",
+   "explain": "An ore is a rock that contains enough of a metal or metal compound to make extracting it worthwhile."
+  },
+  {
+   "id": "mrx-14",
+   "sub": "extraction",
+   "level": 2,
+   "type": "mc",
+   "q": "Iron is extracted from iron oxide by heating it with...",
+   "options": [
+    "carbon",
+    "copper",
+    "oxygen",
+    "water"
+   ],
+   "answer": 0,
+   "hint": "Carbon is more reactive than iron.",
+   "explain": "Carbon is more reactive than iron, so it takes the oxygen away: iron oxide + carbon → iron + carbon dioxide. This happens in a blast furnace."
+  },
+  {
+   "id": "mrx-15",
+   "sub": "extraction",
+   "level": 3,
+   "type": "mc",
+   "q": "Why can't aluminium be extracted by heating its ore with carbon?",
+   "options": [
+    "Aluminium is more reactive than carbon",
+    "Aluminium is less reactive than carbon",
+    "Aluminium is found as the pure metal",
+    "Carbon melts at a lower temperature"
+   ],
+   "answer": 0,
+   "hint": "Carbon can only remove oxygen from metals below it in the reactivity series.",
+   "explain": "Aluminium is more reactive than carbon, so carbon cannot displace it. Aluminium is extracted by electrolysis, which uses a lot of electricity."
+  },
+  {
+   "id": "mrx-16",
+   "sub": "extraction",
+   "level": 2,
+   "type": "mc",
+   "q": "Why is it good to recycle metals?",
+   "options": [
+    "It saves ores and energy, and means less mining and waste",
+    "It makes metals more reactive",
+    "It is the only way to make metals",
+    "It turns metals into non-metals"
+   ],
+   "answer": 0,
+   "hint": "Ores will not last for ever.",
+   "explain": "Recycling saves limited ores, uses less energy than extracting new metal, and reduces mining damage and landfill."
+  },
+  {
+   "id": "mrx-17",
+   "sub": "extraction",
+   "level": 2,
+   "type": "num",
+   "q": "A 500 g lump of ore is 20% iron. How many grams of iron does it contain?",
+   "answer": "100",
+   "hint": "Find 10% first, then double it.",
+   "explain": "10% of 500 g is 50 g, so 20% is 100 g.",
+   "unit": "g"
+  }
+ ]
+}

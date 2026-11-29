@@ -49,13 +49,16 @@
       "slug": "chemistry",
       "title": "Chemistry",
       "art": "chemistry",
-      "blurb": "Atoms and elements, mixtures, acids and alkalis, and chemical reactions.",
+      "blurb": "Atoms and elements, the periodic table, mixtures, acids and alkalis, reactions, metals, and the Earth and atmosphere.",
       "description": "Free KS3 Chemistry question bank for ages 9 to 14: practice questions by topic with instant marking, hints and worked answers.",
       "topics": [
         {"slug": "atoms-elements-compounds", "title": "Atoms, elements and compounds", "icon": "⚛️", "ks3": "Atoms, elements and compounds"},
         {"slug": "mixtures-and-separating", "title": "Mixtures and separating", "icon": "🧪", "ks3": "Pure and impure substances"},
         {"slug": "acids-and-alkalis", "title": "Acids and alkalis", "icon": "🍋", "ks3": "Chemical reactions"},
-        {"slug": "chemical-reactions", "title": "Chemical reactions", "icon": "🔥", "ks3": "Chemical reactions and energetics"}
+        {"slug": "chemical-reactions", "title": "Chemical reactions", "icon": "🔥", "ks3": "Chemical reactions and energetics"},
+        {"slug": "periodic-table", "title": "The periodic table", "icon": "⚗️", "ks3": "The periodic table"},
+        {"slug": "metals-and-reactivity", "title": "Metals and reactivity", "icon": "🔩", "ks3": "Materials"},
+        {"slug": "earth-and-atmosphere", "title": "Earth and atmosphere", "icon": "🌋", "ks3": "Earth and atmosphere"}
       ]
     },
     {

@@ -144,6 +144,8 @@ import ks2_figs  # noqa: E402
 EXTRA_FIGS.update(ks2_figs.FIGS)
 import ks2sci_figs  # noqa: E402
 EXTRA_FIGS.update(ks2sci_figs.FIGS)
+import nvr_figs  # noqa: E402
+EXTRA_FIGS.update(nvr_figs.FIGS)
 
 
 def figure(spec, where):

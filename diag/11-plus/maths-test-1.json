@@ -1,0 +1,318 @@
+{
+ "slug": "11-plus-maths-test-1",
+ "url": "/11-plus/maths-test-1/",
+ "title": "11+ Maths practice test 1",
+ "crumb": "Maths test 1",
+ "crumbs": [
+  [
+   "Ages 9 to 11",
+   "/ks2/"
+  ],
+  [
+   "11+ practice",
+   "/11-plus/"
+  ]
+ ],
+ "icon": "🧮",
+ "tag": "11+ Maths · 20 questions",
+ "seo_title": "11+ Maths practice test 1: free online with answers (Year 5 and 6)",
+ "description": "Free 11+ Maths practice test 1: 20 questions on number, problem solving, fractions, ratio, measures, shape, algebra and probability, marked on screen with every answer explained. No timer, no sign-up.",
+ "card": "Number, problem solving, fractions, ratio, measures, shape, algebra and probability.",
+ "intro": "20 questions like the Maths in many 11+ tests: a little harder than KS2 SATs, with more problem solving. Use paper for working out.",
+ "bubble": "20 tricky Maths questions. Use paper for working out, and take your time. No timer!",
+ "done": "Brilliant 11+ Maths!",
+ "about": [
+  "For parents",
+  "11+ Maths covers the KS2 curriculum, often with harder problem-solving questions, and is usually taken at the start of Year 6. Each school or area chooses its own test, so check the format with the schools you are applying to.",
+  "Our questions are original and checked by hand. At the end, each area links to practice on this site."
+ ],
+ "areas": {
+  "num": {
+   "name": "Number and place value",
+   "icon": "🔢",
+   "links": [
+    [
+     "Place value",
+     "/maths/place-value/"
+    ],
+    [
+     "Factors, primes and powers questions",
+     "/question-bank/maths/factors-primes-and-powers/"
+    ]
+   ]
+  },
+  "calc": {
+   "name": "Problem solving",
+   "icon": "🧠",
+   "links": [
+    [
+     "Real-life maths missions",
+     "/maths/missions/"
+    ],
+    [
+     "Written methods",
+     "/maths/written-methods/"
+    ]
+   ]
+  },
+  "frac": {
+   "name": "Fractions, decimals and percentages",
+   "icon": "💯",
+   "links": [
+    [
+     "Fractions",
+     "/maths/fractions/"
+    ],
+    [
+     "Fractions, decimals and percentages questions",
+     "/question-bank/maths/fractions-decimals-percentages/"
+    ]
+   ]
+  },
+  "ratio": {
+   "name": "Ratio and proportion",
+   "icon": "⚖️",
+   "links": [
+    [
+     "Ratio questions",
+     "/question-bank/maths/ratio-and-proportion/"
+    ]
+   ]
+  },
+  "meas": {
+   "name": "Measures, time and money",
+   "icon": "⏰",
+   "links": [
+    [
+     "Measurement",
+     "/maths/measurement/"
+    ],
+    [
+     "Telling the time",
+     "/maths/telling-the-time/"
+    ]
+   ]
+  },
+  "shape": {
+   "name": "Shape and space",
+   "icon": "📐",
+   "links": [
+    [
+     "Angles and shapes questions",
+     "/question-bank/maths/angles-and-shapes/"
+    ],
+    [
+     "Perimeter, area and volume questions",
+     "/question-bank/maths/perimeter-area-and-volume/"
+    ]
+   ]
+  },
+  "alg": {
+   "name": "Algebra and sequences",
+   "icon": "🧩",
+   "links": [
+    [
+     "Sequences questions",
+     "/question-bank/maths/sequences/"
+    ],
+    [
+     "Equations questions",
+     "/question-bank/maths/equations/"
+    ]
+   ]
+  },
+  "data": {
+   "name": "Data and probability",
+   "icon": "📊",
+   "links": [
+    [
+     "Statistics questions",
+     "/question-bank/maths/statistics/"
+    ],
+    [
+     "Probability questions",
+     "/question-bank/maths/probability/"
+    ]
+   ]
+  }
+ },
+ "questions": [
+  {
+   "area": "num",
+   "type": "num",
+   "q": "What is the value of the 7 in 4.073?",
+   "answer": "0.07",
+   "explain": "The 7 is in the hundredths column, so it is worth 7 hundredths: 0.07."
+  },
+  {
+   "area": "num",
+   "type": "num",
+   "q": "What is the smallest number that is a multiple of both 6 and 9?",
+   "answer": "18",
+   "explain": "Multiples of 9: 9, 18, 27... 18 is the first that is also a multiple of 6 (6 × 3 = 18)."
+  },
+  {
+   "area": "num",
+   "type": "mc",
+   "q": "Which number is exactly halfway between 2.6 and 3.4?",
+   "options": [
+    "3",
+    "2.8",
+    "3.2",
+    "3.1"
+   ],
+   "answer": 0,
+   "explain": "Add them and halve: 2.6 + 3.4 = 6, and 6 ÷ 2 = 3."
+  },
+  {
+   "area": "calc",
+   "type": "num",
+   "q": "Mia buys 3 pens at 45p each and a notebook for £1.85. She pays with a £5 note. How much change does she get, in pounds?",
+   "answer": "1.80",
+   "explain": "3 × 45p = £1.35. £1.35 + £1.85 = £3.20. £5 − £3.20 = £1.80.",
+   "unit": "pounds"
+  },
+  {
+   "area": "calc",
+   "type": "num",
+   "q": "A school has 18 classes with 28 children in each. How many children is that?",
+   "answer": "504",
+   "explain": "18 × 28 = 18 × 30 − 18 × 2 = 540 − 36 = 504."
+  },
+  {
+   "area": "calc",
+   "type": "num",
+   "q": "Eggs come in boxes of 6. A café needs 140 eggs. How many boxes must it buy?",
+   "answer": "24",
+   "explain": "140 ÷ 6 = 23 remainder 2. 23 boxes give only 138 eggs, so 24 boxes are needed."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "What is {3/5} of 2 kg, in grams?",
+   "answer": "1200",
+   "explain": "2 kg = 2,000 g. {1/5} of 2,000 is 400, so {3/5} is 1,200 g.",
+   "unit": "g"
+  },
+  {
+   "area": "frac",
+   "type": "mc",
+   "q": "Which is the largest?",
+   "options": [
+    "{4/5}",
+    "0.75",
+    "78%",
+    "{7/10}"
+   ],
+   "answer": 0,
+   "explain": "As decimals: {4/5} = 0.8, 78% = 0.78, {7/10} = 0.7 and 0.75. The largest is 0.8."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "A jacket costs £40. Its price goes up by 15%. What is the new price, in pounds?",
+   "answer": "46",
+   "explain": "10% of £40 is £4 and 5% is £2, so 15% is £6. £40 + £6 = £46.",
+   "unit": "pounds"
+  },
+  {
+   "area": "ratio",
+   "type": "num",
+   "q": "Squash is mixed with water in the ratio 1 : 4. How much water is needed for 150 ml of squash?",
+   "answer": "600",
+   "explain": "For each 1 part squash there are 4 parts water: 150 × 4 = 600 ml.",
+   "unit": "ml"
+  },
+  {
+   "area": "ratio",
+   "type": "num",
+   "q": "5 apples cost £1.40. How much do 8 apples cost, in pounds?",
+   "answer": "2.24",
+   "explain": "1 apple costs £1.40 ÷ 5 = 28p. 8 × 28p = 224p = £2.24.",
+   "unit": "pounds"
+  },
+  {
+   "area": "meas",
+   "type": "mc",
+   "q": "A train leaves at 09:47 and arrives at 11:15. How long is the journey?",
+   "options": [
+    "1 hour 28 minutes",
+    "1 hour 32 minutes",
+    "2 hours 28 minutes",
+    "1 hour 68 minutes"
+   ],
+   "answer": 0,
+   "explain": "09:47 to 10:00 is 13 minutes. 10:00 to 11:15 is 1 hour 15 minutes. 13 + 75 = 88 minutes = 1 hour 28 minutes."
+  },
+  {
+   "area": "meas",
+   "type": "num",
+   "q": "How many seconds are there in a quarter of an hour?",
+   "answer": "900",
+   "explain": "A quarter of an hour is 15 minutes. 15 × 60 = 900 seconds."
+  },
+  {
+   "area": "shape",
+   "type": "num",
+   "q": "A square has a perimeter of 36 cm. What is its area?",
+   "answer": "81",
+   "explain": "Each side is 36 ÷ 4 = 9 cm. Area = 9 × 9 = 81 cm².",
+   "unit": "cm²"
+  },
+  {
+   "area": "shape",
+   "type": "num",
+   "q": "In an isosceles triangle, the two equal angles are each 70°. What is the third angle?",
+   "answer": "40",
+   "explain": "Angles in a triangle add up to 180°. 70 + 70 = 140, and 180 − 140 = 40.",
+   "unit": "°"
+  },
+  {
+   "area": "shape",
+   "type": "mc",
+   "q": "How many faces does a triangular prism have?",
+   "options": [
+    "5",
+    "6",
+    "9",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "Two triangle ends and three rectangle sides: 2 + 3 = 5 faces."
+  },
+  {
+   "area": "alg",
+   "type": "num",
+   "q": "What is the next number? 2, 5, 11, 23, 47, ...",
+   "answer": "95",
+   "explain": "Each number is double the one before, plus 1: 47 × 2 + 1 = 95."
+  },
+  {
+   "area": "alg",
+   "type": "num",
+   "q": "I think of a number, multiply it by 3 and subtract 7. The answer is 32. What was my number?",
+   "answer": "13",
+   "explain": "Work backwards: 32 + 7 = 39, and 39 ÷ 3 = 13."
+  },
+  {
+   "area": "data",
+   "type": "num",
+   "q": "The mean of four numbers is 12. Three of them are 9, 15 and 10. What is the fourth number?",
+   "answer": "14",
+   "explain": "The four numbers add up to 4 × 12 = 48. 9 + 15 + 10 = 34, so the fourth is 48 − 34 = 14."
+  },
+  {
+   "area": "data",
+   "type": "mc",
+   "q": "A bag has 3 red, 5 blue and 2 green counters. One is taken without looking. What is the probability it is blue?",
+   "options": [
+    "{1/2}",
+    "{1/5}",
+    "{3/10}",
+    "{5/8}"
+   ],
+   "answer": 0,
+   "explain": "There are 3 + 5 + 2 = 10 counters and 5 are blue. {5/10} = {1/2}."
+  }
+ ]
+}

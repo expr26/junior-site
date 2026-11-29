@@ -1,0 +1,316 @@
+{
+ "slug": "11-plus-maths-test-2",
+ "url": "/11-plus/maths-test-2/",
+ "title": "11+ Maths practice test 2",
+ "crumb": "Maths test 2",
+ "crumbs": [
+  [
+   "Ages 9 to 11",
+   "/ks2/"
+  ],
+  [
+   "11+ practice",
+   "/11-plus/"
+  ]
+ ],
+ "icon": "🧮",
+ "tag": "11+ Maths · 20 questions",
+ "seo_title": "11+ Maths practice test 2: free online with answers (Year 5 and 6)",
+ "description": "Free 11+ Maths practice test 2: 20 questions on number, problem solving, fractions, ratio, measures, shape, algebra and probability, marked on screen with every answer explained. No timer, no sign-up.",
+ "card": "Number, problem solving, fractions, ratio, measures, shape, algebra and probability.",
+ "intro": "20 questions like the Maths in many 11+ tests: a little harder than KS2 SATs, with more problem solving. Use paper for working out.",
+ "bubble": "20 tricky Maths questions. Use paper for working out, and take your time. No timer!",
+ "done": "Brilliant 11+ Maths!",
+ "about": [
+  "For parents",
+  "11+ Maths covers the KS2 curriculum, often with harder problem-solving questions, and is usually taken at the start of Year 6. Each school or area chooses its own test, so check the format with the schools you are applying to.",
+  "Our questions are original and checked by hand. At the end, each area links to practice on this site."
+ ],
+ "areas": {
+  "num": {
+   "name": "Number and place value",
+   "icon": "🔢",
+   "links": [
+    [
+     "Place value",
+     "/maths/place-value/"
+    ],
+    [
+     "Factors, primes and powers questions",
+     "/question-bank/maths/factors-primes-and-powers/"
+    ]
+   ]
+  },
+  "calc": {
+   "name": "Problem solving",
+   "icon": "🧠",
+   "links": [
+    [
+     "Real-life maths missions",
+     "/maths/missions/"
+    ],
+    [
+     "Written methods",
+     "/maths/written-methods/"
+    ]
+   ]
+  },
+  "frac": {
+   "name": "Fractions, decimals and percentages",
+   "icon": "💯",
+   "links": [
+    [
+     "Fractions",
+     "/maths/fractions/"
+    ],
+    [
+     "Fractions, decimals and percentages questions",
+     "/question-bank/maths/fractions-decimals-percentages/"
+    ]
+   ]
+  },
+  "ratio": {
+   "name": "Ratio and proportion",
+   "icon": "⚖️",
+   "links": [
+    [
+     "Ratio questions",
+     "/question-bank/maths/ratio-and-proportion/"
+    ]
+   ]
+  },
+  "meas": {
+   "name": "Measures, time and money",
+   "icon": "⏰",
+   "links": [
+    [
+     "Measurement",
+     "/maths/measurement/"
+    ],
+    [
+     "Telling the time",
+     "/maths/telling-the-time/"
+    ]
+   ]
+  },
+  "shape": {
+   "name": "Shape and space",
+   "icon": "📐",
+   "links": [
+    [
+     "Angles and shapes questions",
+     "/question-bank/maths/angles-and-shapes/"
+    ],
+    [
+     "Perimeter, area and volume questions",
+     "/question-bank/maths/perimeter-area-and-volume/"
+    ]
+   ]
+  },
+  "alg": {
+   "name": "Algebra and sequences",
+   "icon": "🧩",
+   "links": [
+    [
+     "Sequences questions",
+     "/question-bank/maths/sequences/"
+    ],
+    [
+     "Equations questions",
+     "/question-bank/maths/equations/"
+    ]
+   ]
+  },
+  "data": {
+   "name": "Data and probability",
+   "icon": "📊",
+   "links": [
+    [
+     "Statistics questions",
+     "/question-bank/maths/statistics/"
+    ],
+    [
+     "Probability questions",
+     "/question-bank/maths/probability/"
+    ]
+   ]
+  }
+ },
+ "questions": [
+  {
+   "area": "num",
+   "type": "num",
+   "q": "Round 349,951 to the nearest thousand.",
+   "answer": "350000",
+   "explain": "Look at the hundreds digit: 9. Round up: 349,951 → 350,000."
+  },
+  {
+   "area": "num",
+   "type": "mc",
+   "q": "Which of these is a square number and a multiple of 4?",
+   "options": [
+    "36",
+    "25",
+    "20",
+    "49"
+   ],
+   "answer": 0,
+   "explain": "36 = 6 × 6 and 36 = 4 × 9. 25 and 49 are square but odd, so not multiples of 4. 20 is not a square number."
+  },
+  {
+   "area": "num",
+   "type": "num",
+   "q": "What is 10,000 − 1,234?",
+   "answer": "8766",
+   "explain": "Count up from 1,234: 6 to 1,240, 60 to 1,300, 700 to 2,000, 8,000 to 10,000. 6 + 60 + 700 + 8,000 = 8,766."
+  },
+  {
+   "area": "calc",
+   "type": "num",
+   "q": "Tom saves £2.50 every week. How many weeks will it take him to save £45?",
+   "answer": "18",
+   "explain": "£45 ÷ £2.50 = 18, because 18 × 2.5 = 45."
+  },
+  {
+   "area": "calc",
+   "type": "num",
+   "q": "Cinema tickets cost £7 for adults and £4.50 for children. What do 2 adults and 3 children pay altogether, in pounds?",
+   "answer": "27.50",
+   "explain": "2 × £7 = £14 and 3 × £4.50 = £13.50. £14 + £13.50 = £27.50.",
+   "unit": "pounds"
+  },
+  {
+   "area": "calc",
+   "type": "num",
+   "q": "A book has 240 pages. Sam has read {3/8} of it. How many pages does he still have to read?",
+   "answer": "150",
+   "explain": "{1/8} of 240 is 30, so he has read 3 × 30 = 90 pages. 240 − 90 = 150."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "What is 0.4 × 0.3?",
+   "answer": "0.12",
+   "explain": "4 × 3 = 12. There are two decimal places in the question, so 0.12."
+  },
+  {
+   "area": "frac",
+   "type": "num",
+   "q": "A test has 25 questions. Ella gets 21 right. What percentage is that?",
+   "answer": "84",
+   "explain": "{21/25} = {84/100} (multiply top and bottom by 4) = 84%.",
+   "unit": "%"
+  },
+  {
+   "area": "frac",
+   "type": "mc",
+   "q": "Which fraction is equivalent to 0.375?",
+   "options": [
+    "{3/8}",
+    "{3/75}",
+    "{37/50}",
+    "{1/3}"
+   ],
+   "answer": 0,
+   "explain": "0.375 = {375/1000}. Divide top and bottom by 125: {3/8}."
+  },
+  {
+   "area": "ratio",
+   "type": "num",
+   "q": "Red and white roses are in the ratio 3 : 5. There are 40 roses. How many are white?",
+   "answer": "25",
+   "explain": "3 + 5 = 8 parts. 40 ÷ 8 = 5 roses per part. White is 5 parts: 5 × 5 = 25."
+  },
+  {
+   "area": "ratio",
+   "type": "num",
+   "q": "A recipe for 6 people uses 450 g of rice. How much rice is needed for 4 people?",
+   "answer": "300",
+   "explain": "For 1 person: 450 ÷ 6 = 75 g. For 4 people: 4 × 75 = 300 g.",
+   "unit": "g"
+  },
+  {
+   "area": "meas",
+   "type": "num",
+   "q": "A jug holds 1.5 litres. How many 250 ml glasses can be filled from it?",
+   "answer": "6",
+   "explain": "1.5 litres = 1,500 ml. 1,500 ÷ 250 = 6."
+  },
+  {
+   "area": "meas",
+   "type": "mc",
+   "q": "Which is the longest?",
+   "options": [
+    "1.2 km",
+    "1,150 m",
+    "115,000 mm",
+    "90,000 cm"
+   ],
+   "answer": 0,
+   "explain": "Change to metres: 1.2 km = 1,200 m; 115,000 mm = 115 m; 90,000 cm = 900 m. The longest is 1.2 km."
+  },
+  {
+   "area": "shape",
+   "type": "num",
+   "q": "A cuboid is 6 cm long, 5 cm wide and 4 cm high. What is its volume?",
+   "answer": "120",
+   "explain": "Volume = 6 × 5 × 4 = 120 cm³.",
+   "unit": "cm³"
+  },
+  {
+   "area": "shape",
+   "type": "num",
+   "q": "What is the size of each interior angle of a regular hexagon?",
+   "answer": "120",
+   "explain": "The angles of a hexagon add up to (6 − 2) × 180 = 720°. 720 ÷ 6 = 120°.",
+   "unit": "°"
+  },
+  {
+   "area": "shape",
+   "type": "mc",
+   "q": "The point (2, 3) is moved 4 squares left and 1 square down. Where does it end up?",
+   "options": [
+    "(−2, 2)",
+    "(6, 2)",
+    "(−2, 4)",
+    "(2, −1)"
+   ],
+   "answer": 0,
+   "explain": "4 left: x = 2 − 4 = −2. 1 down: y = 3 − 1 = 2. So (−2, 2)."
+  },
+  {
+   "area": "alg",
+   "type": "num",
+   "q": "The nth term of a sequence is 5n − 2. What is the 12th term?",
+   "answer": "58",
+   "explain": "5 × 12 − 2 = 60 − 2 = 58."
+  },
+  {
+   "area": "alg",
+   "type": "num",
+   "q": "a = 4 and b = 7. What is 3a + 2b?",
+   "answer": "26",
+   "explain": "3 × 4 = 12 and 2 × 7 = 14. 12 + 14 = 26."
+  },
+  {
+   "area": "data",
+   "type": "num",
+   "q": "The range of five numbers is 18. The smallest is 7. What is the largest?",
+   "answer": "25",
+   "explain": "Range = largest − smallest, so the largest is 7 + 18 = 25."
+  },
+  {
+   "area": "data",
+   "type": "mc",
+   "q": "A fair dice is rolled. What is the probability of rolling a number greater than 4?",
+   "options": [
+    "{1/3}",
+    "{1/2}",
+    "{2/3}",
+    "{1/6}"
+   ],
+   "answer": 0,
+   "explain": "Numbers greater than 4 are 5 and 6: 2 out of 6 = {2/6} = {1/3}."
+  }
+ ]
+}

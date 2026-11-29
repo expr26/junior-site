@@ -62,5 +62,27 @@ def sats():
     return ("/sats/", meta, body, "exams.py")
 
 
+def eleven():
+    body = hub("/11-plus/", [["Ages 9 to 11", "/ks2/"]], "Years 5 and 6 · ages 9 to 11 · free", "11+ Maths and non-verbal reasoning practice",
+        "Free practice for the 11+: Maths tests with harder problem solving, and non-verbal reasoning picture puzzles (series, odd one out, reflections, rotations and analogies). Marked on screen, every answer explained, and no timer.",
+        [("Maths", "20 questions per test across the whole KS2 curriculum, with more problem solving than the SATs.", "".join('<a class="card topic"' + c for c in diag.cards("11-plus").split('<a class="card topic"')[1:] if "maths-test" in c)),
+         ("Non-verbal reasoning", "Picture puzzles: look for one rule at a time (shape, shading, dots, turning, mirror images).", "".join('<a class="card topic"' + c for c in diag.cards("11-plus").split('<a class="card topic"')[1:] if "non-verbal" in c))],
+        [("What is the 11+?", [
+            "The 11+ is an entrance test for grammar schools in some parts of England, and for many independent schools. Most grammar school tests are taken in September of Year 6, and families usually register in the spring or summer of Year 5.",
+            "The subjects depend on the school or area. They can include <b>Maths</b>, <b>English</b>, <b>verbal reasoning</b> (puzzles with words) and <b>non-verbal reasoning</b> (puzzles with shapes). Check the format with your local authority or the schools you are applying to."]),
+         ("How to use this page", [
+            "Start with Maths test 1 and NVR test 1. The results show which areas are ready and link to practice for the rest. A little practice often, over months, works far better than cramming.",
+            "Real 11+ papers are timed. We leave the timer out so children can learn the methods and the puzzle types first; speed follows."])],
+        [("When is the 11+ taken?", "Most grammar school tests are in September of Year 6, with registration in Year 5. Independent school tests are often later in Year 6. Dates vary by area and school."),
+         ("What is non-verbal reasoning?", "Puzzles with shapes and patterns instead of words or numbers: what comes next, odd one out, reflections, rotations, analogies and codes. It tests spotting rules, not school knowledge."),
+         ("Is 11+ Maths harder than the SATs?", "It covers the same KS2 topics, but often with harder multi-step problems, and it is taken earlier, at the start of Year 6."),
+         ("Do you have English or verbal reasoning practice?", "Not yet. This site covers Maths and Science, so the 11+ practice here is Maths and non-verbal reasoning."),
+         ("Are these real 11+ questions?", "No. They are our own questions in the style of common 11+ tests, checked by hand.")])
+    meta = {"title": "11+ Maths and non-verbal reasoning practice: free tests with answers",
+            "description": "Free 11+ practice for Years 5 and 6: Maths tests with problem solving, and non-verbal reasoning picture puzzles (series, odd one out, reflections, rotations, analogies). Marked on screen with explanations. No timer, no sign-up.",
+            "body_class": "exam-hub"}
+    return ("/11-plus/", meta, body, "exams.py")
+
+
 def pages():
-    return [sats()]
+    return [sats(), eleven()]

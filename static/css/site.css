@@ -1183,3 +1183,4 @@ html[data-proj="on"] .proj-btn{position:fixed;top:12px;right:12px;z-index:50;dis
 .yr-nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
 .yr-nav a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:99px;border:2px solid var(--line);background:var(--card);font-weight:700;text-decoration:none}
 .yr-nav a.on,.yr-nav a:hover{border-color:var(--fun);background:var(--fun);color:#fff}
+.q-options.opts-row{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.q-options.opts-row .opt{text-align:center;padding:12px 0}

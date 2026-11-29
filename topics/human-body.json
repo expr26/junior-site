@@ -1,0 +1,345 @@
+{
+ "slug": "human-body",
+ "subject": "science",
+ "stage": "ks2",
+ "icon": "🫀",
+ "card": "Skeleton and muscles, teeth and digestion, the heart and blood, and staying healthy.",
+ "title": "The human body",
+ "level": "KS2 · Years 3 to 6",
+ "description": "Free KS2 Science on the human body for ages 8 to 11: the skeleton and muscles, teeth and digestion, the heart and blood vessels, and healthy living. Pictures, hints and worked answers.",
+ "intro": "Your body is an amazing machine. Find out what your bones, teeth, stomach and heart do all day.",
+ "units": [
+  {
+   "slug": "skeleton-and-muscles",
+   "title": "Skeleton and muscles",
+   "blurb": "Bones that support and protect, muscles that move.",
+   "learn": [
+    {
+     "h": "Your skeleton",
+     "p": "An adult skeleton has **206 bones**. It holds you up (support), lets you move, and **protects** soft organs: the skull protects the brain and the ribs protect the heart and lungs.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "💀",
+        "skull: brain"
+       ],
+       [
+        "🦴",
+        "ribs: heart and lungs"
+       ],
+       [
+        "🦵",
+        "leg bones"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Muscles",
+     "p": "**Muscles** move bones by **contracting** (getting shorter) and pulling. Muscles can only pull, so they work in **pairs**: in your arm, the biceps bends it and the triceps straightens it."
+    },
+    {
+     "h": "Joints",
+     "p": "Bones meet at **joints**. Knees and elbows bend like a hinge; shoulders and hips can turn in a circle."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Which bones protect your brain?",
+     "options": [
+      "The skull",
+      "The ribs",
+      "The spine",
+      "The leg bones"
+     ],
+     "answer": 0,
+     "hint": "It's the bony case of your head.",
+     "explain": "The skull is a strong case around the brain."
+    },
+    {
+     "type": "mc",
+     "q": "What do the ribs protect?",
+     "options": [
+      "The heart and lungs",
+      "The brain",
+      "The stomach only",
+      "The feet"
+     ],
+     "answer": 0,
+     "hint": "They form a cage in your chest.",
+     "explain": "The rib cage protects the heart and lungs."
+    },
+    {
+     "type": "mc",
+     "q": "How do muscles move bones?",
+     "options": [
+      "They contract and pull on them",
+      "They push the bones",
+      "They grow longer",
+      "They turn into bones"
+     ],
+     "answer": 0,
+     "hint": "Muscles can only do one thing.",
+     "explain": "Muscles contract (shorten) and pull. That is why they work in pairs."
+    },
+    {
+     "type": "mc",
+     "q": "How many bones does an adult human skeleton have?",
+     "options": [
+      "206",
+      "100",
+      "50",
+      "1,000"
+     ],
+     "answer": 0,
+     "hint": "It's just over 200.",
+     "explain": "An adult has 206 bones. Babies have more, which join together as they grow."
+    },
+    {
+     "type": "mc",
+     "q": "Why do muscles work in pairs?",
+     "options": [
+      "Muscles can only pull, so one bends a joint and the other straightens it",
+      "One muscle rests while the other sleeps",
+      "So we have spare muscles",
+      "Muscles can only push"
+     ],
+     "answer": 0,
+     "hint": "Think of your biceps and triceps.",
+     "explain": "Because muscles only pull, a pair is needed to move a bone both ways."
+    }
+   ]
+  },
+  {
+   "slug": "teeth-and-digestion",
+   "title": "Teeth and digestion",
+   "blurb": "From mouth to stomach to intestines.",
+   "learn": [
+    {
+     "h": "Teeth",
+     "p": "**Incisors** at the front cut and bite. **Canines** (pointed) tear. **Molars** at the back grind and chew.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🔪",
+        "incisors: cut"
+       ],
+       [
+        "🦷",
+        "canines: tear"
+       ],
+       [
+        "⚙️",
+        "molars: grind"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "The journey of food",
+     "p": "Mouth (teeth and saliva) → **oesophagus** (food pipe) → **stomach** (churns food with acid) → **small intestine** (goodness passes into the blood) → **large intestine** (water is taken out) → waste leaves the body.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "👄",
+        "mouth"
+       ],
+       [
+        "⬇️",
+        "oesophagus"
+       ],
+       [
+        "🫃",
+        "stomach"
+       ],
+       [
+        "🌀",
+        "intestines"
+       ]
+      ],
+      "arrows": true
+     }
+    },
+    {
+     "h": "Food chains",
+     "p": "Animals need food from other living things. A **food chain** shows who eats what, and always starts with a plant (a **producer**): grass → rabbit → fox."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Which teeth are best for grinding food?",
+     "options": [
+      "Molars",
+      "Incisors",
+      "Canines",
+      "Milk teeth"
+     ],
+     "answer": 0,
+     "hint": "They are at the back and wide and flat.",
+     "explain": "Molars at the back are wide and flat, for grinding and chewing."
+    },
+    {
+     "type": "mc",
+     "q": "What is the oesophagus?",
+     "options": [
+      "The tube that carries food from the mouth to the stomach",
+      "A tooth",
+      "The windpipe to the lungs",
+      "Part of the heart"
+     ],
+     "answer": 0,
+     "hint": "It is also called the food pipe.",
+     "explain": "The oesophagus is the food pipe from the mouth down to the stomach."
+    },
+    {
+     "type": "mc",
+     "q": "Where does most of the goodness from food pass into the blood?",
+     "options": [
+      "The small intestine",
+      "The mouth",
+      "The large intestine",
+      "The teeth"
+     ],
+     "answer": 0,
+     "hint": "It's a very long tube after the stomach.",
+     "explain": "In the small intestine, nutrients from digested food pass into the blood."
+    },
+    {
+     "type": "mc",
+     "q": "What does the large intestine mainly take out of the leftover food?",
+     "options": [
+      "Water",
+      "Sugar",
+      "Teeth",
+      "Air"
+     ],
+     "answer": 0,
+     "hint": "The waste gets drier.",
+     "explain": "The large intestine takes water back into the body, leaving solid waste."
+    },
+    {
+     "type": "mc",
+     "q": "A food chain always starts with...",
+     "options": [
+      "A plant (a producer)",
+      "A big animal",
+      "A meat eater",
+      "The Sun on the ground"
+     ],
+     "answer": 0,
+     "hint": "Plants make their own food.",
+     "explain": "Plants make food from sunlight, so they are at the start of every food chain."
+    }
+   ]
+  },
+  {
+   "slug": "heart-and-health",
+   "title": "Heart, blood and health",
+   "blurb": "How blood travels and how to stay healthy.",
+   "learn": [
+    {
+     "h": "The heart",
+     "p": "Your **heart** is a muscle that pumps blood round your body, all day and all night. Blood carries **oxygen** and **food** to every part of the body, and carries waste away.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🫀",
+        "heart"
+       ],
+       [
+        "🩸",
+        "blood"
+       ],
+       [
+        "🫁",
+        "lungs"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Blood vessels",
+     "p": "Blood travels in tubes called **blood vessels**. **Arteries** carry blood away from the heart. **Veins** carry blood back to the heart. Tiny **capillaries** reach every cell."
+    },
+    {
+     "h": "Staying healthy",
+     "p": "Exercise makes your heart and muscles stronger. A balanced diet, water, sleep and washing your hands all help. Smoking, alcohol and drugs harm the body."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What does the heart do?",
+     "options": [
+      "It pumps blood round the body",
+      "It digests food",
+      "It helps you think",
+      "It cleans your teeth"
+     ],
+     "answer": 0,
+     "hint": "Feel it beating in your chest.",
+     "explain": "The heart is a muscle that pumps blood all round the body."
+    },
+    {
+     "type": "mc",
+     "q": "What do arteries do?",
+     "options": [
+      "Carry blood away from the heart",
+      "Carry blood back to the heart",
+      "Carry food to the stomach",
+      "Carry air to the lungs"
+     ],
+     "answer": 0,
+     "hint": "Arteries and away both start with A.",
+     "explain": "Arteries carry blood away from the heart; veins bring it back."
+    },
+    {
+     "type": "mc",
+     "q": "What does blood carry to every part of the body?",
+     "options": [
+      "Oxygen and food",
+      "Bones",
+      "Sound",
+      "Light"
+     ],
+     "answer": 0,
+     "hint": "What do your muscles need to work?",
+     "explain": "Blood carries oxygen from the lungs and food from the intestines to every cell."
+    },
+    {
+     "type": "mc",
+     "q": "Why does your heart beat faster when you run?",
+     "options": [
+      "Your muscles need more oxygen",
+      "Your heart gets bored",
+      "To cool you down",
+      "Because your bones are moving"
+     ],
+     "answer": 0,
+     "hint": "Working muscles need extra supplies.",
+     "explain": "When you exercise, your muscles need more oxygen and food, so the heart pumps faster."
+    },
+    {
+     "type": "mc",
+     "q": "Which of these is good for your heart?",
+     "options": [
+      "Regular exercise",
+      "Smoking",
+      "Sitting all day",
+      "Eating lots of fatty food"
+     ],
+     "answer": 0,
+     "hint": "Hearts are muscles too.",
+     "explain": "Exercise makes the heart muscle stronger and healthier."
+    }
+   ]
+  }
+ ],
+ "seo_title": "KS2 human body: skeleton, muscles, teeth, digestion and the heart"
+}

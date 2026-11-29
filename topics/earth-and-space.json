@@ -1,0 +1,351 @@
+{
+ "slug": "earth-and-space",
+ "subject": "science",
+ "stage": "ks2",
+ "icon": "🪐",
+ "card": "The solar system, day and night, the Moon and why we have years.",
+ "title": "Earth and space",
+ "level": "KS2 · Year 5",
+ "description": "Free KS2 Science on Earth and space for ages 9 to 11: the planets of the solar system, day and night, the phases of the Moon, and why a year is 365 days. Pictures, hints and worked answers.",
+ "intro": "Our home spins, orbits a star and has a Moon that changes shape every night. Explore the solar system!",
+ "units": [
+  {
+   "slug": "solar-system",
+   "title": "The solar system",
+   "blurb": "The Sun and its eight planets.",
+   "learn": [
+    {
+     "h": "The Sun is a star",
+     "p": "The **Sun** is a star: a huge ball of hot gas at the centre of our **solar system**. Eight **planets** orbit (travel round) it."
+    },
+    {
+     "h": "Eight planets",
+     "p": "In order from the Sun: **Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune**. A way to remember: My Very Easy Method Just Speeds Up Naming.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "☿",
+        "Mercury"
+       ],
+       [
+        "♀",
+        "Venus"
+       ],
+       [
+        "🌍",
+        "Earth"
+       ],
+       [
+        "🔴",
+        "Mars"
+       ],
+       [
+        "🟠",
+        "Jupiter"
+       ],
+       [
+        "🪐",
+        "Saturn"
+       ],
+       [
+        "🔵",
+        "Uranus"
+       ],
+       [
+        "🔷",
+        "Neptune"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Rocky and gas giants",
+     "p": "The four inner planets are small and rocky. Jupiter and Saturn are giant balls of gas; Uranus and Neptune are giant icy planets. Jupiter is the biggest planet."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What is the Sun?",
+     "options": [
+      "A star",
+      "A planet",
+      "A moon",
+      "A comet"
+     ],
+     "answer": 0,
+     "hint": "It makes its own light.",
+     "explain": "The Sun is a star, the closest one to Earth."
+    },
+    {
+     "type": "mc",
+     "q": "How many planets orbit the Sun?",
+     "options": [
+      "8",
+      "9",
+      "7",
+      "12"
+     ],
+     "answer": 0,
+     "hint": "Pluto is now called a dwarf planet.",
+     "explain": "There are eight planets. Pluto was reclassified as a dwarf planet in 2006."
+    },
+    {
+     "type": "mc",
+     "q": "Which planet is closest to the Sun?",
+     "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Neptune"
+     ],
+     "answer": 0,
+     "hint": "My Very Easy Method...",
+     "explain": "Mercury is the closest planet to the Sun."
+    },
+    {
+     "type": "mc",
+     "q": "Which is the largest planet?",
+     "options": [
+      "Jupiter",
+      "Earth",
+      "Saturn",
+      "Mars"
+     ],
+     "answer": 0,
+     "hint": "It's a gas giant, the fifth planet from the Sun.",
+     "explain": "Jupiter is the biggest planet in our solar system."
+    },
+    {
+     "type": "mc",
+     "q": "Which planet is third from the Sun?",
+     "options": [
+      "Earth",
+      "Mars",
+      "Venus",
+      "Jupiter"
+     ],
+     "answer": 0,
+     "hint": "Mercury, Venus, ...",
+     "explain": "The order starts Mercury, Venus, Earth, so Earth is third."
+    }
+   ]
+  },
+  {
+   "slug": "day-night-and-years",
+   "title": "Day, night and years",
+   "blurb": "Spinning and orbiting.",
+   "learn": [
+    {
+     "h": "Day and night",
+     "p": "The Earth **spins** on its axis once every **24 hours**. The side facing the Sun has day; the side facing away has night. The Sun seems to move across the sky, but really it is the Earth turning.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🌍",
+        "Earth spins"
+       ],
+       [
+        "☀️",
+        "day side"
+       ],
+       [
+        "🌙",
+        "night side"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "A year",
+     "p": "The Earth **orbits** the Sun once every **365¼ days**: one year. The extra quarter days add up, so every four years we have a **leap year** of 366 days."
+    },
+    {
+     "h": "Sunrise and sunset",
+     "p": "The Earth spins towards the east, so the Sun appears to rise in the **east** and set in the **west**."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Why do we have day and night?",
+     "options": [
+      "The Earth spins on its axis",
+      "The Sun goes round the Earth",
+      "The Moon blocks the Sun",
+      "Clouds cover the Sun"
+     ],
+     "answer": 0,
+     "hint": "What does the Earth do every 24 hours?",
+     "explain": "As the Earth spins, each place turns towards the Sun (day) and away from it (night)."
+    },
+    {
+     "type": "mc",
+     "q": "How long does the Earth take to spin once?",
+     "options": [
+      "About 24 hours",
+      "About 1 hour",
+      "About 365 days",
+      "About 28 days"
+     ],
+     "answer": 0,
+     "hint": "That's one whole day and night.",
+     "explain": "The Earth spins once in about 24 hours."
+    },
+    {
+     "type": "mc",
+     "q": "How long does the Earth take to orbit the Sun once?",
+     "options": [
+      "About 365 days",
+      "24 hours",
+      "28 days",
+      "10 years"
+     ],
+     "answer": 0,
+     "hint": "That's one year.",
+     "explain": "One orbit takes about 365¼ days, which is a year."
+    },
+    {
+     "type": "mc",
+     "q": "In which direction does the Sun appear to rise?",
+     "options": [
+      "East",
+      "West",
+      "North",
+      "South"
+     ],
+     "answer": 0,
+     "hint": "It sets in the west.",
+     "explain": "Because the Earth spins towards the east, the Sun appears to rise in the east."
+    },
+    {
+     "type": "mc",
+     "q": "Why do we have a leap year every four years?",
+     "options": [
+      "The orbit takes about 365¼ days, so the extra quarters add up to a day",
+      "The Earth speeds up",
+      "To give February a holiday",
+      "Because the Moon is late"
+     ],
+     "answer": 0,
+     "hint": "Four quarters make one whole.",
+     "explain": "Four extra quarter days make one extra day, added as 29 February."
+    }
+   ]
+  },
+  {
+   "slug": "the-moon",
+   "title": "The Moon",
+   "blurb": "Orbits, phases and craters.",
+   "learn": [
+    {
+     "h": "Our Moon",
+     "p": "The Moon is a ball of rock that **orbits the Earth** about once a month (about 27 days). It does not make light: it **reflects** sunlight."
+    },
+    {
+     "h": "Phases",
+     "p": "We always see the sunlit half of the Moon from different angles as it orbits, so it seems to change shape: new moon, crescent, half moon, gibbous, **full moon**, and back again in about **29½ days**.",
+     "fig": {
+      "type": "pics",
+      "items": [
+       [
+        "🌑",
+        "new"
+       ],
+       [
+        "🌒",
+        "crescent"
+       ],
+       [
+        "🌓",
+        "half"
+       ],
+       [
+        "🌔",
+        "gibbous"
+       ],
+       [
+        "🌕",
+        "full"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Craters",
+     "p": "The Moon is covered in **craters** made by rocks from space crashing into it. There is no air or wind there to wear them away."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What does the Moon orbit?",
+     "options": [
+      "The Earth",
+      "The Sun only",
+      "Mars",
+      "Nothing"
+     ],
+     "answer": 0,
+     "hint": "It's our nearest neighbour.",
+     "explain": "The Moon orbits the Earth (and travels round the Sun with us)."
+    },
+    {
+     "type": "mc",
+     "q": "Why does the Moon shine?",
+     "options": [
+      "It reflects light from the Sun",
+      "It is on fire",
+      "It is a star",
+      "It makes its own electricity"
+     ],
+     "answer": 0,
+     "hint": "The Moon is made of rock.",
+     "explain": "The Moon reflects sunlight; it makes no light of its own."
+    },
+    {
+     "type": "mc",
+     "q": "Why does the Moon seem to change shape?",
+     "options": [
+      "We see different amounts of its sunlit half as it orbits",
+      "The Earth's shadow eats it",
+      "It really changes shape",
+      "Clouds cover parts of it"
+     ],
+     "answer": 0,
+     "hint": "Half the Moon is always lit by the Sun.",
+     "explain": "As the Moon orbits, we see more or less of its sunlit side. These are the phases."
+    },
+    {
+     "type": "mc",
+     "q": "About how long is it from one full moon to the next?",
+     "options": [
+      "About 29½ days",
+      "1 day",
+      "1 week",
+      "1 year"
+     ],
+     "answer": 0,
+     "hint": "About a month.",
+     "explain": "The Moon's phases repeat about every 29½ days."
+    },
+    {
+     "type": "mc",
+     "q": "What made the craters on the Moon?",
+     "options": [
+      "Rocks from space crashing into it",
+      "Volcanoes only",
+      "Astronauts digging",
+      "Rivers"
+     ],
+     "answer": 0,
+     "hint": "They are round holes of all sizes.",
+     "explain": "Meteorites hit the Moon and made craters, and with no wind or rain they stay for billions of years."
+    }
+   ]
+  }
+ ],
+ "seo_title": "KS2 Earth and space: planets, day and night, the Moon (Year 5 science)"
+}

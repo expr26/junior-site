@@ -39,8 +39,11 @@
   var form = card.querySelector('form'), inp = document.getElementById('potw-in'), fb = document.getElementById('potw-fb');
   var tries = 0, hinted = false, done = false;
   card.querySelector('.potw-hint').addEventListener('toggle', function () { hinted = true; });
+  var unit = (card.getAttribute('data-u') || '').toLowerCase().replace(/\s/g, '');
   function norm(s) {
-    return String(s).toLowerCase().replace(/[£\s,]|cm²|cm2|cm|km\/h|kmh|sheep|ways|years?|p$/g, '').replace(/\.0+$/, '');
+    s = String(s).toLowerCase().replace(/\s/g, '');
+    if (unit && unit !== '£' && s.slice(-unit.length) === unit) s = s.slice(0, -unit.length);
+    return s.replace(/[£,°]|cm²|cm2|cm|km\/h|kmh|sheep|ways|years?|days?|p$/g, '').replace(/\.0+$/, '');
   }
   var S0 = window.JG && JG.state();
   if (S0 && S0.potw && S0.potw[slug]) { fb.hidden = false; fb.className = 'q-feedback good'; fb.textContent = '✅ You have already solved this one. Well done!'; }

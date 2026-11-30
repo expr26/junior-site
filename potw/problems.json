@@ -2,124 +2,739 @@
   "start": "2026-11-30",
   "weeks": [
     {
-      "junior": {"slug": "cracker-share", "title": "Cracker share",
+      "junior": {
+        "slug": "cracker-share",
+        "title": "Cracker share",
         "q": "A box holds 6 Christmas crackers. Gran buys 5 boxes, but 3 crackers are torn and go in the bin. 9 people share the good crackers equally. How many crackers does each person get?",
-        "a": ["3"], "hint": "First find how many crackers there are altogether, then take away the torn ones.",
-        "solution": "5 boxes of 6 is 30 crackers. 30 − 3 torn = 27 good crackers. 27 ÷ 9 = **3 each**."},
-      "senior": {"slug": "five-odd-numbers", "title": "Five odd numbers",
+        "a": [
+          "3"
+        ],
+        "hint": "First find how many crackers there are altogether, then take away the torn ones.",
+        "solution": "5 boxes of 6 is 30 crackers. 30 − 3 torn = 27 good crackers. 27 ÷ 9 = **3 each**."
+      },
+      "senior": {
+        "slug": "five-odd-numbers",
+        "title": "Five odd numbers",
         "q": "Five odd numbers come one after another (like 7, 9, 11, 13, 15). They add up to 85. What is the largest of the five?",
-        "a": ["21"], "hint": "The middle number is the average of the five numbers.",
-        "solution": "The middle number is 85 ÷ 5 = 17. The numbers go up in twos: 13, 15, 17, 19, 21. Check: 13 + 15 + 17 + 19 + 21 = 85. The largest is **21**."}
+        "a": [
+          "21"
+        ],
+        "hint": "The middle number is the average of the five numbers.",
+        "solution": "The middle number is 85 ÷ 5 = 17. The numbers go up in twos: 13, 15, 17, 19, 21. Check: 13 + 15 + 17 + 19 + 21 = 85. The largest is **21**."
+      }
     },
     {
-      "junior": {"slug": "swap-the-digits", "title": "Swap the digits",
+      "junior": {
+        "slug": "swap-the-digits",
+        "title": "Swap the digits",
         "q": "I am a two-digit number. My two digits add up to 11. If you swap my digits round, the new number is 27 more than me. What number am I?",
-        "a": ["47"], "hint": "List the two-digit numbers whose digits add up to 11: 29, 38, 47, 56... Try swapping each one.",
-        "solution": "The numbers with digits that add to 11 are 29, 38, 47, 56, 65, 74, 83 and 92. Swapping 47 gives 74, and 74 − 47 = 27. So I am **47**."},
-      "senior": {"slug": "last-digit-of-a-power", "title": "Last digit of a power",
+        "a": [
+          "47"
+        ],
+        "hint": "List the two-digit numbers whose digits add up to 11: 29, 38, 47, 56... Try swapping each one.",
+        "solution": "The numbers with digits that add to 11 are 29, 38, 47, 56, 65, 74, 83 and 92. Swapping 47 gives 74, and 74 − 47 = 27. So I am **47**."
+      },
+      "senior": {
+        "slug": "last-digit-of-a-power",
+        "title": "Last digit of a power",
         "q": "What is the last digit of 7 to the power 2026 (7 multiplied by itself 2026 times)?",
-        "a": ["9"], "hint": "Work out the last digits of 7, 7², 7³, 7⁴, 7⁵... Do you see a pattern?",
-        "solution": "The last digits of 7, 7², 7³, 7⁴ are 7, 9, 3, 1, and then the pattern repeats every 4. 2026 ÷ 4 = 506 remainder 2, so 7²⁰²⁶ ends the same way as 7², which is 49. The last digit is **9**."}
+        "a": [
+          "9"
+        ],
+        "hint": "Work out the last digits of 7, 7², 7³, 7⁴, 7⁵... Do you see a pattern?",
+        "solution": "The last digits of 7, 7², 7³, 7⁴ are 7, 9, 3, 1, and then the pattern repeats every 4. 2026 ÷ 4 = 506 remainder 2, so 7²⁰²⁶ ends the same way as 7², which is 49. The last digit is **9**."
+      }
     },
     {
-      "junior": {"slug": "heads-and-legs", "title": "Heads and legs",
+      "junior": {
+        "slug": "heads-and-legs",
+        "title": "Heads and legs",
         "q": "On a farm there are some hens and some sheep. Altogether they have 10 heads and 28 legs. How many sheep are there?",
-        "a": ["4"], "hint": "Imagine all 10 animals are hens. How many legs would that be? Where do the extra legs come from?",
-        "solution": "If all 10 animals were hens there would be 20 legs. There are 28, so 8 legs are extra. Each sheep has 2 more legs than a hen, so there are 8 ÷ 2 = **4 sheep** (and 6 hens). Check: 4 × 4 + 6 × 2 = 16 + 12 = 28."},
-      "senior": {"slug": "rectangle-perimeter", "title": "Long and thin",
+        "a": [
+          "4"
+        ],
+        "hint": "Imagine all 10 animals are hens. How many legs would that be? Where do the extra legs come from?",
+        "solution": "If all 10 animals were hens there would be 20 legs. There are 28, so 8 legs are extra. Each sheep has 2 more legs than a hen, so there are 8 ÷ 2 = **4 sheep** (and 6 hens). Check: 4 × 4 + 6 × 2 = 16 + 12 = 28."
+      },
+      "senior": {
+        "slug": "rectangle-perimeter",
+        "title": "Long and thin",
         "q": "A rectangle has a perimeter of 30 cm. Its length is twice its width. What is its area in cm²?",
-        "a": ["50"], "unit": "cm²", "hint": "Call the width w. Then the length is 2w. Write the perimeter using w.",
-        "solution": "The perimeter is w + 2w + w + 2w = 6w = 30, so w = 5 cm and the length is 10 cm. Area = 10 × 5 = **50 cm²**."}
+        "a": [
+          "50"
+        ],
+        "unit": "cm²",
+        "hint": "Call the width w. Then the length is 2w. Write the perimeter using w.",
+        "solution": "The perimeter is w + 2w + w + 2w = 6w = 30, so w = 5 cm and the length is 10 cm. Area = 10 × 5 = **50 cm²**."
+      }
     },
     {
-      "junior": {"slug": "matchstick-squares", "title": "Matchstick squares",
+      "junior": {
+        "slug": "matchstick-squares",
+        "title": "Matchstick squares",
         "q": "Matchsticks make a row of squares. 1 square needs 4 matchsticks, 2 squares need 7, and 3 squares need 10. How many matchsticks do you need for a row of 10 squares?",
-        "a": ["31"], "hint": "Each new square adds the same number of matchsticks. How many?",
-        "solution": "Each new square shares one side with the square before, so it adds 3 matchsticks. 10 squares need 4 + 9 × 3 = 4 + 27 = **31** matchsticks. (Or: 3 × 10 + 1 = 31.)"},
-      "senior": {"slug": "threes-and-fives", "title": "Threes and fives",
+        "a": [
+          "31"
+        ],
+        "hint": "Each new square adds the same number of matchsticks. How many?",
+        "solution": "Each new square shares one side with the square before, so it adds 3 matchsticks. 10 squares need 4 + 9 × 3 = 4 + 27 = **31** matchsticks. (Or: 3 × 10 + 1 = 31.)"
+      },
+      "senior": {
+        "slug": "threes-and-fives",
+        "title": "Threes and fives",
         "q": "How many whole numbers from 1 to 100 can be divided exactly by 3 or by 5 (or by both)?",
-        "a": ["47"], "hint": "Count the multiples of 3, then the multiples of 5. Which numbers have you counted twice?",
-        "solution": "There are 33 multiples of 3 (3 to 99) and 20 multiples of 5 (5 to 100). The multiples of 15 (15, 30, 45, 60, 75, 90) are counted twice, so take away 6. 33 + 20 − 6 = **47**."}
+        "a": [
+          "47"
+        ],
+        "hint": "Count the multiples of 3, then the multiples of 5. Which numbers have you counted twice?",
+        "solution": "There are 33 multiples of 3 (3 to 99) and 20 multiples of 5 (5 to 100). The multiples of 15 (15, 30, 45, 60, 75, 90) are counted twice, so take away 6. 33 + 20 − 6 = **47**."
+      }
     },
     {
-      "junior": {"slug": "page-numbers", "title": "Page numbers",
+      "junior": {
+        "slug": "page-numbers",
+        "title": "Page numbers",
         "q": "A small book has its pages numbered from 1 to 30. How many digits are printed altogether? (Page 7 uses 1 digit, page 12 uses 2 digits.)",
-        "a": ["51"], "hint": "Count the pages with 1 digit and the pages with 2 digits separately.",
-        "solution": "Pages 1 to 9 use 1 digit each: 9 digits. Pages 10 to 30 are 21 pages with 2 digits each: 42 digits. 9 + 42 = **51** digits."},
-      "senior": {"slug": "polygon-angles", "title": "Mystery polygon",
+        "a": [
+          "51"
+        ],
+        "hint": "Count the pages with 1 digit and the pages with 2 digits separately.",
+        "solution": "Pages 1 to 9 use 1 digit each: 9 digits. Pages 10 to 30 are 21 pages with 2 digits each: 42 digits. 9 + 42 = **51** digits."
+      },
+      "senior": {
+        "slug": "polygon-angles",
+        "title": "Mystery polygon",
         "q": "Each inside angle of a regular polygon is 140°. How many sides does the polygon have?",
-        "a": ["9"], "hint": "Look at the outside (exterior) angles. What do they always add up to?",
-        "solution": "Each exterior angle is 180° − 140° = 40°. The exterior angles of any polygon add up to 360°, so there are 360 ÷ 40 = **9 sides** (a nonagon)."}
+        "a": [
+          "9"
+        ],
+        "hint": "Look at the outside (exterior) angles. What do they always add up to?",
+        "solution": "Each exterior angle is 180° − 140° = 40°. The exterior angles of any polygon add up to 360°, so there are 360 ÷ 40 = **9 sides** (a nonagon)."
+      }
     },
     {
-      "junior": {"slug": "twos-and-fives", "title": "Twos and fives",
+      "junior": {
+        "slug": "twos-and-fives",
+        "title": "Twos and fives",
         "q": "You only have 2p and 5p coins (lots of each). How many different ways can you make exactly 20p? (The order of the coins does not matter.)",
-        "a": ["3"], "hint": "Try using no 5p coins, then one 5p coin, then two, and so on. Can the rest be made with 2p coins?",
-        "solution": "0 × 5p: ten 2p coins ✔. 1 × 5p leaves 15p, which is odd, so no. 2 × 5p leaves 10p: five 2p coins ✔. 3 × 5p leaves 5p, odd, so no. 4 × 5p makes 20p ✔. That is **3 ways**."},
-      "senior": {"slug": "average-speed", "title": "Average speed",
+        "a": [
+          "3"
+        ],
+        "hint": "Try using no 5p coins, then one 5p coin, then two, and so on. Can the rest be made with 2p coins?",
+        "solution": "0 × 5p: ten 2p coins ✔. 1 × 5p leaves 15p, which is odd, so no. 2 × 5p leaves 10p: five 2p coins ✔. 3 × 5p leaves 5p, odd, so no. 4 × 5p makes 20p ✔. That is **3 ways**."
+      },
+      "senior": {
+        "slug": "average-speed",
+        "title": "Average speed",
         "q": "A train goes 120 km at 60 km/h, then another 120 km at 40 km/h. What is its average speed for the whole journey, in km/h?",
-        "a": ["48"], "unit": "km/h", "hint": "It is not 50! Find the total time first.",
-        "solution": "The first part takes 120 ÷ 60 = 2 hours and the second takes 120 ÷ 40 = 3 hours. 240 km in 5 hours is 240 ÷ 5 = **48 km/h**. The answer is less than 50 because the train spends longer going slowly."}
+        "a": [
+          "48"
+        ],
+        "unit": "km/h",
+        "hint": "It is not 50! Find the total time first.",
+        "solution": "The first part takes 120 ÷ 60 = 2 hours and the second takes 120 ÷ 40 = 3 hours. 240 km in 5 hours is 240 ÷ 5 = **48 km/h**. The answer is less than 50 because the train spends longer going slowly."
+      }
     },
     {
-      "junior": {"slug": "three-times-as-old", "title": "Three times as old",
+      "junior": {
+        "slug": "three-times-as-old",
+        "title": "Three times as old",
         "q": "Mia is 3 times as old as her brother. In 4 years' time she will be twice as old as him. How old is Mia now?",
-        "a": ["12"], "hint": "Try some ages for the brother: 1, 2, 3, 4... and check both facts.",
-        "solution": "If her brother is 4, Mia is 12. In 4 years they will be 8 and 16, and 16 is twice 8 ✔. So Mia is **12**."},
-      "senior": {"slug": "sum-and-product", "title": "Sum and product",
+        "a": [
+          "12"
+        ],
+        "hint": "Try some ages for the brother: 1, 2, 3, 4... and check both facts.",
+        "solution": "If her brother is 4, Mia is 12. In 4 years they will be 8 and 16, and 16 is twice 8 ✔. So Mia is **12**."
+      },
+      "senior": {
+        "slug": "sum-and-product",
+        "title": "Sum and product",
         "q": "Two whole numbers add up to 20 and multiply to make 91. What is the difference between them?",
-        "a": ["6"], "hint": "Which pairs of numbers multiply to make 91?",
-        "solution": "91 = 7 × 13, and 7 + 13 = 20 ✔. The difference is 13 − 7 = **6**."}
+        "a": [
+          "6"
+        ],
+        "hint": "Which pairs of numbers multiply to make 91?",
+        "solution": "91 = 7 × 13, and 7 + 13 = 20 ✔. The difference is 13 − 7 = **6**."
+      }
     },
     {
-      "junior": {"slug": "rectangles-in-a-strip", "title": "Hidden rectangles",
+      "junior": {
+        "slug": "rectangles-in-a-strip",
+        "title": "Hidden rectangles",
         "q": "A strip is made of 3 squares in a row. How many rectangles can you find in it altogether? (A square counts as a rectangle.)",
-        "a": ["6"], "hint": "Count rectangles 1 square long, then 2 squares long, then 3 squares long.",
-        "solution": "1 square long: 3. 2 squares long: 2. 3 squares long: 1. Total 3 + 2 + 1 = **6** rectangles."},
-      "senior": {"slug": "up-then-down", "title": "Up then down",
+        "a": [
+          "6"
+        ],
+        "hint": "Count rectangles 1 square long, then 2 squares long, then 3 squares long.",
+        "solution": "1 square long: 3. 2 squares long: 2. 3 squares long: 1. Total 3 + 2 + 1 = **6** rectangles."
+      },
+      "senior": {
+        "slug": "up-then-down",
+        "title": "Up then down",
         "q": "A jacket costs £50. The price goes up by 20%, then the new price goes down by 20%. What is the final price in pounds?",
-        "a": ["48"], "unit": "£", "hint": "The 20% off is 20% of the new, bigger price.",
-        "solution": "20% of £50 is £10, so the price goes up to £60. 20% of £60 is £12, so it goes down to £60 − £12 = **£48**. It does not get back to £50."}
+        "a": [
+          "48"
+        ],
+        "unit": "£",
+        "hint": "The 20% off is 20% of the new, bigger price.",
+        "solution": "20% of £50 is £10, so the price goes up to £60. 20% of £60 is £12, so it goes down to £60 − £12 = **£48**. It does not get back to £50."
+      }
     },
     {
-      "junior": {"slug": "handshakes", "title": "Handshakes",
+      "junior": {
+        "slug": "handshakes",
+        "title": "Handshakes",
         "q": "5 friends meet at a party. Each friend shakes hands once with every other friend. How many handshakes are there altogether?",
-        "a": ["10"], "hint": "The first friend shakes 4 hands. How many new handshakes does the second friend make?",
-        "solution": "The first friend shakes 4 hands, the second makes 3 new handshakes, the third 2 new, the fourth 1 new. 4 + 3 + 2 + 1 = **10** handshakes."},
-      "senior": {"slug": "zeros-at-the-end", "title": "Zeros at the end",
+        "a": [
+          "10"
+        ],
+        "hint": "The first friend shakes 4 hands. How many new handshakes does the second friend make?",
+        "solution": "The first friend shakes 4 hands, the second makes 3 new handshakes, the third 2 new, the fourth 1 new. 4 + 3 + 2 + 1 = **10** handshakes."
+      },
+      "senior": {
+        "slug": "zeros-at-the-end",
+        "title": "Zeros at the end",
         "q": "25! means 25 × 24 × 23 × ... × 2 × 1. How many zeros are at the end of this number?",
-        "a": ["6"], "hint": "Each zero at the end comes from a 10 = 2 × 5. There are plenty of 2s. Count the 5s.",
-        "solution": "The multiples of 5 up to 25 are 5, 10, 15, 20 and 25. Each gives one 5, and 25 = 5 × 5 gives an extra one: 6 fives. There are more than enough 2s to pair with them, so there are **6** zeros."}
+        "a": [
+          "6"
+        ],
+        "hint": "Each zero at the end comes from a 10 = 2 × 5. There are plenty of 2s. Count the 5s.",
+        "solution": "The multiples of 5 up to 25 are 5, 10, 15, 20 and 25. Each gives one 5, and 25 = 5 × 5 gives an extra one: 6 fives. There are more than enough 2s to pair with them, so there are **6** zeros."
+      }
     },
     {
-      "junior": {"slug": "half-and-a-third", "title": "Half and a third",
+      "junior": {
+        "slug": "half-and-a-third",
+        "title": "Half and a third",
         "q": "Half of a number is 3 more than a third of the same number. What is the number?",
-        "a": ["18"], "hint": "Try numbers that you can halve and divide by 3, like 6, 12, 18...",
-        "solution": "Half of 18 is 9, and a third of 18 is 6. 9 is 3 more than 6 ✔. The number is **18**."},
-      "senior": {"slug": "remainder-one", "title": "Remainder one",
+        "a": [
+          "18"
+        ],
+        "hint": "Try numbers that you can halve and divide by 3, like 6, 12, 18...",
+        "solution": "Half of 18 is 9, and a third of 18 is 6. 9 is 3 more than 6 ✔. The number is **18**."
+      },
+      "senior": {
+        "slug": "remainder-one",
+        "title": "Remainder one",
         "q": "What is the smallest whole number bigger than 1 that leaves a remainder of 1 when you divide it by 2, by 3, by 4, by 5 and by 6?",
-        "a": ["61"], "hint": "One less than the number divides exactly by 2, 3, 4, 5 and 6.",
-        "solution": "One less than the number must be a common multiple of 2, 3, 4, 5 and 6. The smallest is 60. So the number is **61**."}
+        "a": [
+          "61"
+        ],
+        "hint": "One less than the number divides exactly by 2, 3, 4, 5 and 6.",
+        "solution": "One less than the number must be a common multiple of 2, 3, 4, 5 and 6. The smallest is 60. So the number is **61**."
+      }
     },
     {
-      "junior": {"slug": "sweets-left", "title": "Sweets left",
+      "junior": {
+        "slug": "sweets-left",
+        "title": "Sweets left",
         "q": "Sam eats half of his sweets, then eats 2 more. Now he has 5 sweets left. How many sweets did he have at the start?",
-        "a": ["14"], "hint": "Work backwards from the end.",
-        "solution": "Before eating the 2, he had 5 + 2 = 7. That was half of his sweets, so at the start he had 7 × 2 = **14**. Check: half of 14 is 7, then 7 − 2 = 5 ✔."},
-      "senior": {"slug": "lucky-seven", "title": "Lucky seven",
+        "a": [
+          "14"
+        ],
+        "hint": "Work backwards from the end.",
+        "solution": "Before eating the 2, he had 5 + 2 = 7. That was half of his sweets, so at the start he had 7 × 2 = **14**. Check: half of 14 is 7, then 7 − 2 = 5 ✔."
+      },
+      "senior": {
+        "slug": "lucky-seven",
+        "title": "Lucky seven",
         "q": "You roll two fair six-sided dice and add the scores. What is the probability that the total is 7? Give your answer as a fraction in its simplest form, like 1/4.",
-        "a": ["1/6"], "hint": "There are 6 × 6 = 36 equally likely results. How many of them add up to 7?",
-        "solution": "The pairs that make 7 are (1,6), (2,5), (3,4), (4,3), (5,2) and (6,1): 6 out of 36. 6/36 simplifies to **1/6**."}
+        "a": [
+          "1/6"
+        ],
+        "hint": "There are 6 × 6 = 36 equally likely results. How many of them add up to 7?",
+        "solution": "The pairs that make 7 are (1,6), (2,5), (3,4), (4,3), (5,2) and (6,1): 6 out of 36. 6/36 simplifies to **1/6**."
+      }
     },
     {
-      "junior": {"slug": "palindromes", "title": "Palindrome hunt",
+      "junior": {
+        "slug": "palindromes",
+        "title": "Palindrome hunt",
         "q": "A palindrome reads the same forwards and backwards, like 121. How many palindromes are there between 100 and 200?",
-        "a": ["10"], "hint": "They all start and end with 1. What can go in the middle?",
-        "solution": "They look like 1_1. The middle digit can be anything from 0 to 9: 101, 111, 121, ... 191. That is **10** palindromes."},
-      "senior": {"slug": "square-from-diagonal", "title": "Square from a diagonal",
+        "a": [
+          "10"
+        ],
+        "hint": "They all start and end with 1. What can go in the middle?",
+        "solution": "They look like 1_1. The middle digit can be anything from 0 to 9: 101, 111, 121, ... 191. That is **10** palindromes."
+      },
+      "senior": {
+        "slug": "square-from-diagonal",
+        "title": "Square from a diagonal",
         "q": "A square has a diagonal 8 cm long. What is the area of the square in cm²?",
-        "a": ["32"], "unit": "cm²", "hint": "The two diagonals cut the square into 4 identical right-angled triangles.",
-        "solution": "The diagonals cross at the middle and cut the square into 4 triangles, each with base and height 4 cm. Each has area ½ × 4 × 4 = 8 cm², so the square is 4 × 8 = **32 cm²**. (Or with Pythagoras: side² + side² = 8² = 64, so side² = 32.)"}
+        "a": [
+          "32"
+        ],
+        "unit": "cm²",
+        "hint": "The two diagonals cut the square into 4 identical right-angled triangles.",
+        "solution": "The diagonals cross at the middle and cut the square into 4 triangles, each with base and height 4 cm. Each has area ½ × 4 × 4 = 8 cm², so the square is 4 × 8 = **32 cm²**. (Or with Pythagoras: side² + side² = 8² = 64, so side² = 32.)"
+      }
+    },
+    {
+      "junior": {
+        "slug": "minibeast-legs",
+        "title": "Minibeast legs",
+        "q": "In a garden there are 3 spiders and 4 beetles. A spider has 8 legs and a beetle has 6 legs. How many legs are there altogether?",
+        "a": [
+          "48"
+        ],
+        "hint": "Work out the spiders' legs and the beetles' legs separately.",
+        "solution": "3 spiders: 3 × 8 = 24 legs. 4 beetles: 4 × 6 = 24 legs. Altogether 24 + 24 = **48** legs."
+      },
+      "senior": {
+        "slug": "next-door-numbers",
+        "title": "Next-door numbers",
+        "q": "Two whole numbers next to each other (like 7 and 8) multiply to make 156. What do they add up to?",
+        "a": [
+          "25"
+        ],
+        "hint": "156 is between 12 × 12 = 144 and 13 × 13 = 169.",
+        "solution": "12 × 13 = 156, so the numbers are 12 and 13. 12 + 13 = **25**."
+      }
+    },
+    {
+      "junior": {
+        "slug": "missing-digit",
+        "title": "Missing digit",
+        "q": "One digit is missing: 4□ × 3 = 138. What is the missing digit?",
+        "a": [
+          "6"
+        ],
+        "hint": "Work backwards: 138 ÷ 3.",
+        "solution": "138 ÷ 3 = 46, so the missing digit is **6**. Check: 46 × 3 = 138."
+      },
+      "senior": {
+        "slug": "new-arrival",
+        "title": "New arrival",
+        "q": "The mean age of 4 children is 9. A fifth child joins the group and the mean age goes up to 10. How old is the fifth child?",
+        "a": [
+          "14"
+        ],
+        "hint": "Work out the total of the ages before and after.",
+        "solution": "Before: 4 × 9 = 36 years in total. After: 5 × 10 = 50. The new child is 50 − 36 = **14**.",
+        "unit": "years"
+      }
+    },
+    {
+      "junior": {
+        "slug": "bedtime-reading",
+        "title": "Bedtime reading",
+        "q": "Ali reads 12 pages of his book every night. The book has 150 pages. How many nights does he need to finish it?",
+        "a": [
+          "13"
+        ],
+        "hint": "12 nights is not quite enough. Why?",
+        "solution": "After 12 nights he has read 12 × 12 = 144 pages, with 6 still to go. So he needs **13** nights.",
+        "unit": "nights"
+      },
+      "senior": {
+        "slug": "ladder-on-a-wall",
+        "title": "Ladder on a wall",
+        "q": "A ladder 5 m long leans against a wall. Its foot is 3 m from the bottom of the wall. How high up the wall does the ladder reach?",
+        "a": [
+          "4"
+        ],
+        "hint": "The wall, the ground and the ladder make a right-angled triangle. Use Pythagoras.",
+        "solution": "height² + 3² = 5², so height² = 25 − 9 = 16 and the height is **4 m**.",
+        "unit": "m"
+      }
+    },
+    {
+      "junior": {
+        "slug": "one-to-twenty",
+        "title": "One to twenty",
+        "q": "What do you get if you add up all the whole numbers from 1 to 20?",
+        "a": [
+          "210"
+        ],
+        "hint": "Pair them up: 1 + 20, 2 + 19, 3 + 18...",
+        "solution": "Each pair (1 + 20, 2 + 19, ...) makes 21, and there are 10 pairs. 10 × 21 = **210**."
+      },
+      "senior": {
+        "slug": "sharing-sweets",
+        "title": "Sharing sweets",
+        "q": "Amy and Ben share some sweets in the ratio 3 : 5. Ben gets 20 more sweets than Amy. How many sweets are there altogether?",
+        "a": [
+          "80"
+        ],
+        "hint": "Ben has 2 more parts than Amy. What is one part worth?",
+        "solution": "The difference is 5 − 3 = 2 parts, which is 20 sweets, so 1 part = 10. Altogether 8 parts = **80** sweets."
+      }
+    },
+    {
+      "junior": {
+        "slug": "three-oclock",
+        "title": "Three o'clock",
+        "q": "What is the angle between the hour hand and the minute hand of a clock at exactly 3 o'clock?",
+        "a": [
+          "90"
+        ],
+        "hint": "Where do the two hands point?",
+        "solution": "The minute hand points at 12 and the hour hand at 3: a quarter of a turn. A quarter of 360° is **90°**.",
+        "unit": "°"
+      },
+      "senior": {
+        "slug": "half-past-two",
+        "title": "Half past two",
+        "q": "What is the smaller angle between the hands of a clock at 2:30?",
+        "a": [
+          "105"
+        ],
+        "hint": "The hour hand is not pointing at the 2. It is halfway between 2 and 3.",
+        "solution": "Each hour mark is 30° apart. The minute hand is at 6 (180° from 12). The hour hand is halfway between 2 and 3, at 2.5 × 30 = 75°. The angle is 180 − 75 = **105°**.",
+        "unit": "°"
+      }
+    },
+    {
+      "junior": {
+        "slug": "biscuit-packs",
+        "title": "Biscuit packs",
+        "q": "Biscuits come in packs of 8. Mr Patel needs 50 biscuits for a party. How many packs must he buy?",
+        "a": [
+          "7"
+        ],
+        "hint": "6 packs is 48 biscuits. Is that enough?",
+        "solution": "6 packs give only 48 biscuits, so he needs **7** packs (56 biscuits, with 6 spare).",
+        "unit": "packs"
+      },
+      "senior": {
+        "slug": "savings-grow",
+        "title": "Savings grow",
+        "q": "£200 is put in a savings account that pays 5% interest each year, added at the end of the year. How much is in the account after 2 years?",
+        "a": [
+          "220.50",
+          "220.5"
+        ],
+        "hint": "In year 2 you get interest on the interest too.",
+        "solution": "After 1 year: 5% of £200 is £10, so £210. After 2 years: 5% of £210 is £10.50, so **£220.50**.",
+        "unit": "£"
+      }
+    },
+    {
+      "junior": {
+        "slug": "triangle-numbers",
+        "title": "Triangle numbers",
+        "q": "The triangle numbers are 1, 3, 6, 10, 15... (each one adds the next counting number). What is the 10th triangle number?",
+        "a": [
+          "55"
+        ],
+        "hint": "Keep adding: + 6, + 7, + 8...",
+        "solution": "15 + 6 = 21, + 7 = 28, + 8 = 36, + 9 = 45, + 10 = **55**. (It is also 1 + 2 + ... + 10.)"
+      },
+      "senior": {
+        "slug": "fiftieth-term",
+        "title": "The 50th term",
+        "q": "A sequence goes 5, 8, 11, 14, ... What is its 50th term?",
+        "a": [
+          "152"
+        ],
+        "hint": "Find the rule for the nth term: it goes up by 3 each time.",
+        "solution": "The nth term is 3n + 2 (check: n = 1 gives 5). The 50th term is 3 × 50 + 2 = **152**."
+      }
+    },
+    {
+      "junior": {
+        "slug": "painted-cube",
+        "title": "Painted cube",
+        "q": "A big cube is painted red all over, then cut into 27 small cubes (3 by 3 by 3). How many small cubes have exactly 2 red faces?",
+        "a": [
+          "12"
+        ],
+        "hint": "Small cubes with 2 painted faces sit on the edges of the big cube, but not at the corners.",
+        "solution": "A cube has 12 edges, and each edge has one small cube that is not a corner. Those have exactly 2 red faces: **12** cubes."
+      },
+      "senior": {
+        "slug": "hidden-cubes",
+        "title": "Hidden cubes",
+        "q": "A big cube is painted all over, then cut into 64 small cubes (4 by 4 by 4). How many small cubes have no paint at all?",
+        "a": [
+          "8"
+        ],
+        "hint": "The unpainted cubes are the ones in the middle, away from every face.",
+        "solution": "Take away the outer layer on every side: the middle is a 2 by 2 by 2 cube, so **8** small cubes have no paint."
+      }
+    },
+    {
+      "junior": {
+        "slug": "fewest-coins",
+        "title": "Fewest coins",
+        "q": "Using 1p, 2p, 5p, 10p, 20p and 50p coins, what is the smallest number of coins that makes exactly 88p?",
+        "a": [
+          "6"
+        ],
+        "hint": "Start with the biggest coin you can use.",
+        "solution": "50p + 20p + 10p + 5p + 2p + 1p = 88p. That is **6** coins.",
+        "unit": "coins"
+      },
+      "senior": {
+        "slug": "apples-and-pears",
+        "title": "Apples and pears",
+        "q": "3 apples and 2 pears cost £1.30. 1 apple and 2 pears cost 70p. How much does one apple cost, in pence?",
+        "a": [
+          "30"
+        ],
+        "hint": "What is the difference between the two shopping lists?",
+        "solution": "The first list has 2 more apples than the second, and costs 130 − 70 = 60p more. So 2 apples cost 60p and one apple costs **30p**.",
+        "unit": "p"
+      }
+    },
+    {
+      "junior": {
+        "slug": "train-times",
+        "title": "Train times",
+        "q": "A train leaves at 10:45. The journey takes 1 hour 35 minutes. What time does it arrive? (Write it like 10:45.)",
+        "a": [
+          "12:20",
+          "12.20",
+          "1220"
+        ],
+        "hint": "Add the hour first, then the minutes.",
+        "solution": "10:45 + 1 hour = 11:45. Then 15 minutes gets to 12:00, and 20 more minutes gets to **12:20**."
+      },
+      "senior": {
+        "slug": "cyclist-speed",
+        "title": "Speedy cyclist",
+        "q": "A cyclist rides 18 km in 45 minutes. What is her average speed in km/h?",
+        "a": [
+          "24"
+        ],
+        "hint": "45 minutes is three quarters of an hour. How far would she go in 15 minutes?",
+        "solution": "In 15 minutes she rides 18 ÷ 3 = 6 km, so in 60 minutes she rides 4 × 6 = **24 km/h**.",
+        "unit": "km/h"
+      }
+    },
+    {
+      "junior": {
+        "slug": "square-numbers",
+        "title": "Square numbers",
+        "q": "How many square numbers are there from 1 to 100 (including 1 and 100)?",
+        "a": [
+          "10"
+        ],
+        "hint": "1 = 1 × 1, 4 = 2 × 2, 9 = 3 × 3...",
+        "solution": "1, 4, 9, 16, 25, 36, 49, 64, 81 and 100: that is **10** square numbers."
+      },
+      "senior": {
+        "slug": "prime-count",
+        "title": "Prime count",
+        "q": "How many prime numbers are there less than 30?",
+        "a": [
+          "10"
+        ],
+        "hint": "Remember: 1 is not a prime number, but 2 is.",
+        "solution": "2, 3, 5, 7, 11, 13, 17, 19, 23 and 29: **10** prime numbers."
+      }
+    },
+    {
+      "junior": {
+        "slug": "quarter-off",
+        "title": "Quarter off",
+        "q": "A toy costs £24. In the sale it has a quarter off. What is the sale price?",
+        "a": [
+          "18"
+        ],
+        "hint": "Find a quarter of £24 first.",
+        "solution": "A quarter of £24 is £6. £24 − £6 = **£18**.",
+        "unit": "£"
+      },
+      "senior": {
+        "slug": "before-the-sale",
+        "title": "Before the sale",
+        "q": "After 20% off, a coat costs £60. What was the price before the sale?",
+        "a": [
+          "75"
+        ],
+        "hint": "£60 is not 80% of £60. It is 80% of the old price.",
+        "solution": "£60 is 80% of the old price, so 10% is £60 ÷ 8 = £7.50 and 100% is **£75**. Check: 20% of £75 is £15, and £75 − £15 = £60.",
+        "unit": "£"
+      }
+    },
+    {
+      "junior": {
+        "slug": "sister-and-brother",
+        "title": "Sister and brother",
+        "q": "Ann and Bob's ages add up to 20. Ann is 4 years older than Bob. How old is Ann?",
+        "a": [
+          "12"
+        ],
+        "hint": "If they were the same age, what would each be? Now share out the difference.",
+        "solution": "Take away the extra 4: 20 − 4 = 16, shared equally gives 8. Bob is 8 and Ann is 8 + 4 = **12**.",
+        "unit": "years"
+      },
+      "senior": {
+        "slug": "triangle-on-a-grid",
+        "title": "Triangle on a grid",
+        "q": "A triangle has corners at (0, 0), (6, 0) and (0, 4), measured in cm. What is its area in cm²?",
+        "a": [
+          "12"
+        ],
+        "hint": "It is a right-angled triangle: half of a rectangle.",
+        "solution": "Base 6 cm and height 4 cm. Area = ½ × 6 × 4 = **12 cm²**.",
+        "unit": "cm²"
+      }
+    },
+    {
+      "junior": {
+        "slug": "fence-posts",
+        "title": "Fence posts",
+        "q": "A straight fence is 20 m long. There is a post at each end and a post every 2 m along it. How many posts are there?",
+        "a": [
+          "11"
+        ],
+        "hint": "Try a short fence first: a 4 m fence has posts at 0, 2 and 4 m.",
+        "solution": "There are 20 ÷ 2 = 10 gaps, and one more post than gaps: **11** posts.",
+        "unit": "posts"
+      },
+      "senior": {
+        "slug": "ratio-triangle",
+        "title": "Ratio triangle",
+        "q": "The angles of a triangle are in the ratio 1 : 2 : 3. What is the largest angle?",
+        "a": [
+          "90"
+        ],
+        "hint": "The angles in a triangle add up to 180°.",
+        "solution": "1 + 2 + 3 = 6 parts = 180°, so 1 part = 30°. The largest angle is 3 × 30° = **90°**: it is a right-angled triangle.",
+        "unit": "°"
+      }
+    },
+    {
+      "junior": {
+        "slug": "pocket-money",
+        "title": "Pocket money",
+        "q": "Mia has £10. She spends £3.45 on a comic and £2.80 on a snack. How much does she have left?",
+        "a": [
+          "3.75"
+        ],
+        "hint": "Add up what she spent first.",
+        "solution": "£3.45 + £2.80 = £6.25. £10 − £6.25 = **£3.75**.",
+        "unit": "£"
+      },
+      "senior": {
+        "slug": "round-the-circle",
+        "title": "Round the circle",
+        "q": "A circle has a diameter of 10 cm. Using π = 3.14, what is its circumference in cm?",
+        "a": [
+          "31.4"
+        ],
+        "hint": "Circumference = π × diameter.",
+        "solution": "Circumference = 3.14 × 10 = **31.4 cm**.",
+        "unit": "cm"
+      }
+    },
+    {
+      "junior": {
+        "slug": "upside-down-dice",
+        "title": "Upside-down dice",
+        "q": "On a normal dice, the numbers on opposite faces always add up to 7. A dice is showing 2 on top. What number is on the bottom face?",
+        "a": [
+          "5"
+        ],
+        "hint": "What adds to 2 to make 7?",
+        "solution": "7 − 2 = **5**. (The pairs are 1 and 6, 2 and 5, 3 and 4.)"
+      },
+      "senior": {
+        "slug": "doubling-up",
+        "title": "Doubling up",
+        "q": "Start with 1 and double it 10 times: 2, 4, 8, ... What number do you end with? (This is 2 to the power 10.)",
+        "a": [
+          "1024"
+        ],
+        "hint": "Keep going: 16, 32, 64...",
+        "solution": "2, 4, 8, 16, 32, 64, 128, 256, 512, **1024**."
+      }
+    },
+    {
+      "junior": {
+        "slug": "think-of-a-number",
+        "title": "Think of a number",
+        "q": "I think of a number. I multiply it by 4 and then add 6. The answer is 50. What was my number?",
+        "a": [
+          "11"
+        ],
+        "hint": "Undo each step, in reverse order.",
+        "solution": "Undo adding 6: 50 − 6 = 44. Undo multiplying by 4: 44 ÷ 4 = **11**. Check: 11 × 4 + 6 = 50."
+      },
+      "senior": {
+        "slug": "balance-it",
+        "title": "Balance it",
+        "q": "Solve: 5x − 7 = 3x + 9. What is x?",
+        "a": [
+          "8"
+        ],
+        "hint": "Get all the x's on one side and the numbers on the other.",
+        "solution": "Take 3x from both sides: 2x − 7 = 9. Add 7: 2x = 16. So **x = 8**. Check: 5 × 8 − 7 = 33 and 3 × 8 + 9 = 33."
+      }
+    },
+    {
+      "junior": {
+        "slug": "calendar-puzzle",
+        "title": "Calendar puzzle",
+        "q": "1 March is a Monday. What day of the week is 15 March?",
+        "a": [
+          "Monday",
+          "Mon"
+        ],
+        "hint": "How many days after 1 March is 15 March? How many weeks is that?",
+        "solution": "15 March is 14 days later, which is exactly 2 weeks. So it is also a **Monday**."
+      },
+      "senior": {
+        "slug": "leap-year",
+        "title": "Leap year",
+        "q": "How many days are there in the year 2028?",
+        "a": [
+          "366"
+        ],
+        "hint": "Is 2028 a leap year? Leap years can be divided exactly by 4.",
+        "solution": "2028 ÷ 4 = 507 exactly, so 2028 is a leap year with 29 days in February: **366** days.",
+        "unit": "days"
+      }
+    },
+    {
+      "junior": {
+        "slug": "even-numbers",
+        "title": "Even numbers",
+        "q": "How many even numbers are there from 1 to 50?",
+        "a": [
+          "25"
+        ],
+        "hint": "Even numbers go 2, 4, 6, ... 50.",
+        "solution": "2, 4, 6, ... 50 is 50 ÷ 2 = **25** even numbers."
+      },
+      "senior": {
+        "slug": "digits-make-nine",
+        "title": "Digits make nine",
+        "q": "How many two-digit numbers have digits that add up to 9?",
+        "a": [
+          "9"
+        ],
+        "hint": "Start with 18. Remember 90 counts too.",
+        "solution": "18, 27, 36, 45, 54, 63, 72, 81 and 90: **9** numbers."
+      }
+    },
+    {
+      "junior": {
+        "slug": "lolly-leftovers",
+        "title": "Lolly leftovers",
+        "q": "4 friends share 30 lollies. They each get the same number, as many as possible. How many lollies are left over?",
+        "a": [
+          "2"
+        ],
+        "hint": "What is the biggest multiple of 4 that is not more than 30?",
+        "solution": "4 × 7 = 28, so each friend gets 7 and 30 − 28 = **2** are left over."
+      },
+      "senior": {
+        "slug": "bus-timetable",
+        "title": "Bus timetable",
+        "q": "Bus A leaves the station every 12 minutes and bus B every 18 minutes. They both leave at 9:00. When do they next leave at the same time? (Write it like 9:00.)",
+        "a": [
+          "9:36",
+          "09:36",
+          "9.36",
+          "0936",
+          "936"
+        ],
+        "hint": "Find the lowest common multiple of 12 and 18.",
+        "solution": "Multiples of 12: 12, 24, 36. Multiples of 18: 18, 36. The first time they meet again is 36 minutes later: **9:36**."
+      }
     }
   ]
 }

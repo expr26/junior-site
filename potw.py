@@ -96,7 +96,7 @@ def page(p, probs):
   <h1>{E(p["title"])}</h1>
 </div></section>
 <section class="section tight"><div class="wrap narrow">
-  <div class="card potw" id="potw" data-slug="{E(p["slug"])}" data-a="{ans}">
+  <div class="card potw" id="potw" data-slug="{E(p["slug"])}" data-a="{ans}" data-u="{E(unit, quote=True)}">
     <div class="runner-mascot">{mascot()}<p class="bubble">No rush! Have a think, and draw a picture if it helps.</p></div>
     <p class="potw-q">{rich(p["q"])}</p>
     <form class="form potw-form" autocomplete="off">

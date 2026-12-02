@@ -10,7 +10,7 @@ SISTER_NAME = "ExaminerPrep"
 SISTER_URL = "https://examinerprep.com"
 
 # Cloudflare Web Analytics token. Empty means no beacon is added to the pages.
-CF_BEACON_TOKEN = ""
+CF_BEACON_TOKEN = "0fb77497a9f2456cb8492bd4fb1dfb83"   # Web Analytics site junior.examinerprep.com (JS snippet, created 2 Dec 2026)
 
 # Where parents can write about privacy questions (shown on /privacy/). Shared with ExaminerPrep for now.
 CONTACT_EMAIL = "info@examinerprep.com"

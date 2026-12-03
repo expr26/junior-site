@@ -260,7 +260,12 @@ def topic_pages(path):
     <p class="small">Earn up to 3 stars in each unit. You can go back and try again as often as you like.</p>
   </div>
 </section>"""
-    pages.append((base, {"title": t.get("seo_title") or f"{t['title']}: practice for ages 9 to 14", "description": t["description"],
+    # SEO (3 Dec 2026): name the key stage and subject in titles and descriptions, the words parents search for
+    subj = SUBJECTS[t["subject"]]
+    level = "KS2 " if ks2 else ""
+    ages = "9 to 11" if ks2 else "9 to 14"
+    hub_title = f"{t['title']}: KS2 {subj} practice for ages 9 to 11" if ks2 else f"{t['title']}: practice for ages 9 to 14"
+    pages.append((base, {"title": t.get("seo_title") or hub_title, "description": t["description"],
                          "body_class": "topic", "noindex": t.get("noindex", False)}, hub, where))
 
     # units
@@ -303,7 +308,14 @@ def topic_pages(path):
 </section>
 <script type="application/json" id="qdata">{blob}</script>
 <script src="/static/js/practice.js" defer></script>"""
-        pages.append((f"{base}{u['slug']}/", {"title": f"{u['title']} ({t['title']})", "description": u.get("description", u["blurb"]),
+        blurb = u["blurb"].strip()
+        blurb += "" if blurb.endswith((".", "?", "!")) else "."
+        desc = u.get("description") or (f"{blurb} A short {level}{subj} lesson with pictures, then {len(qs)} practice "
+                                        f"questions with hints and instant feedback. Free, for ages {ages}.")
+        utitle = f"{u['title']}{'' if u['title'].endswith('?') else ':'} {level}{subj} lesson and practice"
+        if t["title"].lower() not in u["title"].lower() and len(utitle) + len(t["title"]) + 3 <= 70:
+            utitle += f" ({t['title']})"
+        pages.append((f"{base}{u['slug']}/", {"title": utitle, "description": desc,
                                               "body_class": "unit", "noindex": t.get("noindex", False)}, body, uw))
     return pages
 

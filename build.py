@@ -92,6 +92,8 @@ def beacon():
 
 def render(meta, body, url):
     full_title = meta["title"] if meta.get("title_exact") else f'{meta["title"]} | {config.SITE_NAME}'
+    if len(full_title) > 65:   # 3 Dec 2026: Google cuts titles near 60 characters; keep the page's own words, drop the site name
+        full_title = meta["title"]
     canonical = config.SITE_URL.rstrip("/") + ("/" if url == "/" else url)
     values = {
         "lang": config.LANG,

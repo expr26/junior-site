@@ -128,7 +128,7 @@ def write_sitemap(urls):
     (DIST / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "</urlset>\n", encoding="utf-8")
-    (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
+    (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /static/audio/\n\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")   # 7 Dec 2026: narration folders were crawled as pages (GSC 404s)
 
 
 STATIC_REF = re.compile(r'((?:src|href)="/static/[^"?#]+\.(?:css|js))"')

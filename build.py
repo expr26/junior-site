@@ -216,7 +216,23 @@ def main():
             sitemap.append(url)
 
     write_sitemap(sitemap)
+    no_email_signup()
     print(f"built {len(seen)} pages into dist/ ({len(sitemap)} in sitemap)")
+
+
+# 16 Dec 2026 (GDPR brief §5): ages 9 to 14, so no email sign-up of any kind may reach the built site.
+SIGNUP_MARKERS = re.compile(r"/api/subscribe|EPSUB|sender\.net|mailerlite|formspree|type=[\"']?email", re.I)
+
+
+def no_email_signup():
+    bad = []
+    for f in DIST.rglob("*"):
+        if f.suffix in (".html", ".js") and f.is_file():
+            m = SIGNUP_MARKERS.search(f.read_text(encoding="utf-8", errors="ignore"))
+            if m:
+                bad.append(f"{f.relative_to(DIST)} ({m.group(0)})")
+    if bad:
+        fail("email sign-up found in the Junior build (not allowed, GDPR brief 16 Dec 2026): " + ", ".join(bad[:10]))
 
 
 if __name__ == "__main__":
